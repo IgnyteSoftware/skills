@@ -1,0 +1,5 @@
+interface:
+  display_name: "Review"
+  short_description: "Review a change from several angles, with each finding verified independently before it is reported"
+policy:
+  allow_implicit_invocation: true

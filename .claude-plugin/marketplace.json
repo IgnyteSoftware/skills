@@ -1,31 +1,17 @@
 {
   "name": "ignyte-software",
-  "description": "Ignyte Software developer skills for Claude Code and Codex CLI.",
+  "description": "Ignyte Software developer skills for Claude Code, Codex CLI, and Gemini (Antigravity).",
   "owner": {
     "name": "Ignyte Software"
   },
   "plugins": [
     {
       "name": "ignyte",
-      "description": "Ignyte's reviewed engineering and delivery workflows, vendored for consistent use across Claude Code and Codex CLI.",
+      "description": "Ignyte's shared skills: explore, research, spec, prototype, issues, pull-requests, full-send, coordinate, pr-media, review, diagnose, design, design-review, writing, writing-for-agents, repo-setup, database-changes.",
       "author": {
         "name": "Ignyte Software"
       },
       "source": "./plugins/ignyte"
-    },
-    {
-      "name": "codex",
-      "description": "OpenAI's official Codex plugin for Claude Code: /codex:review and /codex:adversarial-review for second-opinion reviews, and /codex:rescue, /codex:transfer, /codex:status, /codex:result, /codex:cancel to delegate work to Codex and manage background jobs. Claude Code only -- installing it into Codex would point Codex at itself.",
-      "author": {
-        "name": "OpenAI"
-      },
-      "homepage": "https://github.com/openai/codex-plugin-cc",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/openai/codex-plugin-cc.git",
-        "path": "plugins/codex",
-        "ref": "main"
-      }
     }
   ]
 }

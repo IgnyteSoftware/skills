@@ -1,0 +1,5 @@
+interface:
+  display_name: "Full Send"
+  short_description: "Carry a change to a merged or ready-to-merge PR without the user watching"
+policy:
+  allow_implicit_invocation: true

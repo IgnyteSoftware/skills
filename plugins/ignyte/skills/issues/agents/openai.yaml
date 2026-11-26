@@ -1,0 +1,5 @@
+interface:
+  display_name: "Issues"
+  short_description: "Write, split, and triage GitHub issues to the Ignyte standard"
+policy:
+  allow_implicit_invocation: true

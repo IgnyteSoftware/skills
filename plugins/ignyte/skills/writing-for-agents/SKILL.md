@@ -1,17 +1,27 @@
 ---
 name: writing-for-agents
-description: Write or revise skills and repository instructions so agents can choose and complete the right work. Use for SKILL.md, AGENTS.md, CLAUDE.md, and their supporting guidance.
-user-invocable: false
+description: Use when writing or editing skills, AGENTS.md, CLAUDE.md, or other agent instructions.
 ---
 
 # Writing for agents
 
-Include instructions that change decisions or prevent a demonstrated failure. Trust the agent with ordinary mechanics. Preserve user intent, repository conventions, and the boundary between selecting a skill and authorizing its actions.
+Assume the model is capable. Write only what changes a decision or prevents a failure
+you've seen, and give the reason when a rule looks arbitrary. Leave out general
+method, capitals for emphasis, "if in doubt" rules, fixed rituals, counts with no
+reason, and model names without eval evidence; they make models over-apply and follow
+the rest less.
 
-Make the description a precise context pointer: what the skill does and when it applies. State the outcome and the decisions that matter in the body. Give uncertain branches explicit triggers and finish conditions; avoid fixed rituals, repeated permission gates, and arbitrary counts.
+Write the description as one short trigger sentence that starts "Use when" and names
+the actions and keywords that should load the skill. Keep a colon followed by a space out of it; that breaks the frontmatter
+and the skill silently stops loading. Keep the body to a few short paragraphs that get oriented, do the work
+and say what to return, and put long reference material behind a link. Give each rule
+one home: facts and always-on rules in AGENTS.md, procedures in skills, anything that
+must never be skipped in hooks or branch protection. Don't build a skill that picks
+other skills; fix the descriptions instead.
 
-Keep each rule in one authoritative place. Group related guidance, and move substantial branch-specific material behind a link only when it earns a separate file. Prefer a small self-contained skill over a router for its own sake. Examples should resolve ambiguity, not repeat the rule. Keep shared skills independent of model versions; add model-specific guidance only for observed failures supported by evaluations. Short instructions must still preserve the task's detailed acceptance criteria and references.
+Give every skill an `agents/openai.yaml` like the others; the tests check it.
 
-For Ignyte skills, keep a nonempty name and description, set user-invocable to false, and leave model invocation enabled. Set policy.allow_implicit_invocation to true in agents/openai.yaml. Claude Code supports the user-invocation restriction; do not claim Codex enforces an equivalent restriction.
-
-Validate metadata and links, then exercise representative requests when behavior changed. Test combined outcomes, user steering, and stopping points as well as the happy path. Report observed behavior separately from what the instructions merely intend.
+Test with `claude plugin eval plugins/ignyte`. Every skill has a case in
+`plugins/ignyte/evals/` that checks it loads; add or update one when you change a
+description or behaviour, and run the suite before and after. It covers Claude only,
+so check Codex and Gemini by hand. Report what you saw, not what the text intends.

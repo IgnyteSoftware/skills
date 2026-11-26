@@ -1,0 +1,5 @@
+interface:
+  display_name: "Explore"
+  short_description: "Turn a fuzzy or partly-formed idea into decided ground"
+policy:
+  allow_implicit_invocation: true

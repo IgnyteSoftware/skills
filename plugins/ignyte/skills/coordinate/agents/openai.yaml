@@ -1,0 +1,5 @@
+interface:
+  display_name: "Coordinate"
+  short_description: "Run several agents to deliver a batch of features, issues or PRs"
+policy:
+  allow_implicit_invocation: true

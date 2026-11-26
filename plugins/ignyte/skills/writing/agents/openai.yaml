@@ -1,0 +1,5 @@
+interface:
+  display_name: "Writing"
+  short_description: "Edit prose a person will read into plain, concrete, human language"
+policy:
+  allow_implicit_invocation: true

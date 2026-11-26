@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spec"
+  short_description: "Write the contract for a change that is too large or too shared to live in one issue"
+policy:
+  allow_implicit_invocation: true

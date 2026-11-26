@@ -1,15 +1,17 @@
 ---
 name: prototype
-description: Build a disposable artifact to answer a design or behavior question. Use for UI alternatives, interaction sketches, or experiments before committing to implementation.
-user-invocable: false
+description: Use when building a throwaway prototype or mock-up to compare designs or test a behaviour before the real build.
 ---
 
 # Prototype
 
-Identify the question the prototype must answer and the evidence that would settle it. Build only enough to compare plausible options or exercise the uncertain behavior. Use realistic inputs when they affect the decision and show relevant state and limitations.
+Name the question and what would settle it, then build only enough to compare the
+options or exercise the uncertain behaviour. Use realistic inputs where they matter,
+and show the edge states, not just the happy path.
 
-Keep the artifact disposable and separate from production changes. Default to a temporary directory for standalone demos. Use the project's runtime when fidelity requires it, in an isolated location or worktree. Follow the user's requested browser or preview environment; use an existing signed-in session only when authorized.
+Keep it away from production: a temp folder for a standalone demo, its own worktree
+when it needs the real app. Stub anything that would touch real data, and make it easy
+to run and reset.
 
-Make it easy to inspect or run. Stub real UI mutations. For state or logic experiments, provide resettable scenarios including invalid transitions. Avoid persistence, deployment, and production dependencies unless they are necessary to the question and authorized. Do not commit prototypes by default.
-
-Return the artifact, how to view it, observations, and the decision it supports. Feed findings into any requested research or plan. Production implementation requires accepted scope; a prototype request alone does not supply it.
+Return the artifact, how to open it, what you saw and which decision it supports.
+Don't commit it or grow it into the real thing; that's a separate decision.

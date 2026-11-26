@@ -1,0 +1,5 @@
+interface:
+  display_name: "PR Media"
+  short_description: "Attach and verify screenshots and videos on PRs"
+policy:
+  allow_implicit_invocation: true

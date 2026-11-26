@@ -1,0 +1,5 @@
+interface:
+  display_name: "Repository setup"
+  short_description: "Set up or repair repository configuration to Ignyte standards"
+policy:
+  allow_implicit_invocation: true

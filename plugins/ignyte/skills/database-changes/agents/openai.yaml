@@ -1,0 +1,5 @@
+interface:
+  display_name: "Database Changes"
+  short_description: "Change SQL Server tables and write release scripts to the Ignyte standard"
+policy:
+  allow_implicit_invocation: true

@@ -1,5 +1,5 @@
 interface:
   display_name: "Research"
-  short_description: "Establish facts from primary sources"
+  short_description: "Investigate a question against primary sources and local evidence"
 policy:
   allow_implicit_invocation: true

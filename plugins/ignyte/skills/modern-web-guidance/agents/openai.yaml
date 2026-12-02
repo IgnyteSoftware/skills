@@ -1,0 +1,5 @@
+interface:
+  display_name: "Modern Web Guidance"
+  short_description: "Look up modern HTML, CSS, and client-side JS patterns before writing web UI"
+policy:
+  allow_implicit_invocation: true

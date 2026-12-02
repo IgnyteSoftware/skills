@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "ignyte",
-      "description": "Ignyte's shared skills: explore, research, spec, prototype, issues, pull-requests, full-send, coordinate, pr-media, review, diagnose, design, design-review, writing, writing-for-agents, repo-setup, database-changes.",
+      "description": "Ignyte's shared skills: explore, research, spec, prototype, issues, pull-requests, full-send, coordinate, pr-media, review, diagnose, design, design-review, writing, writing-for-agents, repo-setup, database-changes, modern-web-guidance, chrome-extensions.",
       "author": {
         "name": "Ignyte Software"
       },

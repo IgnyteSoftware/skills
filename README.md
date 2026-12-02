@@ -23,6 +23,8 @@ Shared engineering skills and global agent instructions for Ignyte Software, ins
 | `writing` | Tightening prose people will read into plain, concrete language |
 | `writing-for-agents` | Writing and maintaining skills, `AGENTS.md`, and agent instructions |
 | `repo-setup` | Setting up, repairing, or auditing a repository against `IgnyteSoftware/templates` |
+| `modern-web-guidance` | Looking up modern HTML, CSS, and client-side JS patterns before writing web UI (vendored from [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance), Apache-2.0) |
+| `chrome-extensions` | Building and publishing Manifest V3 Chrome extensions (vendored from the same upstream) |
 
 ## Installation
 

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Chrome Extensions"
+  short_description: "Build and publish Manifest V3 Chrome extensions"
+policy:
+  allow_implicit_invocation: true

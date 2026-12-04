@@ -1,6 +1,6 @@
 ---
 name: repo-setup
-description: Use when creating a new repository or project, or setting up, repairing, or auditing a repository against the Ignyte templates.
+description: Use when creating a new repository, starting the real build of a new app or service, or setting up, repairing, or auditing a repository against the Ignyte templates.
 ---
 
 # Repository setup
@@ -13,11 +13,11 @@ clone` if it's missing, or check that `origin` is IgnyteSoftware/templates and
 `origin/main`. Don't edit that cache; a local edit stops the next pull. If a check fails, report it and ask before
 resetting; if you can't get the templates, stop.
 
-Setup adopts the templates, and creating a new repository or project is setup: do
-it before the first code, so the app isn't retrofitted. Repair fixes what's broken
-and nothing more; one failing CI job doesn't authorize a migration. Audit only
-reports. Find every stack from
-manifests, lock files, build files and workflows, say which mode and stacks you see,
+Setup adopts the templates. Creating a new repository, or starting the real build of
+a new app or service, is setup: do it before the first code, so the app isn't
+retrofitted. A throwaway prototype isn't. Repair fixes what's broken and nothing
+more; one failing CI job doesn't authorize a migration. Audit only reports. Find every
+stack from manifests, lock files, build files and workflows, say which mode and stacks you see,
 and ask one grouped question for what the repo can't tell you.
 
 For an app or service, settle

@@ -8,6 +8,7 @@ Shared engineering skills and global agent instructions for Ignyte Software, ins
 |---|---|
 | `explore` | Turning a fuzzy idea into decided ground before anything is built |
 | `research` | Settling a fact, comparing options, or learning how something works |
+| `handbook` | Reading Ignyte's business handbook through the Hub, and proposing what it lacks |
 | `spec` | Writing a contract for a change too large or shared for one issue |
 | `prototype` | Building a throwaway mock-up to settle a design or behaviour question |
 | `issues` | Writing, splitting, and triaging GitHub issues |

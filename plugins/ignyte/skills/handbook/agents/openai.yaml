@@ -1,0 +1,5 @@
+interface:
+  display_name: "Handbook"
+  short_description: "Find and propose updates to Ignyte's handbook"
+policy:
+  allow_implicit_invocation: true

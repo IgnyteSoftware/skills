@@ -10,6 +10,7 @@ Shared engineering skills and global agent instructions for Ignyte Software, ins
 | `research` | Settling a fact, comparing options, or learning how something works |
 | `handbook` | Reading Ignyte's business handbook through the Hub, and proposing what it lacks |
 | `mac-setup` | Connecting a developer's T3 Code to the shared Mac IGNYTEMAC1 over SSH |
+| `server-pack` | Running work on an Ignyte server through a pack the user uploads, runs and cleans up |
 | `use-mac` | Building and running iOS, macOS and MAUI apps, simulators and macOS CI on IGNYTEMAC1 |
 | `spec` | Writing a contract for a change too large or shared for one issue |
 | `prototype` | Building a throwaway mock-up to settle a design or behaviour question |

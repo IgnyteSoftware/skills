@@ -1,0 +1,5 @@
+interface:
+  display_name: "Mac setup"
+  short_description: "Connect a developer's T3 Code to the shared Mac"
+policy:
+  allow_implicit_invocation: true

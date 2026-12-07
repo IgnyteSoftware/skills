@@ -1,0 +1,5 @@
+interface:
+  display_name: "Server pack"
+  short_description: "Run work on an Ignyte server through a pack the user uploads"
+policy:
+  allow_implicit_invocation: true

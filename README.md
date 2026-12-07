@@ -46,6 +46,9 @@ claude plugin marketplace add D:\repos\IgnyteSoftware\skills
 claude plugin install ignyte@ignyte-software --scope user
 ```
 
+Copy `shared\instructions\AGENTS.md` to `%USERPROFILE%\.claude\CLAUDE.md` for the global
+instructions.
+
 ### Codex CLI
 
 ```powershell
@@ -53,10 +56,13 @@ codex plugin marketplace add D:\repos\IgnyteSoftware\skills
 codex plugin add ignyte@ignyte-software
 ```
 
+Copy `shared\instructions\AGENTS.md` to `%USERPROFILE%\.codex\AGENTS.md` for the global
+instructions.
+
 ### Gemini (Antigravity)
 
 Install Antigravity first, so that `%USERPROFILE%\.gemini` exists. Then, from the clone,
-run `.\scripts\update-agents.ps1`. It installs the plugin at
+run `powershell -ExecutionPolicy Bypass -File .\scripts\update-agents.ps1`. It installs the plugin at
 `~/.gemini/config/plugins/ignyte/` with a copy of the skills and `rules/AGENTS.md`.
 Antigravity on Windows does not load skills through links, so the plugin holds a copy.
 The script says when it skips an agent that is not installed.
@@ -69,8 +75,11 @@ Your agents use a skill change only after you pull it and apply it on your PC:
 cd D:\repos\IgnyteSoftware\skills
 git switch main
 git pull
-.\scripts\update-agents.ps1
+powershell -ExecutionPolicy Bypass -File .\scripts\update-agents.ps1
 ```
+
+The default execution policy blocks unsigned scripts, so the command bypasses it for
+this one run.
 
 Then start new agent sessions. Running sessions keep the skills they started with.
 
@@ -80,7 +89,14 @@ Then start new agent sessions. Running sessions keep the skills they started wit
 | Codex CLI | The script, which runs `codex plugin add ignyte@ignyte-software` again to refresh Codex's copy. |
 | Antigravity | The script, which copies the skills and `AGENTS.md` into the Gemini plugin. |
 
-Run the script from `main` in the clone you registered with Claude Code and Codex.
+When `shared/instructions/AGENTS.md` changes, copy it again to
+`%USERPROFILE%\.claude\CLAUDE.md` and `%USERPROFILE%\.codex\AGENTS.md`. The script leaves
+those files alone, because they can hold your own local additions. Keep those additions
+when you copy.
+
+Claude Code uses whatever branch that clone has checked out, so switch back to `main`
+after testing a branch. Run the script from `main` in the clone you registered with
+Claude Code and Codex.
 Codex refreshes from that registered clone, and Antigravity copies from the clone that
 holds the script. If you run it on another branch or in a second clone, those agents get
 different skills.

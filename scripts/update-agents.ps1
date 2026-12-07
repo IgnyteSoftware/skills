@@ -1,0 +1,49 @@
+# Applies this checkout's skills to Codex CLI and Antigravity on this PC.
+# Claude Code reads the checkout directly, so it needs no step here.
+$ErrorActionPreference = 'Stop'
+# Robocopy returns 1 after a good copy, so a nonzero native exit code must not stop the script.
+$PSNativeCommandUseErrorActionPreference = $false
+$repo = Split-Path $PSScriptRoot -Parent
+$failed = @()
+
+if (Get-Command codex -ErrorAction SilentlyContinue) {
+    # Codex keeps its own copy of the plugin. Installing it again refreshes that copy.
+    codex plugin add ignyte@ignyte-software
+    if ($LASTEXITCODE) { $failed += 'Codex: codex plugin add failed. Add the marketplace first, as the README says.' }
+} else {
+    'Skipped Codex: the codex command was not found.'
+}
+
+$gemini = Join-Path $HOME '.gemini'
+if (Test-Path $gemini) {
+    try {
+        $plugin = Join-Path $gemini 'config\plugins\ignyte'
+        $dst = Join-Path $plugin 'skills'
+        # robocopy /MIR deletes through a link anywhere on the destination path, so refuse to run on one.
+        foreach ($p in $gemini, (Join-Path $gemini 'config'), (Join-Path $gemini 'config\plugins'), $plugin, $dst) {
+            $item = Get-Item $p -Force -ErrorAction SilentlyContinue
+            if ($item -and ($item.Attributes -band [IO.FileAttributes]::ReparsePoint)) {
+                throw "$p is a link. Remove only the link with 'cmd /c rmdir', then run this again."
+            }
+        }
+        New-Item -ItemType Directory -Force (Join-Path $plugin 'rules') | Out-Null
+        robocopy (Join-Path $repo 'plugins\ignyte\skills') $dst /MIR /XJ /NFL /NDL /NJH /NJS /NP | Out-Null
+        if ($LASTEXITCODE -ge 8) { throw "robocopy failed with exit code $LASTEXITCODE" }
+        Copy-Item (Join-Path $repo 'shared\instructions\AGENTS.md') (Join-Path $plugin 'rules\AGENTS.md') -Force
+        $manifest = Join-Path $plugin 'plugin.json'
+        if (-not (Test-Path $manifest)) {
+            '{ "name": "ignyte", "author": "Ignyte Software", "repository": "https://github.com/IgnyteSoftware/skills" }' | Set-Content $manifest
+        }
+        "Copied $((Get-ChildItem $dst -Directory).Count) skills to Antigravity"
+    } catch {
+        $failed += "Antigravity: $($_.Exception.Message)"
+    }
+} else {
+    "Skipped Antigravity: $gemini was not found."
+}
+
+if ($failed) {
+    $failed | ForEach-Object { Write-Error $_ -ErrorAction Continue }
+    exit 1
+}
+exit 0

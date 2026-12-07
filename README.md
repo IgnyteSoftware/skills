@@ -31,6 +31,14 @@ Shared engineering skills and global agent instructions for Ignyte Software, ins
 
 ## Installation
 
+Clone this repository once. The commands below use `D:\repos\IgnyteSoftware\skills`;
+use your own path if it differs.
+
+```powershell
+git clone https://github.com/IgnyteSoftware/skills D:\repos\IgnyteSoftware\skills
+cd D:\repos\IgnyteSoftware\skills
+```
+
 ### Claude Code
 
 ```powershell
@@ -47,7 +55,35 @@ codex plugin add ignyte@ignyte-software
 
 ### Gemini (Antigravity)
 
-Installed as a native global plugin at `~/.gemini/config/plugins/ignyte/` with `skills/` linked to `plugins/ignyte/skills/` and `rules/AGENTS.md` synced from `shared/instructions/AGENTS.md`.
+Install Antigravity first, so that `%USERPROFILE%\.gemini` exists. Then, from the clone,
+run `.\scripts\update-agents.ps1`. It installs the plugin at
+`~/.gemini/config/plugins/ignyte/` with a copy of the skills and `rules/AGENTS.md`.
+Antigravity on Windows does not load skills through links, so the plugin holds a copy.
+The script says when it skips an agent that is not installed.
+
+## Applying skill changes
+
+Your agents use a skill change only after you pull it and apply it on your PC:
+
+```powershell
+cd D:\repos\IgnyteSoftware\skills
+git switch main
+git pull
+.\scripts\update-agents.ps1
+```
+
+Then start new agent sessions. Running sessions keep the skills they started with.
+
+| Agent | What applies the change |
+|---|---|
+| Claude Code | `git pull`. It reads the skills from this checkout. |
+| Codex CLI | The script, which runs `codex plugin add ignyte@ignyte-software` again to refresh Codex's copy. |
+| Antigravity | The script, which copies the skills and `AGENTS.md` into the Gemini plugin. |
+
+Run the script from `main` in the clone you registered with Claude Code and Codex.
+Codex refreshes from that registered clone, and Antigravity copies from the clone that
+holds the script. If you run it on another branch or in a second clone, those agents get
+different skills.
 
 ## Evaluation
 

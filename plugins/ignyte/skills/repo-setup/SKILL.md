@@ -33,6 +33,15 @@ and an audit just reports it missing. Then read `repos/catalog.json`, `README.md
   administrator rather than reporting them done.
 - Payments: the payments module in `docs/web-app-standards.md`. An audit reports a
   repo that uses Stripe without its skills, or that enables Stripe's plugin.
+- Email or SMS through Ignyte Hub: the app reads its key from `Hub:Notifications:ApiKey`
+  and sends `X-Ignyte-Environment` set to its hosting environment's name, such as
+  `IHostEnvironment.EnvironmentName`, on every send, so a production key used anywhere
+  else captures instead of sending. An empty or missing header sends Live. Create staging
+  installs staging's key; an admin issues production's and sets it on the server. A
+  developer runs `ignyte dev-key <app>` in the app's project folder, which writes a
+  key for their machine to user secrets. Keys never go in the repository or in
+  appsettings. An audit reports an app that reads another setting, sends the header
+  empty, fixed or not at all, or keeps a key in either place.
 - A stack with no catalog layer: say so, keep its tooling, and ask before choosing new
   tools.
 

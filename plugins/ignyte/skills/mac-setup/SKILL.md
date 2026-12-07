@@ -5,72 +5,59 @@ description: Use when connecting a developer's T3 Code to the shared Mac IGNYTEM
 
 # Mac setup
 
-IGNYTEMAC1 is Ignyte's shared Mac mini for Apple builds, simulators and CI. Each
-developer has a standard macOS account named `first.last` and reaches it from T3 Code
-over SSH through Tailscale. Their simulators, emulators, caches and T3 data stay in
-that account.
+Each developer reaches their own standard account on IGNYTEMAC1, a shared Mac mini,
+from T3 Code on their Windows PC. They connect over SSH through the company tailnet, as
+an SSH environment in T3. "Link a machine" fails for the Mac, because each account's T3
+there is reachable only over SSH. Do not suggest turning on remote access in the Mac's
+T3, because that opens the account to the network.
 
-Connect T3 to the Mac as an SSH environment. "Link a machine" fails, because each
-account's T3 on the Mac is reachable only over SSH. Do not ask the developer to turn on
-remote access in the Mac's T3, because that opens their account's T3 to the network.
+Work with the developer in PowerShell on their PC. Only they can change Tailscale, give
+an admin their public key, and add the T3 environment, so pause for them at those
+points. Never read or send a private key.
 
-## Developer steps
-
-Work through these with the developer in PowerShell on their own PC, and stop at each
-wait until they confirm. Never read or send a private key; only the `.pub` line leaves
-the PC. Do not change Tailscale settings or switch tailnets yourself.
-
-1. `(tailscale status --json | ConvertFrom-Json).CurrentTailnet.Name` must be
-   `ignyte.com`, and
-   `((tailscale status --json | ConvertFrom-Json).Peer.PSObject.Properties.Value | Where-Object DNSName -like 'ignytemac1.*').Online`
-   must be `True`. Wait: an Ignyte admin invites the developer to the tailnet and gives
-   them SSH access to the Mac in the tailnet policy. Without that access, SSH times out
-   even when the Mac is online. Windows Tailscale joins one tailnet at a time, so warn
-   the developer before they switch.
-2. Use `$env:USERPROFILE\.ssh\id_ed25519`, or have the developer create it with
-   `ssh-keygen -t ed25519 -C "<work email>" -f "$env:USERPROFILE\.ssh\id_ed25519"`. T3
-   can use a key with a passphrase only through the Windows ssh-agent service.
-3. The developer sends the `.pub` line and their Mac account name to an admin. Wait
-   until the admin confirms the key is installed.
-4. Trust the Mac's published host key, then test the login with strict checking. If
-   SSH reports a different host key, stop and tell an admin. Do not delete the
-   `known_hosts` entry to get past it.
+1. Tailscale. The Mac must be online in `tailscale status --json`, as a peer whose
+   `DNSName` starts with `ignytemac1.`. If it is not listed, the PC is on another
+   tailnet or not invited. An Ignyte admin invites the developer and gives them SSH
+   access to the Mac in the tailnet policy. Without that access, SSH times out even
+   when the Mac is online. Windows Tailscale joins one tailnet at a time, so warn the
+   developer before they switch.
+2. Key. Use `$env:USERPROFILE\.ssh\id_ed25519`, and create it with `ssh-keygen -t ed25519`
+   if it is missing. If it has a passphrase, have the developer start the Windows
+   ssh-agent service and `ssh-add` the key. T3 and the `BatchMode` checks below cannot
+   prompt for a passphrase. The developer sends the `.pub` line and their account name,
+   in the form `first.last`, to an admin, and waits for confirmation.
+3. Host key. Windows `ssh-keyscan` cannot negotiate with the Mac, so pin its published
+   key. Then log in with strict checking. A conflicting key can mean interception, so
+   stop and tell an admin. Do not delete the entry to get past it.
    ```powershell
    $kh = "$env:USERPROFILE\.ssh\known_hosts"
-   $line = 'ignytemac1.tabby-sturgeon.ts.net ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGgyDwcgaNUiBaBm0igAe/bA78qgi+/M9+Pp/SOTRtK7'
-   if (-not ((Test-Path $kh) -and (Select-String -Path $kh -SimpleMatch $line -Quiet))) { Add-Content $kh $line }
-   ssh -o BatchMode=yes -o StrictHostKeyChecking=yes <user>@ignytemac1.tabby-sturgeon.ts.net 'whoami; xcodebuild -version | head -1; echo $ANDROID_HOME'
+   $h = 'ignytemac1.tabby-sturgeon.ts.net'
+   $key = 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGgyDwcgaNUiBaBm0igAe/bA78qgi+/M9+Pp/SOTRtK7'
+   $ed = if (Test-Path $kh) { ssh-keygen -F $h -f $kh | Where-Object { $_ -match ' ssh-ed25519 ' } }
+   if (-not $ed) { Add-Content $kh "$h $key" }
+   elseif (-not ($ed | Where-Object { $_.EndsWith($key) })) { throw 'known_hosts has a different key for the Mac' }
+   ssh -o BatchMode=yes -o StrictHostKeyChecking=yes "<user>@$h" 'whoami; xcodebuild -version | head -1; echo $ANDROID_HOME'
    ```
-   The fingerprint of that key is ED25519 `SHA256:i5QMm1hnu9tSPdAnIAPuKZEyIuC6vb+ON+aFd7uPxd0`.
-5. Add this to `$env:USERPROFILE\.ssh\config`, saved as UTF-8 without a BOM, keeping
-   existing entries. Check it with `ssh -o BatchMode=yes ignytemac1 whoami`.
-   ```
-   Host ignytemac1
-       HostName ignytemac1.tabby-sturgeon.ts.net
-       User <user>
-       IdentityFile ~/.ssh/id_ed25519
-       ServerAliveInterval 30
-   ```
-6. The developer adds the environment, because agents cannot: T3 Settings →
-   Environments → Add environment → SSH, host `ignytemac1`, name `IGNYTEMAC1`, then
-   Connect. The first connection installs T3's runtime on the Mac and takes longer.
-7. In any thread, `device_list` must show the Mac as a host with `Pixel_10_API_36`. If
-   it lists no iPhone simulator, create one as the `use-mac` skill describes and call
-   `device_list` again. Open a device with `device_open`, take a `device_screenshot`,
-   and shut down only the device you started.
+4. Alias. Add a `Host ignytemac1` entry to `$env:USERPROFILE\.ssh\config` with that
+   `HostName`, `User <user>`, `IdentityFile ~/.ssh/id_ed25519` and
+   `ServerAliveInterval 30`. Save it as UTF-8 without a BOM, because OpenSSH on Windows
+   misreads a BOM. Check it with `ssh -o BatchMode=yes ignytemac1 whoami`.
+5. T3. The developer goes to Settings → Environments → Add environment → SSH, enters
+   host `ignytemac1` and name `IGNYTEMAC1`, and connects. The first connection installs
+   T3's runtime on the Mac and is slow.
+6. Devices. Setup is done when `device_list` shows the Mac with `Pixel_10_API_36` and an
+   iPhone simulator you can open and screenshot. Create the simulator as the `use-mac`
+   skill describes if it is missing.
 
-Report what each check printed. Setup is done when step 7 shows the Mac's devices.
+If SSH says `Permission denied (publickey)`, the key is not installed yet or SSH is
+offering a different key. The Mac refuses passwords.
 
-| Symptom | Cause |
-|---|---|
-| SSH times out | The PC is not on the `ignyte.com` tailnet, or the developer has no SSH access to the Mac in the tailnet policy. |
-| `Permission denied (publickey)` | The key is not installed yet, or SSH offers a different key. The Mac refuses passwords. |
-| `sudo` or `brew` fails | Expected. Developer accounts are not admins. |
+## Admin
 
-## Admin steps
-
-As the Mac's admin account, run `sudo install -d -m 700 -o <user> -g staff /Users/<user>/.ssh`,
-append the key to `/Users/<user>/.ssh/authorized_keys`, then set that file to
-`<user>:staff` and mode `600`. A new account also needs the `androidsdk` group and SSH
-access to the Mac in the tailnet policy. Get the admin password from the user through
-a secret prompt, never through chat, and run `sudo -k` when you finish.
+To install a key, use the Mac's admin account. Run
+`sudo install -d -m 700 -o <user> -g staff /Users/<user>/.ssh`, and append the key to
+`authorized_keys` there. Then set that file to owner `<user>:staff` and mode `600`,
+because sshd ignores keys in a file that others can write. A new account also needs
+the Mac's Android SDK group and SSH access to the Mac in the tailnet policy. Get the
+admin password from the user through a secret prompt, and run `sudo -k` when you
+finish.

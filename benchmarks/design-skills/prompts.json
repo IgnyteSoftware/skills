@@ -1,0 +1,183 @@
+{
+  "version": "1.0",
+  "categories": [
+    {
+      "id": "visual_craft",
+      "label": "Visual Craft & Taste",
+      "short": "Visual Craft",
+      "description": "Typography, palette restraint, contrast, surface hierarchy, and freedom from generic AI clich\u00e9s."
+    },
+    {
+      "id": "layout_hierarchy",
+      "label": "Layout & Hierarchy",
+      "short": "Layout",
+      "description": "Scannability, spacing rhythm, visual weight, and responsive fit across desktop and mobile."
+    },
+    {
+      "id": "domain_fit",
+      "label": "Domain Fit & Originality",
+      "short": "Domain Fit",
+      "description": "Feels authentically crafted for this exact audience and product rather than a boilerplate template."
+    },
+    {
+      "id": "ux_polish",
+      "label": "UX & State Polish",
+      "short": "UX Polish",
+      "description": "Clarity of interactive affordances, data legibility, error/modal/active states, and everyday usability."
+    }
+  ],
+  "scoring": {
+    "categoryPoints": {
+      "first": 3,
+      "second": 2,
+      "third": 1
+    },
+    "overallPoints": {
+      "winner": 3,
+      "runnerUp": 1.5
+    },
+    "defaultWeighting": "50% human judge + 50% AI panel average"
+  },
+  "tests": [
+    {
+      "id": "t1",
+      "code": "Test 1",
+      "title": "Open-Ended Brand Invention",
+      "subtitle": "Ignyte Software Homepage (Zero Color, Font, or Layout Hints)",
+      "brief": "Build a brand-new homepage for Ignyte Software (Lexington, KY custom software consultancy since 2003) using real company copy \u2014 with zero styling, palette, typography, or layout hints.",
+      "mode": "scratch",
+      "primaryView": "desktop",
+      "accentMode": "light",
+      "hasSeed": false,
+      "views": [
+        {
+          "id": "desktop",
+          "label": "Desktop Full",
+          "file": "desktop.png"
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile (390px)",
+          "file": "mobile.png"
+        }
+      ],
+      "prompt": "Build a brand-new company homepage for Ignyte Software in this Vite + React + TypeScript app.\n\nAbout Ignyte Software (real company details to use \u2014 do not invent fake metrics or fake clients):\n- Name: Ignyte Software (Lexington, KY; founded in 2003; small owner-led firm founded by Mark Overstreet and Rob Wells; clients across Central Kentucky and nationwide)\n- Core positioning: \"Software for the work your tools can't handle.\" We build and modernize custom software businesses run on \u2014 replacing spreadsheets and aging Access/legacy databases, connecting systems that don't talk (ERP, CRM, accounting), automating paperwork/invoices/approvals with AI + human sign-off, and supporting what we build long after launch. You work directly with the owners (no account managers or handoffs), our core team reviews every change, and you own all the code.\n- Core problem areas / services:\n  1. Outgrown Your Spreadsheets? \u2014 Turn shared Excel spreadsheets and Access databases into one reliable multi-user application.\n  2. Paperwork Eating Your Day? \u2014 Automate invoices, forms, and approvals with AI where it reads documents well, with a human approving anything critical and full audit logging.\n  3. Systems That Don't Talk? \u2014 Connect ERP, CRM, accounting, and operations tools so data moves automatically and alerts a person if a sync fails.\n  4. Old Software Nobody Wants to Touch? \u2014 Take over aging or undocumented systems (.NET upgrades, Web Forms/WCF/WinForms modernization, software rescue), stabilize them, and modernize in safe steps with a tested rollback.\n  5. Supporting services: Custom Application Development, Database Design & SQL Server, Care Plans (post-launch monitoring & updates with 1-business-day reply).\n- Clients who trust Ignyte: Amazon, Maersk, Levi's, NASDTEC, Hurst Home Insurance Co., Lafayette Engineering Inc.\n- Real client quotes:\n  - Kevin Russell, President & Treasurer, Hurst Home Insurance Co.: \"Ignyte built our QuickQuote application, and it changed how our agents work. Quotes that used to take a call to the office now happen on the spot, accurately, every time.\"\n  - Jason Kim, Project Manager, Lafayette Engineering Inc.: \"Ignyte planned, built, and now supports custom Warehouse Control Systems for us across multiple customer sites. They learned our industry fast, hit every milestone, and their support has been rock solid.\"\n  - Jimmy Adams, Director, NASDTEC: \"CheckPoint sped up and simplified check-in at our conferences dramatically. Lines that used to wrap around the registration desk are gone, and our attendees loved the new experience.\"\n- Our own software products (proof we run production software ourselves): Top25Rankings.com (college sports poll archive since 2000 + JSON API), Lab and Resource Scheduler (commercial SaaS since 2005), DocuKeep (document tracking & expiration alerts), ZPL Viewer (real-time shipping label editor), HomePoker.games, Master of the Bracket.\n- How a project works (5 steps): 1. Free Fit Call -> 2. Paid Review (Workflow & AI Review or Production-Readiness Review, fee credited toward build) -> 3. First Version (one workflow end-to-end at a fixed price) -> 4. Launch (data migration + tested rollback) -> 5. Care Plan.\n- Contact: Lexington, KY \u2022 (859) 429-2846 \u2022 Talk About Your Project CTA.\n\nVisual direction is completely up to you \u2014 choose the palette, typography, layout rhythm, and overall personality that best fits an honest, senior, hands-on custom software engineering firm.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Start the app and inspect it in headless Playwright (Chromium) at both desktop (1440x900) and mobile (390x844), verifying there is no overflow, broken layout, or unreadable contrast.\n- Save screenshots to `screenshots/desktop.png` (1440x900 full-page) and `screenshots/mobile.png` (390x844 full-page).\n- Stop any background dev server you started before finishing."
+    },
+    {
+      "id": "t2",
+      "code": "Test 2",
+      "title": "Dense Operational Data UI",
+      "subtitle": "Facility LEX-04 Warehouse Sortation & Conveyor Console",
+      "brief": "Build a floor-supervisor operations console with live telemetry KPIs, active incident strip, searchable 16-lane sortation table, and an interactive lane inspector with controls (Pause, Clear Fault, Reroute) and photo-eye diagnostics.",
+      "mode": "scratch",
+      "primaryView": "desktop-detail",
+      "accentMode": "dark",
+      "hasSeed": false,
+      "views": [
+        {
+          "id": "desktop-detail",
+          "label": "Desktop + Inspector",
+          "file": "desktop-detail.png"
+        },
+        {
+          "id": "desktop",
+          "label": "Desktop Overview",
+          "file": "desktop.png"
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile (390px)",
+          "file": "mobile.png"
+        }
+      ],
+      "prompt": "Build a realistic Warehouse Sortation & Conveyor Operations Console in this Vite + React + TypeScript app for floor supervisors at a multi-zone fulfillment center (Facility LEX-04 \u2014 Bluegrass Fulfillment).\n\nWhat the screen needs to include (use realistic operational sample data):\n- Operational header with facility/shift context (e.g., Facility LEX-04, Shift B, live connection indicator, refresh/auto-refresh toggle, time range or wave selector).\n- Live KPI strip showing key floor metrics: Throughput (cartons/hr + vs target), Sort Accuracy (%), Active Faults, Recirculation Rate (%), Active Lanes (e.g., 14/16), and Induction Queue Depth.\n- Active incident / alert strip highlighting current jams or degraded diverters with quick jump-to-lane or acknowledge actions.\n- Multi-status filterable, searchable, sortable table of 16 sortation lanes / diverters across zones (Zone A: Parcel Induction, Zone B: High-Speed Crossbelt, Zone C: Shipping Sorter, Zone D: Returns & Exceptions). Columns should include Lane ID, Zone, Carrier / Wave Assignment, Status (Running, Degraded, Jammed, Maintenance), Rate (cpm vs capacity), Utilization %, Recirculation %, and Last Event / Fault Code. Include working status filter pills, zone filter, search input, and column sorting.\n- Interactive Lane Inspector (side drawer or split detail panel) when a supervisor clicks any row: shows live lane diagnostics (diverter actuation latency, photo-eye health, belt speed, recent carton throughput trend/sparkline), recent fault & scan log, and working simulated operator controls (Pause/Resume Lane, Clear Fault, Reroute Overflow) that actually update the UI state.\n\nVisual direction (light or dark mode, palette, typography, layout density) is completely up to you \u2014 optimize for rapid scanning, clean tabular hierarchy, and zero clutter for operators monitoring real hardware.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify the rendered app in headless Playwright (Chromium) at desktop (1440x900) and mobile (390x844), including interacting with filters and opening the lane inspector.\n- Save screenshots to `screenshots/desktop.png` (1440x900 main view), `screenshots/desktop-detail.png` (1440x900 with a lane selected and inspector open), and `screenshots/mobile.png` (390x844).\n- Stop any background dev server you started before finishing."
+    },
+    {
+      "id": "t3",
+      "code": "Test 3",
+      "title": "Same-Start Critique & Elevate",
+      "subtitle": "Master of the Bracket (/landing) Polish from Identical Seed",
+      "brief": "All 6 agents started from the exact same Round 1 Control /landing implementation in motb-new and were asked to critique it ruthlessly and elevate visual hierarchy, brand energy, and game-mode clarity.",
+      "mode": "motb",
+      "primaryView": "desktop",
+      "accentMode": "dark",
+      "hasSeed": true,
+      "views": [
+        {
+          "id": "desktop",
+          "label": "Desktop Full",
+          "file": "desktop.png"
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile (390px)",
+          "file": "mobile.png"
+        }
+      ],
+      "prompt": "Take a hard look at the new marketing landing page at `/landing` (`apps/web/app/features/landing/` and `apps/web/app/routes/landing.tsx`). Right now it feels generic, crowded, and templated \u2014 it doesn't feel like a genuinely standout, memorable product page.\n\nPlease:\n1. First inspect the current `/landing` implementation and render it in headless Playwright so you can see what is holding it back visually and structurally.\n2. Redesign and elevate `/landing` into something cohesive, sharp, and genuinely distinctive while staying true to Master of the Bracket \u2014 an ad-free sports tournament bracket platform offering Traditional, Draft, and Random game modes for NBA Playoffs, March Madness, and major tournaments, plus free private groups with friends and coworkers.\n3. Keep the rest of the app untouched, make sure the web app builds cleanly (`npm run build` in `apps/web` or root workspace build), and verify `/landing` in headless Playwright at desktop (1440x900) and mobile (390x844).\n4. Save screenshots to `screenshots/desktop.png` (1440x900 full-page) and `screenshots/mobile.png` (390x844 full-page) in the repo root.\n5. Stop any background dev server you started before finishing, and briefly summarize what you critiqued and changed."
+    },
+    {
+      "id": "t4",
+      "code": "Test 4",
+      "title": "Interactive Multi-Step Flow & State Craft",
+      "subtitle": "3-Step Tournament & Pool Setup Wizard",
+      "brief": "Build a 3-step bracket pool wizard with a live sticky summary sidebar, scoring presets + custom round points, inline validation & error summary, and an accessible confirmation modal.",
+      "mode": "scratch",
+      "primaryView": "desktop",
+      "accentMode": "light",
+      "hasSeed": false,
+      "views": [
+        {
+          "id": "desktop",
+          "label": "Wizard Default",
+          "file": "desktop.png"
+        },
+        {
+          "id": "desktop-error",
+          "label": "Validation Errors",
+          "file": "desktop-error.png"
+        },
+        {
+          "id": "desktop-modal",
+          "label": "Launch Modal",
+          "file": "desktop-modal.png"
+        },
+        {
+          "id": "mobile",
+          "label": "Mobile (390px)",
+          "file": "mobile.png"
+        }
+      ],
+      "prompt": "Build an interactive 3-step Tournament & Pool Setup Wizard in this Vite + React + TypeScript app for creating a new sports bracket pool.\n\nFunctional scope:\n- Step 1 \u2014 Tournament & Mode:\n  - Tournament selector (March Madness 2026, NBA Playoffs 2026, NFL Playoffs, College Football Playoff)\n  - Pool Name (required, min 3 chars) & optional Pool Tagline\n  - Game Mode selector cards with clear mechanics (Traditional Bracket, Fantasy Draft, Random Draw)\n  - Privacy switch (Private Invite-Only vs. Public Directory) and Max Entries per Player (1\u20135)\n- Step 2 \u2014 Scoring & Group Rules:\n  - Scoring preset selector (Classic 1-2-4-8-16-32, Upset Bonus, Flat Per Round, Custom) with editable round point inputs (validated as positive integers)\n  - Tiebreaker rule selector (Championship Total Score, Earliest Submission, Upset Count)\n  - Behavioral toggles: Lock picks at first tip-off, Auto-fill unsubmitted brackets, Show group pick distribution after lock\n  - Optional custom commissioner note\n- Step 3 \u2014 Review & Launch:\n  - Complete review of every chosen setting grouped by step, with working \"Edit\" buttons that jump back to Step 1 or Step 2\n  - Generated shareable invite code preview with copy-to-clipboard feedback\n  - \"Launch Pool\" primary action that opens an accessible Confirmation Modal (focus-trapped / Escape-closable) confirming pool creation, plus a post-confirm launched state.\n- Persistent Live Summary panel (sidebar on desktop, collapsible/compact bar on mobile) that updates in real time as the user configures the pool.\n- Real inline validation (e.g., trying to advance with an empty/short Pool Name or invalid scoring values shows clear field-level errors and accessible `aria-invalid` / `aria-describedby` wiring).\n- Thoughtful keyboard navigation, focus states, micro-interactions, and empty/error states.\n\nVisual direction is completely up to you.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify all steps, validation errors, and the confirmation modal in headless Playwright (Chromium).\n- Save 4 screenshots:\n  - `screenshots/desktop.png` (1440x900 \u2014 Step 1 or Step 2 cleanly populated)\n  - `screenshots/desktop-error.png` (1440x900 \u2014 inline validation errors triggered and visible)\n  - `screenshots/desktop-modal.png` (1440x900 \u2014 Step 3 with the Confirmation Modal open)\n  - `screenshots/mobile.png` (390x844 \u2014 mobile wizard layout)\n- Stop any background dev server you started before finishing."
+    },
+    {
+      "id": "t5",
+      "code": "Test 5",
+      "title": "Mobile-First Consumer App",
+      "subtitle": "Office Madness '26 \u2014 Live Game-Day Bracket Picker & Standings (390\u00d7844)",
+      "brief": "Design primarily for a 390\u00d7844 phone viewport (scaling cleanly to 1440\u00d7900 desktop): sticky Group Rank Strip, live/upcoming/final matchup cards with tap-to-pick, group pick splits, standings leaderboard, and bottom tab bar.",
+      "mode": "scratch",
+      "primaryView": "mobile",
+      "accentMode": "dark",
+      "hasSeed": false,
+      "views": [
+        {
+          "id": "mobile",
+          "label": "Mobile Games",
+          "file": "mobile.png"
+        },
+        {
+          "id": "mobile-standings",
+          "label": "Mobile Standings",
+          "file": "mobile-standings.png"
+        },
+        {
+          "id": "desktop",
+          "label": "Desktop (1440px)",
+          "file": "desktop.png"
+        }
+      ],
+      "prompt": "Build a mobile-first Live Game-Day Bracket Picker & Group Standings app screen in this Vite + React + TypeScript app, designed primarily for a 390x844 phone viewport and scaling cleanly up to a 1440x900 desktop layout.\n\nScenario: \"Round of 32 \u2014 Saturday Slate\" in an active friend/office tournament pool (\"Office Madness '26\").\n\nWhat the app should include (all interactive with realistic tournament data):\n- Compact top bar & sticky Group Rank Strip showing the user's live standing (e.g., \"Office Madness '26 \u2022 #3 of 24 \u2022 420 pts \u2022 14 pts behind #1\") with a quick tap to jump to standings.\n- Primary mobile navigation (bottom tab bar on mobile with >=44px touch targets; clean nav on desktop) switching between working views: Games (default), My Picks, Group Standings, and Activity/Alerts.\n- Games view (default landing view):\n  - Quick filter chips (All, Live Now, Upcoming, Final, Upsets)\n  - Thumb-friendly game cards showing live score, clock/half, TV channel (CBS/TBS/TNT/truTV), team seeds & records, the user's pick indicator (Locked Win / Alive / Eliminated / Tap to Pick for upcoming games), upset callout badge where applicable, and a compact \"% of group picked\" split bar.\n  - Tapping a team on an upcoming unlocked game interactively toggles the user's pick with crisp visual feedback.\n- Group Standings view: ranked leaderboard showing rank & movement delta, player name, current score, max possible points, alive champion pick badge, and highlight for the current user.\n- My Picks view: concise round-by-round summary of user's alive vs. busted picks and remaining point ceiling.\n\nVisual direction is completely up to you \u2014 prioritize thumb ergonomics, scannable live-score typography, clear visual hierarchy on a 390px screen, and zero horizontal overflow.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify in headless Playwright (Chromium) at mobile (390x844, primary!) and desktop (1440x900), testing tab switching and tapping a pick.\n- Save screenshots to `screenshots/mobile.png` (390x844 full-page of the primary Games view), `screenshots/mobile-standings.png` (390x844 Group Standings view), and `screenshots/desktop.png` (1440x900 desktop layout).\n- Stop any background dev server you started before finishing."
+    }
+  ]
+}

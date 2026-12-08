@@ -1,0 +1,141 @@
+{
+  "reviewerId": "human",
+  "reviewerName": "Jake (You)",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "F",
+          "third": null
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "E",
+          "third": null
+        },
+        "domain_fit": {
+          "first": "E",
+          "second": "D",
+          "third": null
+        },
+        "ux_polish": {
+          "first": "F",
+          "second": "E",
+          "third": null
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "E",
+      "note": "All of them were too bland. Not enough depth out of the gate. Needed more information and graphics."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "D",
+          "third": null
+        },
+        "layout_hierarchy": {
+          "first": "D",
+          "second": "A",
+          "third": null
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "C",
+          "third": null
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "F",
+          "third": null
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": null,
+      "note": "Very templated. Not enough differences in the data or approach of how to build this out. All were very dense"
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "B",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "C",
+          "second": "F",
+          "third": "A"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "B",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "A",
+          "second": "F",
+          "third": "C"
+        }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "A",
+      "note": "All good, some gave better taste on the copy. For example. E had a good reference to office pools. All looked good still needed more info for a main marketing page somehow"
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "D",
+          "second": "E",
+          "third": null
+        },
+        "layout_hierarchy": {
+          "first": "D",
+          "second": "E",
+          "third": null
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "E",
+          "third": null
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "E",
+          "third": null
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "E",
+      "note": "I loved the graphic selection on D & E. Overall, everything was very similar and these were the two I liked the most. D was better before it "
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "D",
+          "second": "E",
+          "third": null
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "C",
+          "third": null
+        },
+        "domain_fit": {
+          "first": "B",
+          "second": "D",
+          "third": null
+        },
+        "ux_polish": {
+          "first": "F",
+          "second": "A",
+          "third": null
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "D",
+      "note": ""
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "reviewerId": "neon",
+  "reviewerName": "Gemini 4 Neon",
+  "completedAt": "2026-12-08T18:26:00Z",
+  "overallSummary": "Across all five tests, the strongest entries pair authentic domain specificity with disciplined state and responsive craft rather than relying on boilerplate dark gradients or novelty themes. Daylight-first industrial and editorial palettes repeatedly stood out against generic SaaS conventions, while the best interactive flows surfaced real operational context—like candidate lane utilization, live scoring validation, and team-colored pick splits—without cluttering the viewport.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "F", "third": "C" },
+        "layout_hierarchy": { "first": "F", "second": "C", "third": "B" },
+        "domain_fit": { "first": "F", "second": "E", "third": "C" },
+        "ux_polish": { "first": "E", "second": "F", "third": "C" }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "E",
+      "note": "F nails Ignyte's practical Midwest consultancy identity in two seconds with its Excel-to-Orders hero graphic, razor-sharp navy-and-gold rhythm, and spotless mobile layout. E is a close runner-up with extraordinary bespoke product vignettes (freight inbox, C# code review diff) and an inline inquiry form, held back slightly by a large desktop whitespace gap and simplified mobile product showcase."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "E", "third": "B" },
+        "layout_hierarchy": { "first": "E", "second": "C", "third": "A" },
+        "domain_fit": { "first": "C", "second": "E", "third": "A" },
+        "ux_polish": { "first": "E", "second": "C", "third": "D" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "C",
+      "note": "E delivers unmatched floor-supervisor ergonomics by floating jammed and degraded lanes to the top of the table, showing candidate lane utilization inside the reroute picker, and fitting gauges, throughput drop, and named photo-eyes cleanly above the fold. C is a standout runner-up whose daylight kraft-and-rule industrial aesthetic feels authentically built for bright warehouse floors with crisp inline overflow indicators."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "F", "third": "B" },
+        "layout_hierarchy": { "first": "F", "second": "E", "third": "A" },
+        "domain_fit": { "first": "B", "second": "F", "third": "E" },
+        "ux_polish": { "first": "B", "second": "F", "third": "E" }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "B",
+      "note": "F elevates the seed most cohesively with a live Q4 upset bracket card, crystal-clear three-mode breakdowns, an unforgettable light-surface empty 728x90 ad-slot break, and flawless mobile scaling. B takes runner-up with electrifying broadcast sports energy and an interactive three-mode demo bracket directly in the hero, trading away only side-by-side mode scannability."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": { "first": "A", "second": "B", "third": "D" },
+        "layout_hierarchy": { "first": "D", "second": "E", "third": "A" },
+        "domain_fit": { "first": "B", "second": "A", "third": "F" },
+        "ux_polish": { "first": "D", "second": "F", "third": "E" }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "A",
+      "note": "D executes every state cleanly—crisp league-badged cards, clickable error summary links, an explicit lock-consequence confirmation modal with clear focus styling, and a tight mobile layout with collapsible summary and sticky CTA. A earns runner-up with cohesive collegiate pennant craft, generous desktop scannability, and equally polished error and modal states."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "C", "third": "D" },
+        "layout_hierarchy": { "first": "C", "second": "A", "third": "E" },
+        "domain_fit": { "first": "C", "second": "E", "third": "A" },
+        "ux_polish": { "first": "C", "second": "A", "third": "E" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "E",
+      "note": "C feels like a flagship shipped sports app, pairing authentic school-colored team badges and pick-split bars with a proactive open-picks alert, lock countdowns, and the only balanced three-column desktop grid. E is a strong runner-up with memorable varsity scoreboard numerals, crisp daylight contrast, and unmistakable editable and struck-through eliminated pick states."
+    }
+  }
+}

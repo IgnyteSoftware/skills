@@ -1,0 +1,63 @@
+{
+  "reviewerId": "fable",
+  "reviewerName": "Claude Fable 5.2",
+  "completedAt": "2026-12-08T18:27:04Z",
+  "overallSummary": "The strongest entries committed to one specific idea drawn from the product itself (a spreadsheet turning into an app, per-sensor photo-eye health, a pick-needed lock countdown) and then kept the palette and type under control around it. The weakest fell back on dark navy with orange glow, or on a theme so loud it fought the content. Across the tests, dense real data and honest state handling separated winners from runners-up more than typography did.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": { "first": "F", "second": "A", "third": "C" },
+        "layout_hierarchy": { "first": "F", "second": "B", "third": "C" },
+        "domain_fit": { "first": "F", "second": "E", "third": "C" },
+        "ux_polish": { "first": "F", "second": "C", "third": "B" }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "C",
+      "note": "F's hero shows a locked Orders_FINAL spreadsheet becoming a working approvals app, which sells the consultancy in one glance, and its navy and yellow grotesk system holds a clear rhythm down the whole page and on mobile. C is the more refined of the two cream serif entries thanks to its today/after problem cards, though its hero leaves the CTA stranded on the right."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "B", "third": "E" },
+        "layout_hierarchy": { "first": "B", "second": "E", "third": "A" },
+        "domain_fit": { "first": "E", "second": "C", "third": "B" },
+        "ux_polish": { "first": "E", "second": "A", "third": "B" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "B",
+      "note": "E reads like a real WCS console: severity-sorted lanes, timestamped fault codes, and an inspector that names each photo-eye by location and flags the blocked one, all without losing scannability. B is the tidiest dark layout with the best KPI and incident strip, but truncates more of the fault text a supervisor needs."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "C", "third": "B" },
+        "layout_hierarchy": { "first": "C", "second": "E", "third": "F" },
+        "domain_fit": { "first": "B", "second": "C", "third": "F" },
+        "ux_polish": { "first": "B", "second": "C", "third": "F" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "B",
+      "note": "C strips the seed's neon clutter down to one bracket, an outlined-type headline and a PICK / DRAFT / SPIN trio that makes the three modes unmissable, so it answers all three asks at once. B has the most brand energy and a tappable bracket demo with mode tabs in the hero, but the modes get no section of their own once you scroll."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": { "first": "B", "second": "A", "third": "D" },
+        "layout_hierarchy": { "first": "D", "second": "E", "third": "F" },
+        "domain_fit": { "first": "B", "second": "A", "third": "F" },
+        "ux_polish": { "first": "D", "second": "F", "third": "E" }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "A",
+      "note": "D is the most dependable wizard: linked error summary plus inline messages, a summary card whose scoring bars make round weights legible, and a launch modal that says what locks after the first player joins. A pairs a pennant summary and a friendly green palette with solid states, though marking all four tournament cards red on error is heavy-handed."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": { "first": "D", "second": "E", "third": "B" },
+        "layout_hierarchy": { "first": "C", "second": "B", "third": "D" },
+        "domain_fit": { "first": "C", "second": "E", "third": "A" },
+        "ux_polish": { "first": "C", "second": "B", "third": "A" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "B",
+      "note": "C puts the game-day essentials first: a '2 games need a pick, next locks in 12m' banner, team-colored badges, alive status with the score margin, and a desktop view that adds a 'Your slate' tally instead of stretching the phone layout. B is the most legible at arm's length with its yellow rank strip and blue pick rows, but it is plainer and carries less live context per card."
+    }
+  }
+}

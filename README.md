@@ -53,7 +53,10 @@ instructions.
 
 Install Antigravity first, so that `%USERPROFILE%\.gemini` exists. Then, from the clone,
 run `powershell -ExecutionPolicy Bypass -File .\scripts\update-agents.ps1`. It installs the plugin at
-`~/.gemini/config/plugins/ignyte/` with a copy of the skills and `rules/AGENTS.md`.
+`~/.gemini/config/plugins/ignyte/` with a copy of the skills, and copies `AGENTS.md` to
+`~/.gemini/AGENTS.md`, Antigravity's always-on global rules file. The script overwrites
+that file, so keep your own Gemini additions in `~/.gemini/GEMINI.md`, which Antigravity
+also loads.
 Antigravity on Windows does not load skills through links, so the plugin holds a copy.
 The script says when it skips an agent that is not installed.
 
@@ -77,7 +80,7 @@ Then start new agent sessions. Running sessions keep the skills they started wit
 |---|---|
 | Claude Code | `git pull`. It reads the skills from this checkout. |
 | Codex CLI | The script, which runs `codex plugin add ignyte@ignyte-software` again to refresh Codex's copy. |
-| Antigravity | The script, which copies the skills and `AGENTS.md` into the Gemini plugin. |
+| Antigravity | The script, which copies the skills into the Gemini plugin and `AGENTS.md` to `~/.gemini/AGENTS.md`. |
 
 When `shared/instructions/AGENTS.md` changes, copy it again to
 `%USERPROFILE%\.claude\CLAUDE.md` and `%USERPROFILE%\.codex\AGENTS.md`. The script leaves

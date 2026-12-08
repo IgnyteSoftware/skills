@@ -1,5 +1,0 @@
-interface:
-  display_name: "Prototype"
-  short_description: "Build a throwaway artifact to answer one design or behaviour question"
-policy:
-  allow_implicit_invocation: true

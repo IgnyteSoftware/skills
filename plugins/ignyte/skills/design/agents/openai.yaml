@@ -1,5 +1,0 @@
-interface:
-  display_name: "Design"
-  short_description: "Design or restyle a screen, component, page, or app on any stack"
-policy:
-  allow_implicit_invocation: true

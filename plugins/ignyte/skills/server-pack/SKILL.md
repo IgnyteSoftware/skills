@@ -1,39 +1,30 @@
 ---
 name: server-pack
-description: Use when something must run on an Ignyte Windows server such as IGNYTESERVER2, when the user asks for a pack or a script to run on one, or when you could reach one yourself by SSH, WinRM or a runner.
+description: Use when something must run on an Ignyte Windows server such as IGNYTESERVER2, or when you could reach one by SSH, WinRM or a runner.
 ---
 
 # Server pack
 
-You have no session on an Ignyte Windows server. The user runs server work themselves, as
-Administrator in a remote desktop session. Do not connect to a server by SSH, WinRM, a
-runner or any other route, and do not set one up, unless the user says so for this
-task. A route that happens to work is not permission. A Hub Agent job is different:
-you queue it and the user approves it with a passkey, so use one when the Hub has an
-operation for the work.
+The user runs server work themselves, as Administrator in a remote desktop session.
+Don't connect to a server by SSH, WinRM, a runner or any other route unless the user
+says so for this task; a route that happens to work isn't permission. When the Hub has
+an Agent job for the work, queue that instead: the user approves it with a passkey.
 
-The server has no git, no `gh` and no checkout, so everything a run needs travels in
-one zip, the pack.
+The server has no git, no `gh` and no checkout, so everything travels in one zip.
 
-1. Build `<what>-pack.zip` in a temp folder outside the repository. It holds a
-   `run.ps1` at the zip's root, and every script and file `run.ps1` uses, taken
-   unchanged from the commit they belong to. Write for Windows PowerShell 5.1, which is
-   what the server has. `run.ps1` starts with `$ErrorActionPreference = 'Stop'` and
-   checks `$LASTEXITCODE` after each native tool. Without that a failed run exits 0,
-   and the block below deletes the zip as if it had worked. `run.ps1` runs with the
-   unpacked folder as its working directory, and ends with one line that states
-   success. A step that deletes or overwrites
-   first prints what it will change and waits for the user to type a confirmation. A
-   script that needs a secret prompts for it on the server; a secret never goes in the
-   pack or the chat.
-2. Run what you can on your own machine under `powershell.exe`, at least a parse of
-   every script. A failure on the server costs the user a round trip. Say what you
-   could not test.
-3. Give the user the zip's path and SHA-256, and ask them to copy it to their
-   `Downloads` folder on the server, which you name.
-4. Give one block to paste into an elevated Windows PowerShell there, and the success
-   line to expect. The user wants one paste that checks, runs and cleans up, not a
-   walkthrough:
+1. Build `<what>-pack.zip` in a temp folder outside the repository, with `run.ps1` at
+   its root and every file it uses, unchanged from their commit. Target Windows
+   PowerShell 5.1. `run.ps1` starts with `$ErrorActionPreference = 'Stop'` and checks
+   `$LASTEXITCODE` after each native tool, or a failed run exits 0 and the block below
+   deletes the zip. It ends with one success line. A step that deletes or overwrites
+   prints what it will change and waits for a typed confirmation. A secret is prompted
+   for on the server, never put in the pack or the chat.
+2. Parse every script locally under `powershell.exe`, run what you can, and say what you
+   couldn't test.
+3. Give the zip's path and SHA-256, and ask the user to copy it to `Downloads` on the
+   named server.
+4. Give this one block to paste into an elevated Windows PowerShell, and the success
+   line to expect:
 
    ```powershell
    & {
@@ -64,17 +55,12 @@ one zip, the pack.
    }
    ```
 
-   The block removes the unpacked folder every time, and the zip after a success. It
-   keeps the zip after a failure so that a second paste runs it again.
-5. The user pastes the output back. Read it before you say the work is done.
+   It keeps the zip after a failure so a second paste runs it again.
+5. Read the output the user pastes back before you say it's done.
 
-`run.ps1` also removes what it creates outside that folder and does not need
-afterwards, such as scratch databases and staging copies. When something must stay,
-for a way back or a second run, name each item and its path in your reply and give the
-block that removes it in the same reply. Leftovers with a cleanup promised for later
-have stayed on the server.
+`run.ps1` removes what it creates outside its folder, such as scratch databases. When
+something must stay, name each item and its path and give the block that removes it in
+the same reply.
 
-A check that only reads, or a fix of a few lines, needs no pack. Give it as one block
-to paste, and say that it only reads when that is true.
-
-Report what ran, what the output showed, and every path the work left on the server.
+A check that only reads, or a fix of a few lines, needs no pack: give one block to
+paste, and say when it only reads.

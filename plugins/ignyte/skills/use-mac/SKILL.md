@@ -16,7 +16,8 @@ sudo or Homebrew; ask an Ignyte admin for a missing system tool rather than inst
 a private copy, which would drift from CI.
 
 Each account should have an iPhone simulator and the Android emulator
-`Pixel_10_API_36`. To create the emulator, run
+`Pixel_10_API_36`. To create a missing simulator, run `xcrun simctl create` with the
+newest runtime from `xcrun simctl list runtimes`. To create the emulator, run
 `echo no | avdmanager create avd -n Pixel_10_API_36 -k "system-images;android-36;google_apis_playstore;arm64-v8a" -d pixel_10`,
 then add `hw.ramSize=2048` to `~/.android/avd/Pixel_10_API_36.avd/config.ini`. Three
 developers share the Mac's memory, so never raise an emulator above 2 GB, and shut

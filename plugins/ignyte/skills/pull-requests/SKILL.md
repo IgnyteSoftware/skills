@@ -39,8 +39,8 @@ isn't watching. Full send ends with the PR merged. Full stop ends with it ready 
 unmerged: never merge, turn on auto-merge or join a merge queue.
 
 The grant lets you run the app, a browser or a simulator for proof without asking, and
-force-push a branch this task created after a rebase: record the remote head SHA,
-rebase, then push with `--force-with-lease=<branch>:<sha>`, and stop if it's refused.
+force-push a branch this task created after a rebase: pull the branch first so it
+contains the remote head, record that SHA, rebase, then push with `--force-with-lease=<branch>:<sha>`, and stop if it's refused.
 It doesn't cover production, deleting data, anything outside the repo, or closing PRs.
 Prove the change yourself before the PR and each fix before you push it. Ask, with the
 host's question tool, only when you can't prove the change or get it ready, or the next

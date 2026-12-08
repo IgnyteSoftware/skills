@@ -6,10 +6,20 @@ description: Use when building or running iOS, iPadOS, macOS or .NET MAUI Apple 
 # Use the Mac
 
 Apple builds and iOS simulators run on IGNYTEMAC1, a shared Mac mini. Each developer
-has a standard macOS account there that T3 reaches as their IGNYTEMAC1 SSH environment.
-Run Mac commands in a thread in that environment, not through "Link a machine". If the
-developer has no such environment, or SSH or the host key fails, follow
-[setup](references/setup.md).
+has a standard macOS account there, reached over SSH as `ssh ignytemac1`. If that
+alias, the host key or T3's device host is missing, follow [setup](references/setup.md).
+
+Work through T3 whenever T3's device tools are loaded, unless the developer asks for
+plain SSH. T3 reaches the Mac in two ways, and a thread on the PC needs only the first:
+
+- Device host `ignytemac1`. `device_list` shows the Mac's simulators and emulators, and
+  `device_open` streams one to the developer's Device panel. Drive it with the
+  `agent-device` command that returns, and build and install over `ssh ignytemac1`.
+- SSH environment IGNYTEMAC1. A thread there runs on the Mac itself. Only the developer
+  can start one, from T3's UI; `t3_thread_launch` and "Link a machine" can't reach it.
+
+Without T3, run everything over `ssh ignytemac1`. Drive devices with `xcrun simctl` and
+`adb`, and copy screenshots back with `scp` to look at them.
 
 `/etc/zshenv` sets the SDK paths, so run commands in zsh. Developer accounts can't use
 sudo or Homebrew; ask an Ignyte admin for a missing system tool rather than installing

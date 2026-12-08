@@ -42,16 +42,17 @@ points. Never read or send a private key.
    it as UTF-8 without a BOM, because OpenSSH on Windows misreads a BOM. Check it with `ssh -o BatchMode=yes ignytemac1 whoami`.
 Stop here if the developer doesn't use T3: plain SSH now works.
 
-5. T3 environment. The developer goes to Settings → Environments → Add environment →
-   SSH, enters host `ignytemac1` and name `IGNYTEMAC1`, and connects. The first
-   connection installs T3's runtime on the Mac and is slow.
-6. T3 device host. This is what lets a thread on the PC stream the Mac's devices; the
-   environment alone doesn't. The developer goes to Settings → Devices → Add device
-   host, enters name `IGNYTEMAC1` and SSH target `ignytemac1`, and runs the connection
-   check. T3 saves it as `deviceHosts` in `%USERPROFILE%\.t3\userdata\settings.json`
-   and reloads that file live, so you can add the same entry there with id
-   `ignytemac1` if the developer asks. It needs `node` on the Mac's non-interactive
-   SSH PATH, which fnm provides; check with `ssh ignytemac1 'command -v node'`.
+5. T3 device host. This is what lets a thread on the PC stream the Mac's devices. The
+   developer goes to Settings → Devices → Add device host, enters name `IGNYTEMAC1`
+   and SSH target `ignytemac1`, and runs the connection check. T3 saves it as
+   `deviceHosts` in `%USERPROFILE%\.t3\userdata\settings.json` and reloads that file
+   live, so you can add the same entry there with id `ignytemac1` if the developer
+   asks. It needs `node` on the Mac's non-interactive SSH PATH, which fnm provides;
+   check with `ssh ignytemac1 'command -v node'`.
+6. T3 environment, optional. Only a developer who wants threads that run on the Mac
+   itself needs it. They go to Settings → Environments → Add environment → SSH, enter
+   host `ignytemac1` and name `IGNYTEMAC1`, and connect. The first connection installs
+   T3's runtime on the Mac and is slow.
 7. Devices. Setup is done when `device_list` shows host `ignytemac1` with
    `Pixel_10_API_36` and an iPhone simulator you can open and screenshot. If either is
    missing, create it as the skill describes. The first `device_open` installs T3's

@@ -1,5 +1,0 @@
-interface:
-  display_name: "Design Review"
-  short_description: "Critique UI from screenshots in a fresh context"
-policy:
-  allow_implicit_invocation: true

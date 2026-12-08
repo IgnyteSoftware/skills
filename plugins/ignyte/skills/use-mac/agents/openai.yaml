@@ -1,5 +1,5 @@
 interface:
   display_name: "Use the Mac"
-  short_description: "Build, test and run apps on the shared Mac"
+  short_description: "Connect to, build, test and run apps on the shared Mac"
 policy:
   allow_implicit_invocation: true

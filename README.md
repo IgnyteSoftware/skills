@@ -6,29 +6,18 @@ Shared engineering skills and global agent instructions for Ignyte Software, ins
 
 | Skill | Use it for |
 |---|---|
-| `explore` | Turning a fuzzy idea into decided ground before anything is built |
-| `research` | Settling a fact, comparing options, or learning how something works |
-| `handbook` | Reading Ignyte's business handbook through the Hub, and proposing what it lacks |
-| `mac-setup` | Connecting a developer's T3 Code to the shared Mac IGNYTEMAC1 over SSH |
-| `server-pack` | Running work on an Ignyte server through a pack the user uploads, runs and cleans up |
-| `use-mac` | Building and running iOS, macOS and MAUI apps, simulators and macOS CI on IGNYTEMAC1 |
-| `spec` | Writing a contract for a change too large or shared for one issue |
-| `prototype` | Building a throwaway mock-up to settle a design or behaviour question |
-| `issues` | Writing, splitting, and triaging GitHub issues |
-| `pull-requests` | Opening, describing, babysitting, and merging pull requests |
-| `full-send` | Carrying a change to a merged PR (`full send`) or ready to merge (`full stop`) unattended |
-| `coordinate` | Running several agents to deliver a batch of features, issues, or PRs |
+| `review` | Reviewing a diff or PR with a cross-family reviewer, review loops, sol loops, or councils |
+| `pull-requests` | Opening, describing, babysitting, and merging PRs, including `full send` and `full stop` |
 | `pr-media` | Attaching screenshots and videos to PRs with `gh --attach` |
-| `review` | Reviewing a diff/PR, running bounded review loops, sol loops, or councils |
-| `diagnose` | Reproducing a bug, crash, or slowdown and finding its root cause |
-| `design` | Designing or restyling UI from a product's `DESIGN.md` |
-| `design-review` | Critiquing UI from screenshots in a fresh context |
+| `coordinate` | Running several agents to deliver a batch of features, issues, or PRs |
+| `issues` | Writing, splitting, and triaging GitHub issues |
 | `database-changes` | Changing SQL Server tables and writing migrations or release scripts |
-| `writing` | Tightening prose people will read into plain, concrete language |
+| `repo-setup` | Creating, setting up, repairing, or auditing a repository against `IgnyteSoftware/templates` |
+| `server-pack` | Running work on an Ignyte server through a pack the user uploads, runs and cleans up |
+| `use-mac` | Connecting to IGNYTEMAC1 and building iOS, macOS and MAUI apps, simulators and macOS CI there |
+| `handbook` | Reading Ignyte's business handbook through the Hub, and proposing changes |
+| `writing` | Tightening prose people will read |
 | `writing-for-agents` | Writing and maintaining skills, `AGENTS.md`, and agent instructions |
-| `repo-setup` | Creating a repository or starting the real build of an app, or setting up, repairing, or auditing one against `IgnyteSoftware/templates` |
-| `modern-web-guidance` | Looking up modern HTML, CSS, and client-side JS patterns before writing web UI (vendored from [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance), Apache-2.0) |
-| `chrome-extensions` | Building and publishing Manifest V3 Chrome extensions (vendored from the same upstream) |
 
 ## Installation
 
@@ -64,7 +53,10 @@ instructions.
 
 Install Antigravity first, so that `%USERPROFILE%\.gemini` exists. Then, from the clone,
 run `powershell -ExecutionPolicy Bypass -File .\scripts\update-agents.ps1`. It installs the plugin at
-`~/.gemini/config/plugins/ignyte/` with a copy of the skills and `rules/AGENTS.md`.
+`~/.gemini/config/plugins/ignyte/` with a copy of the skills, and copies `AGENTS.md` to
+`~/.gemini/AGENTS.md`, Antigravity's always-on global rules file. The script overwrites
+that file, so keep your own Gemini additions in `~/.gemini/GEMINI.md`, which Antigravity
+also loads.
 Antigravity on Windows does not load skills through links, so the plugin holds a copy.
 The script says when it skips an agent that is not installed.
 
@@ -88,7 +80,7 @@ Then start new agent sessions. Running sessions keep the skills they started wit
 |---|---|
 | Claude Code | `git pull`. It reads the skills from this checkout. |
 | Codex CLI | The script, which runs `codex plugin add ignyte@ignyte-software` again to refresh Codex's copy. |
-| Antigravity | The script, which copies the skills and `AGENTS.md` into the Gemini plugin. |
+| Antigravity | The script, which copies the skills into the Gemini plugin and `AGENTS.md` to `~/.gemini/AGENTS.md`. |
 
 When `shared/instructions/AGENTS.md` changes, copy it again to
 `%USERPROFILE%\.claude\CLAUDE.md` and `%USERPROFILE%\.codex\AGENTS.md`. The script leaves

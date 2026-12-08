@@ -19,8 +19,8 @@ Studio.
 - **All or nothing:** `SET XACT_ABORT ON`, one transaction, and `TRY`/`CATCH` with
   `THROW`. Check prerequisites first, and stop with a message that names the script
   that must run first. A long backfill is the exception: it runs on its own, commits
-  one batch at a time, and a rerun continues from the rows still to do. The skill says
-  how to run it.
+  one batch at a time, and a rerun continues from the rows still to do. The skill's
+  long-lock rules say how to run it.
 - **One batch inside the `TRY`:** put every statement after the prerequisite checks
   inside the `TRY`. Create procedures, views and functions, and run statements that use
   a column the script adds, through `sp_executesql`. SQL Server compiles a whole batch

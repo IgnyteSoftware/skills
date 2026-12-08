@@ -26,10 +26,13 @@ if (Test-Path $gemini) {
                 throw "$p is a link. Remove only the link with 'cmd /c rmdir', then run this again."
             }
         }
-        New-Item -ItemType Directory -Force (Join-Path $plugin 'rules') | Out-Null
+        New-Item -ItemType Directory -Force $plugin | Out-Null
         robocopy (Join-Path $repo 'plugins\ignyte\skills') $dst /MIR /XJ /NFL /NDL /NJH /NJS /NP | Out-Null
         if ($LASTEXITCODE -ge 8) { throw "robocopy failed with exit code $LASTEXITCODE" }
-        Copy-Item (Join-Path $repo 'shared\instructions\AGENTS.md') (Join-Path $plugin 'rules\AGENTS.md') -Force
+        # Antigravity silently drops a rules/*.md file that has no frontmatter, so the
+        # instructions go in its always-on global file instead.
+        Copy-Item (Join-Path $repo 'shared\instructions\AGENTS.md') (Join-Path $gemini 'AGENTS.md') -Force
+        Remove-Item (Join-Path $plugin 'rules\AGENTS.md') -ErrorAction SilentlyContinue
         $manifest = Join-Path $plugin 'plugin.json'
         if (-not (Test-Path $manifest)) {
             '{ "name": "ignyte", "author": "Ignyte Software", "repository": "https://github.com/IgnyteSoftware/skills" }' | Set-Content $manifest

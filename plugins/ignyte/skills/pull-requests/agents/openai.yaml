@@ -1,5 +1,5 @@
 interface:
   display_name: "Pull Requests"
-  short_description: "Open an Ignyte pull request, carry it to ready, and merge it when asked"
+  short_description: "Open an Ignyte pull request, carry it to ready, and merge it when asked, including full send and full stop"
 policy:
   allow_implicit_invocation: true

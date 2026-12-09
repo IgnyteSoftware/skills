@@ -1,8 +1,8 @@
 # Connecting to IGNYTEMAC1
 
 Each developer reaches their own standard account on IGNYTEMAC1, a shared Mac mini,
-from T3 Code on their Windows PC. They connect over SSH through the company tailnet, as
-an SSH environment in T3. "Link a machine" fails for the Mac, because each account's T3
+from their Windows PC. They connect over SSH through the company tailnet, directly or
+through T3 Code. "Link a machine" fails for the Mac, because each account's T3
 there is reachable only over SSH. Do not suggest turning on remote access in the Mac's
 T3, because that opens the account to the network.
 
@@ -40,12 +40,23 @@ points. Never read or send a private key.
    `HostName`, `User <user>`, `IdentityFile ~/.ssh/id_ed25519`, `IdentitiesOnly yes` and
    `ServerAliveInterval 30`. `IdentitiesOnly` stops SSH offering other keys first. Save
    it as UTF-8 without a BOM, because OpenSSH on Windows misreads a BOM. Check it with `ssh -o BatchMode=yes ignytemac1 whoami`.
-5. T3. The developer goes to Settings → Environments → Add environment → SSH, enters
-   host `ignytemac1` and name `IGNYTEMAC1`, and connects. The first connection installs
+Stop here if the developer doesn't use T3: plain SSH now works.
+
+5. T3 device host. This is what lets a thread on the PC stream the Mac's devices. The
+   developer goes to Settings → Devices → Add device host, enters name `IGNYTEMAC1`
+   and SSH target `ignytemac1`, and runs the connection check. T3 saves it as
+   `deviceHosts` in `%USERPROFILE%\.t3\userdata\settings.json` and reloads that file
+   live, so you can add the same entry there with id `ignytemac1` if the developer
+   asks. It needs `node` on the Mac's non-interactive SSH PATH, which fnm provides;
+   check with `ssh ignytemac1 'command -v node'`.
+6. T3 environment, optional. Only a developer who wants threads that run on the Mac
+   itself needs it. They go to Settings → Environments → Add environment → SSH, enter
+   host `ignytemac1` and name `IGNYTEMAC1`, and connect. The first connection installs
    T3's runtime on the Mac and is slow.
-6. Devices. Setup is done when `device_list` shows the Mac with `Pixel_10_API_36` and an
-   iPhone simulator you can open and screenshot. If either is missing, create it as the
-   skill describes.
+7. Devices. Setup is done when `device_list` shows host `ignytemac1` with
+   `Pixel_10_API_36` and an iPhone simulator you can open and screenshot. If either is
+   missing, create it as the skill describes. The first `device_open` installs T3's
+   device tools on the Mac and is slow.
 
 If SSH says `Permission denied (publickey)`, the key is not installed yet or SSH is
 offering a different key. The Mac refuses passwords.

@@ -37,16 +37,28 @@ public documentation portals.
 - **Container:** `1160px` max width for showcase/capability sections; `680–840px`
   single column for reading articles.
 - **Surfaces:** `14–20px` radius on marketing cards, `1px solid #e2e8f0` border, subtle
-  blue-tinted shadow (`0 10px 30px rgba(60, 114, 157, 0.06)`).
-- **Motion:** `cubic-bezier(.16, 1, .3, 1)`, wrapped in
+  blue-tinted shadow (`0 10px 30px rgba(60, 114, 157, 0.06)`). On dark anchor bands
+  (`#0e1726`), keep dark `#162338` surfaces with subtle rim highlights
+  (`rgba(255, 255, 255, 0.08)`–`0.14`) rather than placing stark pure-white cards onto
+  dark navy.
+- **Motion:** `cubic-bezier(.16, 1, .3, 1)` for CSS transitions or lightweight motion
+  primitives (`motion` / `framer-motion`) on interactive hero slices, wrapped in
   `@media (prefers-reduced-motion: no-preference)`.
 
 ### Content & Visual Depth
 
 - Lead with the customer's concrete business problem; mention technology stack in a
   "how we build" context rather than the hero headline.
-- Back hero and capability claims with bespoke product visuals (before-to-after boards,
-  workflow diagrams, real UI vignettes) instead of generic icon-only filler cards.
+- Choose either a crisp **light editorial hero** (`#f7f9fb` canvas with subtle grid or
+  surface depth, generous `#0f172a` Figtree display type, `#c25510` CTA, and a layered
+  before-to-after UI transformation visual) or a **dark anchor hero** (`#0e1726` with
+  `#ff7d27` accent and `#162338` dark-surface visuals).
+- Use `#0e1726` dark anchor bands (owners/trust, closing CTA) between crisp light
+  sections (`#f7f9fb` / `#ffffff`) with asymmetric splits so sections hold editorial
+  rhythm; keep multi-item galleries grid-balanced (no orphan single-card rows).
+- Reuse real Ignyte assets (logos, `Figtree` fonts, real product captures) whenever
+  present in the repository, and back hero and capability claims with layered product UI
+  vignettes or interactive domain previews instead of generic icon-only filler cards.
 - Keep proof honest: never invent fake clients, testimonials, metrics, street
   addresses, or speed multiples.
 

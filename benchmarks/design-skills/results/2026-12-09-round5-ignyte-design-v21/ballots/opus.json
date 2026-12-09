@@ -1,0 +1,63 @@
+{
+  "reviewerId": "opus",
+  "reviewerName": "Claude Opus 5.5",
+  "completedAt": "2026-12-09T10:20:00Z",
+  "overallSummary": "The field is tightly bunched: most entries are competent, so the wins came from domain-specific detail rather than surface polish, such as a lockout interlock before Clear Fault, per-pick point stakes with lock countdowns, and spreadsheet-chaos hero mocks that tell the consultancy's story. The cream-plus-serif-italic-plus-terracotta look recurs often enough to read as a default, while the stronger entries committed to a distinct palette and carried it through empty, error and secondary states. Visible defects such as a clipped desktop sidebar title and a mobile bracket hero cut off at the edge cost entries places.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": { "first": "A", "second": "D", "third": "B" },
+        "layout_hierarchy": { "first": "D", "second": "B", "third": "A" },
+        "domain_fit": { "first": "A", "second": "D", "third": "F" },
+        "ux_polish": { "first": "D", "second": "F", "third": "A" }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "A",
+      "note": "D pairs a crisp navy/orange system with a spreadsheet-to-app hero mock and an interactive problem picker with before/after panels, so the offer is concrete and scannable on desktop and mobile. A's bold navy/yellow identity and locked-spreadsheet hero are the most ownable, but its long problem list is less structured than D's."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": { "first": "B", "second": "D", "third": "C" },
+        "layout_hierarchy": { "first": "B", "second": "C", "third": "D" },
+        "domain_fit": { "first": "C", "second": "D", "third": "F" },
+        "ux_polish": { "first": "C", "second": "B", "third": "D" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "B",
+      "note": "C's inspector reads like real floor software: written recovery steps, Clear Fault gated behind a 'jam cleared, lockout released' checkbox, a reroute target picker showing utilization, and per-eye photo-eye health. B is the cleanest overall console, with a strong incident strip and a disabled Pause that explains why, and is a close second."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "E", "third": "F" },
+        "layout_hierarchy": { "first": "C", "second": "A", "third": "E" },
+        "domain_fit": { "first": "C", "second": "A", "third": "F" },
+        "ux_polish": { "first": "C", "second": "B", "third": "A" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "A",
+      "note": "C makes game-mode clarity the hero, with tabbed Traditional/Draft/Random over a live bracket showing called/busted/playing states and a 4/6 'Alive' readout, plus a strong orange-on-navy energy that holds on mobile. A's struck-through 'ads' headline and its empty-ad-slot section turn the product's main promise into a memorable brand device."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": { "first": "D", "second": "B", "third": "F" },
+        "layout_hierarchy": { "first": "D", "second": "C", "third": "F" },
+        "domain_fit": { "first": "E", "second": "B", "third": "A" },
+        "ux_polish": { "first": "B", "second": "A", "third": "C" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "D",
+      "note": "B carries state through every surface: the error summary, inline field error and live-summary readiness checklist all agree, and the launch modal restates mode, access, scoring and tiebreaker before 'Confirm & launch'. D is the most refined visually, with a warm canvas, dark summary card, rising-bar scoring chart and clean modal, but its validation states are simpler."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": { "first": "F", "second": "E", "third": "C" },
+        "layout_hierarchy": { "first": "F", "second": "E", "third": "A" },
+        "domain_fit": { "first": "F", "second": "C", "third": "E" },
+        "ux_polish": { "first": "F", "second": "C", "third": "E" }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "C",
+      "note": "F feels most like a game-day app: a '2 games need a pick, next locks in 12m' nudge, per-game lock countdowns, team marks, clear Alive/Upset states, a points/behind/max standings header, and a desktop that scales into a tidy three-column slate. C stands out for stakes-forward picking, with '+22 pts' on each team, 'locks in 12 min' and ahead/behind-you standings."
+    }
+  }
+}

@@ -85,4 +85,6 @@ Points per category: `1st = 3`, `2nd = 2`, `3rd = 1`. Overall test pick: `winner
 - [2026-12-08 Round 2 Baseline](results/2026-12-08-round2/REPORT.md) — 6 public arms × 5 tests,
   judged blindly by Jake + Claude Fable 5.2 + Claude Opus 5.5 + GPT 6.0 Astra + Gemini 4 Neon.
 - [2026-12-08 Round 3: `ignyte:design` Head-to-Head](results/2026-12-08-round3-ignyte-design/REPORT.md) —
-  tailored `ignyte:design` vs. top 5 Round 2 arms (`#1` overall at `42.9`, `#1` when firing at `42.8`, `5/5` auto-trigger).
+  tailored `ignyte:design` v1 vs. top 5 Round 2 arms (`#1` overall at `42.9`, `#1` when firing at `42.8`, `5/5` auto-trigger).
+- [2026-12-09 Round 5: `ignyte:design` v2.1 Framework](results/2026-12-09-round5-ignyte-design-v21/REPORT.md) —
+  four-step design framework (3 surface archetypes, interactive reference discovery, pixel critique pass) vs. `v1` and top 4 public arms (`#1` overall at `51.6` vs. `v1` `32.5` and `Anthropic + Vercel` `30.7`, `5/5` auto-trigger, `73.6` avg items).

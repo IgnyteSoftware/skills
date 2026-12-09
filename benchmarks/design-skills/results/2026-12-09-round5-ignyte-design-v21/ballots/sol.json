@@ -1,0 +1,143 @@
+{
+  "reviewerId": "sol",
+  "reviewerName": "GPT 6.1 Sol",
+  "completedAt": "2026-12-09T10:19:12Z",
+  "overallSummary": "The strongest designs paired a distinct visual identity with clear, domain-specific information rather than relying on decoration alone. Responsive composition, readable status treatments, and useful secondary states separated the leaders; oversized mobile headers, cramped bracket labels, and excessive empty space weakened otherwise attractive entries. These rankings reflect the supplied screenshots, including validation, inspector, modal, and standings views.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "E",
+          "second": "D",
+          "third": "B"
+        },
+        "layout_hierarchy": {
+          "first": "D",
+          "second": "E",
+          "third": "B"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "F",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "F",
+          "third": "E"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "E",
+      "note": "D best connects the consultancy's promise to concrete spreadsheet, approval, and integration illustrations, with clear calls to action and a well-adapted mobile layout. E is the runner-up for its restrained warm palette, confident serif typography, and consistently readable service and process sections."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "B",
+          "second": "C",
+          "third": "E"
+        },
+        "layout_hierarchy": {
+          "first": "B",
+          "second": "C",
+          "third": "D"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "D",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "B",
+          "third": "F"
+        }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "C",
+      "note": "B offers the best overall balance of legible telemetry, easily scanned incident rows, and a clearly structured inspector that explains the stopped-lane state. C follows closely, with particularly strong operational guidance, explicit fault-clearance confirmation, and useful rerouting controls."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "F",
+          "second": "E",
+          "third": "D"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "F",
+          "third": "B"
+        },
+        "domain_fit": {
+          "first": "F",
+          "second": "D",
+          "third": "C"
+        },
+        "ux_polish": {
+          "first": "A",
+          "second": "E",
+          "third": "B"
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "E",
+      "note": "F combines an energetic sports identity with a strong central hero, bracket framing, and distinct illustrated explanations of the three modes. E is a close runner-up for its unusually clear, restrained bracket-led composition and excellent contrast and reading hierarchy across desktop and mobile."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "F",
+          "second": "D",
+          "third": "E"
+        },
+        "layout_hierarchy": {
+          "first": "D",
+          "second": "C",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "F",
+          "second": "D",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "C",
+          "third": "E"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "F",
+      "note": "D delivers the most balanced wizard: clear selection states, efficient mobile tournament cards, a readable live summary, specific validation, and a confirmation that explains when settings lock. F is the runner-up for its confident typography and compact desktop form, though its stacked mobile footer and summary feel more crowded."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "E",
+          "second": "F",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "E",
+          "third": "A"
+        },
+        "domain_fit": {
+          "first": "E",
+          "second": "F",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "F",
+          "second": "E",
+          "third": "A"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "F",
+      "note": "E wins through its distinctive warm scoreboard styling, recognizable team colors, clear pick states, and especially useful standings controls and champion-status labels. F is the runner-up, with the strongest missing-pick and deadline prompt plus an efficient desktop grid, although its muted secondary text is less immediately readable."
+    }
+  }
+}

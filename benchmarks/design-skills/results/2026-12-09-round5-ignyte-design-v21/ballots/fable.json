@@ -1,0 +1,143 @@
+{
+  "reviewerId": "fable",
+  "reviewerName": "Claude Fable 5.2",
+  "completedAt": "2026-12-09T10:20:34Z",
+  "overallSummary": "The strongest entries commit to one clear idea and a restrained palette, then prove it with product-specific detail: a spreadsheet turning into an app, a lockout checkbox before Clear Fault, a lock timer on a matchup card. The weaker ones are competent but interchangeable: cream-serif-terracotta editorial pages, glowing dark SaaS shells and card grids that could belong to any product. State craft separated the app tests more than colour did, especially summaries that react to errors and disabled controls that say why.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "E",
+          "third": "F"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "D",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "A",
+          "third": "F"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "F",
+          "third": "A"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "D",
+      "note": "A has the most distinctive and least templated identity: navy and yellow, a spreadsheet-to-app hero illustration, and ruled editorial lists instead of card grids. D is the richest on content and interaction, with a problem picker, before/after panels and named founders, but it leans on generic SaaS cards."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "C",
+          "third": "F"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "C",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "D",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "B",
+          "third": "D"
+        }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "A",
+      "note": "C reads like a real floor console: fault remedy text, a 'jam physically cleared, lockout released' checkbox gating Clear Fault, and a clean KPI, incident and table stack. A is the most space-efficient and restrained layout, keeping KPIs, incidents, table and inspector in one view."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "E",
+          "second": "F",
+          "third": "A"
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "E",
+          "third": "A"
+        },
+        "domain_fit": {
+          "first": "A",
+          "second": "F",
+          "third": "D"
+        },
+        "ux_polish": {
+          "first": "B",
+          "second": "F",
+          "third": "A"
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "A",
+      "note": "F raises energy and hierarchy the most, with a bracket-flanked hero, numbered mode rows with visuals and the big struck-through 'No ads / buy-ins / catch' block. A is close behind on the strength of its live-score bracket hero and the witty empty ad-slot section; E is the most original rethink but the calmest."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "D",
+          "third": "F"
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "C",
+          "third": "A"
+        },
+        "domain_fit": {
+          "first": "A",
+          "second": "E",
+          "third": "D"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "A",
+          "third": "E"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "F",
+      "note": "A has a real brand voice (condensed type, navy and yellow, a ticket-style summary) and its live summary shows '?' and 'Needs fixing' when fields are invalid, though its error banner lacks jump links. F is the most polished and compact of the cream-and-rust group, with clear selection states and a tidy two-column form."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "C",
+          "second": "E",
+          "third": "D"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "A",
+          "third": "D"
+        },
+        "domain_fit": {
+          "first": "F",
+          "second": "E",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "F",
+          "second": "E",
+          "third": "A"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "F",
+      "note": "E is warm, legible and thoughtful on both sizes: team-colour splits, dashed tap-to-pick targets, a Find me button and champion-alive filter on standings, and a desktop layout that is redesigned instead of stretched. F has the best game-day urgency, with a 'games need a pick, next locks in 12m' banner and per-card lock timers, in a denser dark theme."
+    }
+  }
+}

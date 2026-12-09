@@ -30,8 +30,19 @@ Agent work has no meaningful duration.
 
 ## Comments
 
-Comment only what is hard to follow or looks wrong on purpose, and say why. Use one or
-two short sentences in plain words.
+Write no comment by default. Comments go stale, nothing enforces them, and the next
+agent copies what they excuse. Keep one only for behaviour of a platform, vendor or
+protocol we can't change, a doc comment that defines a public contract, a link to the
+issue or decision behind a constraint the code can't show, or a licence header.
+
+A comment that would explain a surprise in our own code, or why a workaround is fine,
+means the code is wrong: fix the code, or report it.
+
+## Rules and notes
+
+When you're corrected for something a type, a lint, a test or a script can check, add
+that check, not another written rule. Don't save plans, notes or analysis files into a
+repository unless the developer asks for them.
 
 ## Testing
 

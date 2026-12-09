@@ -1,0 +1,63 @@
+{
+  "reviewerId": "opus",
+  "reviewerName": "Claude Opus 5.5",
+  "completedAt": "2026-12-09T11:00:00Z",
+  "overallSummary": "The field is tight everywhere; the deciders were restraint and whether a design's states carried real information (error propagation into summaries, explanatory disabled controls, pick deadlines) rather than decoration. Editorial and warm-neutral directions beat generic SaaS gradients in Test 1, dense-but-calm dark consoles won Test 2, and in the bracket tests the winners made picks, locks and group splits instantly legible on a phone.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": { "first": "D", "second": "A", "third": "F" },
+        "layout_hierarchy": { "first": "C", "second": "D", "third": "B" },
+        "domain_fit": { "first": "A", "second": "D", "third": "E" },
+        "ux_polish": { "first": "C", "second": "B", "third": "D" }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "C",
+      "note": "D's serif-and-terracotta editorial system feels like a confident, owner-led Lexington firm, with a calm proof strip, clean process timeline and strong CTA band on desktop and mobile. C is the most usable SaaS-style take, with a tabbed problem picker and before/after panels; A is the most original but leaves awkward dead space."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "E", "third": "A" },
+        "layout_hierarchy": { "first": "C", "second": "E", "third": "B" },
+        "domain_fit": { "first": "C", "second": "B", "third": "E" },
+        "ux_polish": { "first": "E", "second": "C", "third": "D" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "E",
+      "note": "C packs the most real operational signal in without clutter: mono fault codes with timestamps, threshold ticks on inspector gauges, labelled photo-eyes and a fault log. E is close behind, with compact severity-sorted incident rows and an inspector that explains why Pause is unavailable."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": { "first": "B", "second": "A", "third": "D" },
+        "layout_hierarchy": { "first": "D", "second": "B", "third": "A" },
+        "domain_fit": { "first": "B", "second": "F", "third": "A" },
+        "ux_polish": { "first": "D", "second": "B", "third": "F" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "D",
+      "note": "B has the most brand energy: a live flanking bracket with hit/busted/live states frames the hero, each game mode gets its own working demo card, and the ad-free comparison table lands the pitch. D puts a tabbed, working bracket preview right in the hero, which makes the game modes the clearest of the six."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "C", "third": "D" },
+        "layout_hierarchy": { "first": "E", "second": "B", "third": "F" },
+        "domain_fit": { "first": "B", "second": "E", "third": "D" },
+        "ux_polish": { "first": "B", "second": "E", "third": "F" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "B",
+      "note": "E is the most refined wizard: a pinned Back/Continue footer, round-point sliders paired with inputs, a scoring histogram in the summary and a clear launch modal. B has the best state craft, since field-level scoring errors flow into the live summary as '?' and 'Needs fixing', but it is visually plainer."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "D", "third": "B" },
+        "layout_hierarchy": { "first": "B", "second": "E", "third": "D" },
+        "domain_fit": { "first": "D", "second": "B", "third": "E" },
+        "ux_polish": { "first": "B", "second": "E", "third": "D" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "E",
+      "note": "B makes game day effortless: a sticky rank strip, a '2 games need a pick, next locks in 12m' banner, team chips, lock countdowns and group split bars, plus a standings view with max-possible and a desktop that adds a 'Your slate' panel. E matches it on polish with a warmer light theme and clear pick/lock states."
+    }
+  }
+}

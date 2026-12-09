@@ -1,0 +1,63 @@
+{
+  "a1": {
+    "id": "a1",
+    "name": "Control (No Skill)",
+    "shortName": "Control",
+    "repo": "Baseline (Claude Opus 5.5)",
+    "baseline": true,
+    "color": "#64748b",
+    "r1Triggers": "\u2014",
+    "r2Triggers": "\u2014",
+    "r1r2Total": "\u2014"
+  },
+  "a3": {
+    "id": "a3",
+    "name": "Anthropic + Vercel",
+    "shortName": "Anthropic+Vercel",
+    "repo": "frontend-design@c82f95bc9d46 + web-design-guidelines@5a37a6329fba",
+    "color": "#2563eb",
+    "r1Triggers": "1/2",
+    "r2Triggers": "5/5",
+    "r1r2Total": "6/7 (86%)"
+  },
+  "a5": {
+    "id": "a5",
+    "name": "Taste Skill",
+    "shortName": "Taste Skill",
+    "repo": "Leonxlnx/taste-skill@952435f63ace",
+    "color": "#ea580c",
+    "r1Triggers": "2/2",
+    "r2Triggers": "3/5",
+    "r1r2Total": "5/7 (71%)"
+  },
+  "a6": {
+    "id": "a6",
+    "name": "Emil Kowalski",
+    "shortName": "Emil Kowalski",
+    "repo": "emilkowalski/skills@f2a50de0df80",
+    "color": "#db2777",
+    "r1Triggers": "2/2",
+    "r2Triggers": "1/5",
+    "r1r2Total": "3/7 (43%)"
+  },
+  "a9": {
+    "id": "a9",
+    "name": "Ignyte Design v2.1 (Round 5)",
+    "shortName": "ignyte:design v2.1",
+    "repo": "IgnyteSoftware/skills (feat/design-skill-and-benchmark v2.1)",
+    "color": "#d97706",
+    "r1Triggers": "\u2014",
+    "r2Triggers": "5/5",
+    "r1r2Total": "5/5 (100%)"
+  },
+  "a10": {
+    "id": "a10",
+    "name": "Ignyte Design v2.2 (Visual Pop)",
+    "shortName": "ignyte:design v2.2",
+    "repo": "IgnyteSoftware/skills (feat/design-skill-and-benchmark v2.2)",
+    "color": "#c25510",
+    "r1Triggers": "\u2014",
+    "r2Triggers": "5/5",
+    "r1r2Total": "5/5 (100%)"
+  }
+}

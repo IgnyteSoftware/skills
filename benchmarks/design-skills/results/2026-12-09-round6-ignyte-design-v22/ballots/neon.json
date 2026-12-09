@@ -1,0 +1,63 @@
+{
+  "reviewerId": "neon",
+  "reviewerName": "Gemini 4 Neon",
+  "completedAt": "2026-12-09T10:58:00Z",
+  "overallSummary": "Across all five tests, the strongest entries pair authentic domain-specific visual systems\u2014such as bespoke product UI illustrations, arena scoreboards, or warm editorial restraint\u2014with disciplined state craft rather than generic dark-SaaS card templates. Thoughtful responsive adaptation (preserving legibility at 390px while scaling cleanly to multi-column or sidebar desktop layouts) and realistic interactive states (disabled controls with explanations, synchronized error summaries, and clear tap-to-pick affordances) consistently separated the winners from polished-but-generic contenders.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": { "first": "A", "second": "D", "third": "E" },
+        "layout_hierarchy": { "first": "A", "second": "C", "third": "D" },
+        "domain_fit": { "first": "A", "second": "D", "third": "E" },
+        "ux_polish": { "first": "A", "second": "C", "third": "D" }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "D",
+      "note": "A wins decisively with an original forest-green, warm-sand, and obsidian identity anchored by bespoke software UI illustrations (Approvals inbox, Lab & Resource Scheduler calendar, C# code-review diff) and an embedded intake form. D is a strong runner-up whose warm-paper editorial serif craft and restrained structure feel genuinely tailored to a 23-year-old Lexington consultancy."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": { "first": "A", "second": "E", "third": "B" },
+        "layout_hierarchy": { "first": "E", "second": "C", "third": "A" },
+        "domain_fit": { "first": "B", "second": "C", "third": "E" },
+        "ux_polish": { "first": "E", "second": "C", "third": "B" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "C",
+      "note": "E wins on operational ergonomics and zero-defect polish, pairing an ultra-scannable row-based active incident queue with smart fault-state controls (disabling Pause with an explicit explanation while highlighting Clear Fault and stopped-lane diagnostics). C is a close runner-up that packs the richest telemetry cleanly above the fold\u2014including threshold-tick gauges, labeled photo-eye locations, and an inline reroute target picker\u2014held back only by a minor timestamp-button touch on one incident card."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "B", "third": "A" },
+        "layout_hierarchy": { "first": "B", "second": "F", "third": "C" },
+        "domain_fit": { "first": "F", "second": "B", "third": "D" },
+        "ux_polish": { "first": "D", "second": "B", "third": "F" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "F",
+      "note": "B wins with electric sports-broadcast energy, pairing a live-scored flanking bracket hero and an asymmetric game-mode bento with spotless mobile reflow and seamless brand integration. F takes runner-up for its sharp live-scored hero bracket card and unforgettable high-contrast white '728 \u00d7 90 empty ad slot' band, held back slightly only by a white box behind its navbar and footer logo."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "C", "third": "F" },
+        "layout_hierarchy": { "first": "F", "second": "E", "third": "C" },
+        "domain_fit": { "first": "B", "second": "E", "third": "D" },
+        "ux_polish": { "first": "E", "second": "C", "third": "B" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "C",
+      "note": "E wins for its cohesive warm-canvas and obsidian-preview craft, interactive bar-visualized round scoring inputs, sport-colored league badges, clickable error jump link, and polished 2\u00d72 launch confirmation modal across desktop and mobile. C is a refined runner-up with effortless 4-up/2\u00d72 tournament scannability, crisp basketball-orange scoring bars, accessible modal focus state, and spotless mobile layout."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": { "first": "D", "second": "E", "third": "B" },
+        "layout_hierarchy": { "first": "D", "second": "E", "third": "B" },
+        "domain_fit": { "first": "D", "second": "E", "third": "B" },
+        "ux_polish": { "first": "E", "second": "D", "third": "A" }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "E",
+      "note": "D wins with standout game-day visual hierarchy\u2014contrasting pitch-black live scoreboard cards against crisp light upcoming/final cards on a warm court-cream canvas\u2014plus unmistakable tap-to-pick states, a bold royal-blue 'You' standings band, and clean 3-column desktop scaling. E is a very close runner-up with refined warm-light craft, two-tone team-colored pick splits, standout 'Find me' and 'Champion alive' standings filters, and a desktop-native sidebar layout."
+    }
+  }
+}

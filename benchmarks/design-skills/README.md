@@ -88,3 +88,5 @@ Points per category: `1st = 3`, `2nd = 2`, `3rd = 1`. Overall test pick: `winner
   tailored `ignyte:design` v1 vs. top 5 Round 2 arms (`#1` overall at `42.9`, `#1` when firing at `42.8`, `5/5` auto-trigger).
 - [2026-12-09 Round 5: `ignyte:design` v2.1 Framework](results/2026-12-09-round5-ignyte-design-v21/REPORT.md) —
   four-step design framework (3 surface archetypes, interactive reference discovery, pixel critique pass) vs. `v1` and top 4 public arms (`#1` overall at `51.6` vs. `v1` `32.5` and `Anthropic + Vercel` `30.7`, `5/5` auto-trigger, `73.6` avg items).
+- [2026-12-09 Round 6: `ignyte:design` v2.2 Visual Pop](results/2026-12-09-round6-ignyte-design-v22/REPORT.md) —
+  multi-role color hierarchy and 3-second scan polish vs. `v2.1` and top 4 public arms (`#1/6` on `t3`, `t4`, `t5` with 7/20 wins; beat or tied `v2.1` on 3 of 4 judges; `5/5` auto-trigger, `77.2` avg items).

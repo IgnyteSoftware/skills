@@ -1,0 +1,143 @@
+{
+  "reviewerId": "fable",
+  "reviewerName": "Claude Fable 5.2",
+  "completedAt": "2026-12-09T11:00:27Z",
+  "overallSummary": "The strongest entries committed to a specific identity (condensed industrial or sports type, a deliberate light theme, real domain vocabulary) and let state changes show up everywhere, including the summary panels. The weaker ones were competent but interchangeable: dark navy cards, coloured top borders, stat strips and glow. Mobile fit was generally good across the field; the clearest defects were large empty bands in one Test 1 page and low-contrast decorative brackets in a few Test 3 heroes.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "D",
+          "second": "E",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "C",
+          "third": "D"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "E",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "B",
+          "third": "E"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "D",
+      "note": "E pairs a confident navy and yellow grotesk identity with a spreadsheet-to-app hero that shows the pitch, and its ruled editorial rows avoid the card-grid template. D's serif and rust palette reads most like an established 20-year consultancy but has no hero visual; A is distinctive yet ships large empty bands on desktop and mobile."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "B",
+          "second": "C",
+          "third": "A"
+        },
+        "layout_hierarchy": {
+          "first": "C",
+          "second": "B",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "B",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "B",
+          "second": "E",
+          "third": "C"
+        }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "C",
+      "note": "B's light console with the LEX-04 plate, zone-grouped lane blocks and a guided inspector (Pause disabled with a reason, one primary Clear fault) is the most legible and distinctive, though its last-event column clips when the inspector is open. C is the densest and most authentic to a WCS, with severity-first sorting, timestamps and a fault log."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "F",
+          "second": "B",
+          "third": "A"
+        },
+        "layout_hierarchy": {
+          "first": "B",
+          "second": "D",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "B",
+          "second": "F",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "B",
+          "third": "F"
+        }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "F",
+      "note": "B has the most brand energy and the clearest game modes: a live scored bracket flanking the hero, mode cards with working mock picks, and a comparison table. F is the wittiest and most restrained, with the struck-through ADS headline and the empty ad slot section, and D explains the three modes best in the hero itself."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "B",
+          "second": "E",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "B",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "B",
+          "second": "D",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "B",
+          "second": "A",
+          "third": "E"
+        }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "E",
+      "note": "B has a real identity (condensed type, navy, yellow and blue) and the best state craft: invalid rounds show as question marks and Needs fixing in the live summary while each field carries its own message, though its error summary lacks jump links. E is the most polished of the cream designs, with per-round bars, a sticky action footer and a clean modal."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "D",
+          "second": "E",
+          "third": "B"
+        },
+        "layout_hierarchy": {
+          "first": "D",
+          "second": "B",
+          "third": "E"
+        },
+        "domain_fit": {
+          "first": "B",
+          "second": "D",
+          "third": "C"
+        },
+        "ux_polish": {
+          "first": "E",
+          "second": "B",
+          "third": "D"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "B",
+      "note": "D separates live games (dark cards) from upcoming ones (light cards) at a glance, with team marks, big scores and a sporty condensed heading, and its desktop keeps that hierarchy. B is the best of the dark designs, with a pick-deadline banner, team-coloured split bars and a dense, useful desktop; E adds the nicest standings touches (Find me, champion-alive filter)."
+    }
+  }
+}

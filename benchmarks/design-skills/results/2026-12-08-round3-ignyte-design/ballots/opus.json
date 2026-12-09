@@ -1,0 +1,63 @@
+{
+  "reviewerId": "opus",
+  "reviewerName": "Claude Opus 5.5",
+  "completedAt": "2026-12-08T20:30:00Z",
+  "overallSummary": "The strongest entries used real product evidence, such as before/after artifacts, photo-eye diagnostics, safety interlocks and group pick splits, in place of decoration, and kept one confident accent. Marks came off for large dead zones, light themes in a control-room console, and heroes that look good while the sections below them thin out.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {"first": "E", "second": "D", "third": "C"},
+        "layout_hierarchy": {"first": "E", "second": "B", "third": "D"},
+        "domain_fit": {"first": "D", "second": "E", "third": "B"},
+        "ux_polish": {"first": "B", "second": "E", "third": "D"}
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "D",
+      "note": "E's warm editorial serif, today/after problem cards and steady section rhythm read as a real, senior consultancy. D's spreadsheet-to-app hero is the most on-message for the brief. A loses ground to large empty gaps between sections, and F's ASCII hero gives way to thin sections below it."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {"first": "A", "second": "D", "third": "F"},
+        "layout_hierarchy": {"first": "A", "second": "D", "third": "F"},
+        "domain_fit": {"first": "C", "second": "A", "third": "D"},
+        "ux_polish": {"first": "C", "second": "A", "third": "D"}
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "C",
+      "note": "A is the densest and most coherent console, with a per-sensor photo-eye health table, a throughput chart that shows the drop and clear incident triage. C's lockout checkbox that gates Clear Fault is the best floor-safety detail; E's light theme is legible but suits a supervisor floor less well."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {"first": "F", "second": "E", "third": "D"},
+        "layout_hierarchy": {"first": "D", "second": "F", "third": "C"},
+        "domain_fit": {"first": "F", "second": "A", "third": "D"},
+        "ux_polish": {"first": "D", "second": "C", "third": "F"}
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "D",
+      "note": "F lifts the seed the most: a bracket-framed hero, outline calendar numerals, a visual for each mode and a strikethrough 'no ads' section all carry real brand energy. D is the tightest and clearest, with a tabbed live bracket in the hero; A is the boldest departure but drops the brand's dark energy."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {"first": "C", "second": "A", "third": "F"},
+        "layout_hierarchy": {"first": "C", "second": "F", "third": "E"},
+        "domain_fit": {"first": "A", "second": "C", "third": "F"},
+        "ux_polish": {"first": "F", "second": "C", "third": "E"}
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "F",
+      "note": "C pairs clean preset cards and per-round point inputs with a dark live summary whose point bars update as you edit. F has the best error summary, with a linked fix-list and an inline field error. A's office-paper aesthetic is the most original, but the kraft background lowers contrast."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {"first": "F", "second": "D", "third": "A"},
+        "layout_hierarchy": {"first": "D", "second": "A", "third": "C"},
+        "domain_fit": {"first": "D", "second": "F", "third": "E"},
+        "ux_polish": {"first": "D", "second": "A", "third": "C"}
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "A",
+      "note": "D handles game day best: a 'games need a pick, next locks in 12m' banner, lock timers, clear tap-to-pick states, group splits, and a desktop slate summary with won/alive/busted counts. A is the most legible light version; F has the most distinctive editorial look."
+    }
+  }
+}

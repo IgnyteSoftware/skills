@@ -1,0 +1,143 @@
+{
+  "reviewerId": "sol",
+  "reviewerName": "GPT 6.1 Sol",
+  "completedAt": "2026-12-09T10:59:37Z",
+  "overallSummary": "The strongest designs paired a restrained visual system with concrete explanations of the product: recognizable workflow examples, readable operational diagnostics, and clear bracket or pick states. Responsive density was a major separator; oversized mobile headers and cards often displaced the task, while compact summaries and well-grouped controls preserved context. Across the five tests, consistent selection, validation, and status treatments mattered more than decorative gradients or extra accent colors.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "F",
+          "second": "D",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "C",
+          "third": "E"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "F",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "F",
+          "third": "B"
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "C",
+      "note": "F wins for its restrained warm palette, confident serif typography, and orderly service and trust sections that remain readable on mobile. C is the runner-up because its workflow illustrations and clearly selected service navigation explain the consultancy's work especially well, though its visual language is more conventional."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "D",
+          "second": "E",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "C",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "E",
+          "third": "F"
+        },
+        "ux_polish": {
+          "first": "E",
+          "second": "B",
+          "third": "C"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "C",
+      "note": "E best balances dense telemetry with readable incident rows, a consistent selected-lane inspector, and explicit guidance for controls unavailable while a lane is stopped. C is the runner-up for its compact operational hierarchy, acknowledgment states, and detailed photo-eye diagnostics, with some secondary text and truncated fault descriptions harder to scan."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "F",
+          "second": "D",
+          "third": "A"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "F",
+          "third": "D"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "F",
+          "third": "C"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "F",
+          "third": "A"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "F",
+      "note": "D wins through a convincing bracket preview with prominent game-mode tabs, a controlled cyan palette, and clear explanations of how the three modes differ. F is the runner-up for its strong scoreboard-style demonstration, coherent selected and scored states, and readable mode illustrations across desktop and mobile."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "C",
+          "second": "D",
+          "third": "F"
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "D",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "C",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "B",
+          "third": "D"
+        }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "D",
+      "note": "C offers the most coherent combination of readable form groups, compact mobile tournament choices, linked error guidance, and a confirmation modal that clearly explains what becomes locked. D is the runner-up for its efficient scoring editors, informative live summary, and strong step and validation hierarchy."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "E",
+          "second": "D",
+          "third": "B"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "A",
+          "third": "D"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "E",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "E",
+          "second": "B",
+          "third": "D"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "D",
+      "note": "E wins with a warm, legible card system, recognizable team colors in pick splits, clear selected and final states, and an orderly standings screen with a Find me action. D is the runner-up for its distinctive sports typography, conspicuous pending-pick alert, and strong visual separation between live, upcoming, and final games."
+    }
+  }
+}

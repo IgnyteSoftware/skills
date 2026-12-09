@@ -1,0 +1,63 @@
+{
+  "reviewerId": "opus",
+  "reviewerName": "Claude Opus 5.5",
+  "completedAt": "2026-12-08T18:30:00Z",
+  "overallSummary": "The strongest entries used visuals that show the product's actual problem, such as a locked spreadsheet becoming an orders app, a live bracket card or a pick-lock countdown, instead of decorative themes. Across the dense UIs, the work that won treated states as first-class: unacknowledged incidents, per-eye blocked photo-eyes, invalid inputs feeding '?' into the live summary, and 'edit until tip' pick states. The most common weakness was a well-made but interchangeable look, either a warm editorial serif with a rust accent or a dark SaaS card style, that could belong to any brand.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "F", "third": "B" },
+        "layout_hierarchy": { "first": "F", "second": "C", "third": "B" },
+        "domain_fit": { "first": "F", "second": "E", "third": "C" },
+        "ux_polish": { "first": "F", "second": "E", "third": "C" }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "C",
+      "note": "F's hero, an Orders_FINAL_v3.xlsx locked by another user turning into an orders app with an approval step, states Ignyte's pitch in one image, and its navy-and-amber system stays tight and scannable from desktop to mobile. C is the most refined of the warm serif pages, with today/after problem cards and a confident rust CTA band, but that look is common and could belong to any brand."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": { "first": "B", "second": "E", "third": "C" },
+        "layout_hierarchy": { "first": "E", "second": "B", "third": "A" },
+        "domain_fit": { "first": "C", "second": "E", "third": "B" },
+        "ux_polish": { "first": "E", "second": "B", "third": "C" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "B",
+      "note": "E is the console a floor supervisor would want: timestamped monospace events, a selected-row link to the inspector, named photo-eyes with OK/Blocked states and a fault/scan log, all dense but calm. B matches it on dark-theme craft and has a great throughput tooltip; C's industrial signage look is the most original but feels heavier."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": { "first": "F", "second": "C", "third": "B" },
+        "layout_hierarchy": { "first": "F", "second": "D", "third": "A" },
+        "domain_fit": { "first": "B", "second": "F", "third": "A" },
+        "ux_polish": { "first": "B", "second": "F", "third": "D" }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "B",
+      "note": "F lifts the seed the furthest with care: a live scored-bracket card as the hero, mini UIs for each game mode, and the witty empty '728 x 90' ad slot that proves the no-ads promise. B has the most brand energy and the clearest game-mode demo with its tabbed interactive bracket, but the all-cyan field is louder than it is refined."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": { "first": "B", "second": "E", "third": "A" },
+        "layout_hierarchy": { "first": "E", "second": "D", "third": "F" },
+        "domain_fit": { "first": "B", "second": "A", "third": "F" },
+        "ux_polish": { "first": "F", "second": "E", "third": "D" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "F",
+      "note": "E is the most complete wizard: per-round point cards with game counts, a live summary with a '2 of 3 ready' count and a scoring chart, a linked error summary, a clear launch modal and a collapsible summary on mobile. F's validation is the smartest, since invalid inputs show as '?' and 'Needs fixing' in the summary, while B's kraft-paper scorecard has the most personality."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "F", "third": "D" },
+        "layout_hierarchy": { "first": "C", "second": "B", "third": "A" },
+        "domain_fit": { "first": "C", "second": "D", "third": "F" },
+        "ux_polish": { "first": "C", "second": "F", "third": "B" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "F",
+      "note": "C feels the most game-day: team-color badges, a '2 games need a pick, next locks in 12m' prompt, Won/Alive/Busted/Max slate stats, and standings with a max-possible toggle, on a desktop layout that fills the width. F comes close with rich alive/leading panels, 'edit until tip' pick states and an activity feed."
+    }
+  }
+}

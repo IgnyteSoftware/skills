@@ -1,0 +1,63 @@
+{
+  "reviewerId": "neon",
+  "reviewerName": "Gemini 4 Neon",
+  "completedAt": "2026-12-09T13:00:00Z",
+  "overallSummary": "Across all five 390x844 mobile apps, the strongest designs paired distinct visual contrast (such as dark status headers or arena scoreboards over warm daylight surfaces) with crisp tabular numbers, flush thumb-zone action docks, and zero single-sided border-stripe clutter. Real-world mobile ergonomics separated winners from runners-up—collapsing ended conference sessions to surface live talks, forecasting post-restart metrics inside warehouse safety sheets, anchoring booking context during inline validation, and keeping bottom bars flush so scrolled content never bleeds underneath.",
+  "tests": {
+    "m1": {
+      "categories": {
+        "mobile_craft": { "first": "A", "second": "B", "third": "C" },
+        "thumb_ergonomics": { "first": "B", "second": "A", "third": "C" },
+        "hierarchy_clarity": { "first": "A", "second": "B", "third": "D" },
+        "flow_states": { "first": "A", "second": "B", "third": "C" }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "B",
+      "note": "A delivers unmistakable game-day broadcast craft with dark live scoreboards over a warm paper canvas, zero border-stripe clichés, unmistakable YOUR PICK and upset cues, and a bold orange open-pick CTA on My Picks. B is a close runner-up with crisp varsity-yellow pick highlights, unclipped filter chips, and a clever dot-matrix round breakdown despite red left-border stripes on live cards."
+    },
+    "m2": {
+      "categories": {
+        "mobile_craft": { "first": "B", "second": "A", "third": "C" },
+        "thumb_ergonomics": { "first": "B", "second": "C", "third": "A" },
+        "hierarchy_clarity": { "first": "B", "second": "A", "third": "C" },
+        "flow_states": { "first": "B", "second": "A", "third": "C" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "A",
+      "note": "B excels for one-handed warehouse floor work with a high-contrast dark KPI header over daylight-legible rose and amber incident cards, fault-tinted diagnostic cells, and an outstanding safety-interlock sheet forecasting exact post-restart throughput and recirculation gains. A takes runner-up with sharp dark-mode industrial contrast, a clear throughput drop chart, and helpful disabled-Pause guidance, docked slightly for left border stripes on queue cards and top-right sheet dismissal."
+    },
+    "m3": {
+      "categories": {
+        "mobile_craft": { "first": "A", "second": "D", "third": "B" },
+        "thumb_ergonomics": { "first": "D", "second": "B", "third": "A" },
+        "hierarchy_clarity": { "first": "B", "second": "D", "third": "A" },
+        "flow_states": { "first": "B", "second": "D", "third": "A" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "D",
+      "note": "B wins with seamless native booking polish across all four screens—full-day 8-slot court grids with hatched Past/Booked separation, anchored court context above field-linked validation errors, and a crisp confirmation sheet showing per-player split math and price on the final CTA. D is a close runner-up thanks to memorable court-blue branding, custom surface-colored court icons, seven unclipped days, smart area-code validation, and a thumb-zone Keep editing control."
+    },
+    "m4": {
+      "categories": {
+        "mobile_craft": { "first": "B", "second": "C", "third": "A" },
+        "thumb_ergonomics": { "first": "C", "second": "A", "third": "B" },
+        "hierarchy_clarity": { "first": "B", "second": "C", "third": "A" },
+        "flow_states": { "first": "B", "second": "C", "third": "A" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "C",
+      "note": "B leads with executive pocket-app polish, splitting pending totals into Ready vs Review dollars in the hero, surfacing 3-way PO/Invoice/Receipt matching, and adding an explicit variance-acceptance checkbox with dollar sign-off on the confirm CTA without border-stripe clichés. C is a close runner-up that fits all five inbox invoices cleanly above the bottom nav, surfaces exact +$142.50 variance in the inbox row, and pairs a clear 3-column PO comparison with bottom Cancel and Confirm actions."
+    },
+    "m5": {
+      "categories": {
+        "mobile_craft": { "first": "B", "second": "D", "third": "C" },
+        "thumb_ergonomics": { "first": "D", "second": "B", "third": "A" },
+        "hierarchy_clarity": { "first": "D", "second": "B", "third": "A" },
+        "flow_states": { "first": "D", "second": "B", "third": "A" }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "B",
+      "note": "D wins real-world conference usability by collapsing ended morning talks so the live, filling-fast 10:30 AM session appears immediately above the fold, updating room headcount on check-in, providing concrete lobby wayfinding, and pairing a bold cobalt QR pass with a tactile bottom Undo pill. B is a very strong runner-up with an Apple-Wallet-grade perforated QR pass, warm-stone and midnight-indigo craft, and zero border-stripe clichés, held back only by listing ended morning sessions ahead of live talks."
+    }
+  }
+}

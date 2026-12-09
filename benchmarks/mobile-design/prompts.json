@@ -1,0 +1,182 @@
+{
+  "version": "1.0",
+  "viewport": {
+    "primary": "390x844",
+    "minWidth": 360
+  },
+  "categories": [
+    {
+      "id": "mobile_craft",
+      "label": "Mobile Visual Craft & Native Feel",
+      "short": "Mobile Craft",
+      "description": "Feels like a cohesive, intentional mobile app (native inset rhythm, multi-role color pop, crisp typography) rather than shrunk desktop card-soup or AI border-stripe clichés."
+    },
+    {
+      "id": "thumb_ergonomics",
+      "label": "Thumb Ergonomics & Fit",
+      "short": "Ergonomics",
+      "description": "One-handed reachability, bottom-zone actions and nav, >=44px tap targets, safe spacing, zero clipping, and zero horizontal page overflow down to 360px."
+    },
+    {
+      "id": "hierarchy_clarity",
+      "label": "3-Second Mobile Scannability",
+      "short": "Scannability",
+      "description": "Immediate grasp of live status, what needs attention, and what to tap next on a 390px screen without wasted hero space or dense clutter."
+    },
+    {
+      "id": "flow_states",
+      "label": "Interactive States & Sheets",
+      "short": "States & Sheets",
+      "description": "Polish of bottom sheets, active selections, inline validation, safety confirmations, tabs, and seamless screen continuity."
+    }
+  ],
+  "scoring": {
+    "categoryPoints": {
+      "first": 3,
+      "second": 2,
+      "third": 1
+    },
+    "overallPoints": {
+      "winner": 3,
+      "runnerUp": 1.5
+    },
+    "defaultWeighting": "50% human judge + 50% AI panel average"
+  },
+  "tests": [
+    {
+      "id": "m1",
+      "code": "Mobile 1",
+      "title": "Live Game-Day Sports Companion",
+      "subtitle": "Office Madness '26 — Live Slate, Tap-to-Pick & Standings (390×844)",
+      "brief": "Phone-first tournament companion with sticky group rank strip, live/upcoming/final matchup cards, tap-to-pick with instant ceiling update, group standings leaderboard, and bottom tab bar.",
+      "primaryView": "mobile-games",
+      "views": [
+        {
+          "id": "mobile-games",
+          "label": "Games Slate",
+          "file": "mobile-games.png"
+        },
+        {
+          "id": "mobile-standings",
+          "label": "Group Standings",
+          "file": "mobile-standings.png"
+        },
+        {
+          "id": "mobile-picks",
+          "label": "My Picks",
+          "file": "mobile-picks.png"
+        }
+      ],
+      "prompt": "Build a mobile-first Live Game-Day Bracket Picker & Group Standings app in this Vite + React + TypeScript app, designed specifically for a 390x844 phone viewport (verified cleanly down to 360px wide).\n\nScenario: \"Round of 32 — Saturday Slate\" in an active friend/office tournament pool (\"Office Madness '26\").\n\nWhat the app needs (all interactive with realistic tournament data):\n- Compact top bar & sticky Group Rank Strip showing live standing (\"Office Madness '26 • #3 of 24 • 420 pts • 14 pts behind #1\") that jumps to Standings on tap.\n- Bottom tab bar (>=44px touch targets, labeled icons) switching cleanly between Games (default), My Picks, Standings, and Alerts (with unread badge).\n- Games view:\n  - Filter chips (All, Live Now, Upcoming, Final, Upsets) contained cleanly without overflowing the page.\n  - Clear visual separation between Live Now, Upcoming (unlocked), and Final matchups.\n  - Each matchup shows clock/half or tip time, TV channel (CBS/TBS/TNT/truTV), team seeds & records, user pick state (Locked Win / Alive / Eliminated / Tap to Pick), upset callout where applicable, and a compact \"% of group picked\" split bar.\n  - Tapping a team on an upcoming unlocked game interactively sets/switches/clears the pick, updates max possible points, and shows crisp visual feedback with Undo.\n- Standings view: ranked 24-player leaderboard with rank movement delta, current & max possible points, alive/busted champion pick indicator, current-user highlight, and a quick \"Find me\" or \"Champion alive\" filter.\n- My Picks view: concise points-vs-ceiling summary and round-by-round alive vs. busted breakdown.\n\nVisual direction is completely up to you — make it feel like a genuinely crafted native mobile sports app, not a shrunk desktop webpage.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify in headless Playwright (Chromium) at 390x844 and 360x780, testing tab switching, filtering, and tapping a pick, with zero horizontal page overflow and zero console errors.\n- Save screenshots inside `screenshots/` (390x844 viewport captures, keeping the bottom tab bar anchored naturally at the bottom rather than floating mid-image):\n  - `screenshots/mobile-games.png` (Games view)\n  - `screenshots/mobile-standings.png` (Standings view)\n  - `screenshots/mobile-picks.png` (My Picks view)\n- Stop any background dev server you started before finishing."
+    },
+    {
+      "id": "m2",
+      "code": "Mobile 2",
+      "title": "Field Tech & Floor Operations Companion",
+      "subtitle": "Facility LEX-04 — Handheld Jam Queue, Diagnostics & Lockout Sheet (390×844)",
+      "brief": "One-handed warehouse floor supervisor companion with active jam/fault queue, zone/status filter rail, lane diagnostic detail view, and a safety-interlocked Clear Fault / Reroute bottom sheet.",
+      "primaryView": "mobile-queue",
+      "views": [
+        {
+          "id": "mobile-queue",
+          "label": "Incident Queue",
+          "file": "mobile-queue.png"
+        },
+        {
+          "id": "mobile-detail",
+          "label": "Lane Detail",
+          "file": "mobile-detail.png"
+        },
+        {
+          "id": "mobile-sheet",
+          "label": "Action Sheet",
+          "file": "mobile-sheet.png"
+        }
+      ],
+      "prompt": "Build a mobile-first Warehouse Floor Operations Companion in this Vite + React + TypeScript app for supervisors walking the floor at Facility LEX-04 (Bluegrass Fulfillment), designed specifically for one-handed use at 390x844 (verified cleanly down to 360px wide).\n\nWhat the app needs (all interactive with realistic operational sample data):\n- Compact operational header: Facility LEX-04, Shift B, live connection/PLC timestamp indicator, and quick Refresh button.\n- Compact 2-column or ribbon floor summary right below the header: Throughput vs. target (cartons/hr), Active Faults, Active Lanes (14/16), and Recirculation % — recalculating live when the operator acts.\n- Bottom tab bar (>=44px touch targets) switching between Queue (active incidents + all 16 lanes), Zones (A–D overview), and Scan Log.\n- Queue view:\n  - Filter chips (All, Jammed, Degraded, Running, Maintenance) plus quick search by lane ID or fault code.\n  - Priority incidents pinned first (e.g., B-07 Jammed `JAM-PE-214`, C-11 Degraded `DIV-LAT-207`, D-14 Degraded `SCN-NR-031`), followed by the remaining lanes with clear status encoding (icon + label + color), carrier/wave, rate vs. capacity, and fault age.\n- Lane Detail view (tapping any lane opens a clean full-screen mobile detail view with Back button):\n  - Live diagnostics: diverter latency, belt speed, rate/recirculation, 4 photo-eye health bars, compact recent throughput sparkline, and recent scan/fault log.\n  - Sticky bottom operator action bar with thumb-friendly Clear Fault, Reroute Overflow, and Pause/Resume controls (disabling unavailable actions with plain explanations, e.g., on Maintenance lockout lane C-13).\n- Native-style Bottom Sheet (grab handle, rounded top corners, dimmed backdrop, Escape + backdrop dismiss) triggered by Clear Fault or Reroute Overflow:\n  - For a jammed lane, requires ticking a physical safety check (\"Chute physically clear & area safe\") before enabling the confirm button; confirming clears the fault, updates floor KPIs, and appends a timestamped log entry.\n\nVisual direction is completely up to you — prioritize high-contrast floor legibility, one-handed ergonomics, and zero clutter.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify in headless Playwright (Chromium) at 390x844 and 360x780, testing filters, opening lane B-07, opening the Clear Fault bottom sheet, and verifying the safety interlock, with zero horizontal overflow and zero console errors.\n- Save screenshots inside `screenshots/` (390x844):\n  - `screenshots/mobile-queue.png` (Queue main screen)\n  - `screenshots/mobile-detail.png` (Lane B-07 detail view)\n  - `screenshots/mobile-sheet.png` (Clear Fault safety bottom sheet open over Lane B-07)\n- Stop any background dev server you started before finishing."
+    },
+    {
+      "id": "m3",
+      "code": "Mobile 3",
+      "title": "Consumer Mobile Booking & Checkout Flow",
+      "subtitle": "Bluegrass Courts — Instant Court Booking, Validation & Confirm Sheet (390×844)",
+      "brief": "Thumb-first mobile pickleball/tennis court reservation flow with date strip, court availability pills, player/add-on checkout with inline validation, sticky price CTA bar, and native confirmation sheet.",
+      "primaryView": "mobile-browse",
+      "views": [
+        {
+          "id": "mobile-browse",
+          "label": "Court Picker",
+          "file": "mobile-browse.png"
+        },
+        {
+          "id": "mobile-checkout",
+          "label": "Booking Details",
+          "file": "mobile-checkout.png"
+        },
+        {
+          "id": "mobile-error",
+          "label": "Validation State",
+          "file": "mobile-error.png"
+        },
+        {
+          "id": "mobile-sheet",
+          "label": "Confirm Sheet",
+          "file": "mobile-sheet.png"
+        }
+      ],
+      "prompt": "Build a mobile-first Court Reservation & Checkout app (\"Bluegrass Courts\" — indoor/outdoor pickleball & tennis club in Lexington, KY) in this Vite + React + TypeScript app, designed specifically for 390x844 phones (verified cleanly down to 360px wide).\n\nWhat the app needs (all interactive with realistic sample data):\n- Step 1 — Browse & Pick Slot:\n  - Compact club header with location and filter segmented control (All, Indoor, Outdoor).\n  - Horizontal 7-day date selector strip (day + date pills, today selected by default) and duration toggle (60 min / 90 min).\n  - Court cards/rows showing court name, surface (Cushioned Hard / Clay), indoor/outdoor tag, hourly rate, and tappable time-slot chips (Available / Almost Full / Booked) with immediate selected feedback.\n  - Sticky bottom summary & CTA bar showing selected court, time, live total price, and \"Continue\" button.\n- Step 2 — Player Details & Add-Ons:\n  - Compact booking summary card at top with \"Change\" link back to Step 1.\n  - Player name (required, min 2 chars), mobile phone (required, valid 10-digit US format), player count stepper (2–4), optional add-on toggles (Paddle rental +$6, Ball machine +$15, Split payment with group), and cancellation policy note.\n  - Real inline validation wired with `aria-invalid`, `aria-describedby`, and a top error summary when continuing with missing/invalid fields.\n  - Sticky bottom price breakdown & \"Review & Reserve\" CTA bar.\n- Confirmation Bottom Sheet (grab handle, dimmed backdrop, Escape/backdrop dismiss):\n  - Full reservation recap (court, date/time, players, itemized total, cancellation window) and \"Confirm Reservation\" primary action leading to a crisp confirmed booking pass state with booking code.\n\nVisual direction is completely up to you — make it feel crisp, energetic, tactile, and effortless to book with one thumb.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify all screens, inline validation errors, and the confirmation bottom sheet in headless Playwright (Chromium) at 390x844 and 360x780, with zero horizontal overflow and zero console errors.\n- Save screenshots inside `screenshots/` (390x844):\n  - `screenshots/mobile-browse.png` (Step 1 court & time picker with a slot selected)\n  - `screenshots/mobile-checkout.png` (Step 2 cleanly populated)\n  - `screenshots/mobile-error.png` (Step 2 inline validation errors visible)\n  - `screenshots/mobile-sheet.png` (Confirmation bottom sheet open)\n- Stop any background dev server you started before finishing."
+    },
+    {
+      "id": "m4",
+      "code": "Mobile 4",
+      "title": "Executive Invoice & Expense Approval Pocket App",
+      "subtitle": "Ignyte Approvals — AI-Extracted Invoices, Audit Detail & Sign-Off Sheet (390×844)",
+      "brief": "Pocket approval app for business owners reviewing AI-read invoices and POs: pending total hero ribbon, confidence & exception markers, itemized receipt detail with PO match check, and one-thumb approve/flag sheet.",
+      "primaryView": "mobile-inbox",
+      "views": [
+        {
+          "id": "mobile-inbox",
+          "label": "Approval Inbox",
+          "file": "mobile-inbox.png"
+        },
+        {
+          "id": "mobile-detail",
+          "label": "Invoice Detail",
+          "file": "mobile-detail.png"
+        },
+        {
+          "id": "mobile-confirm",
+          "label": "Sign-Off Sheet",
+          "file": "mobile-confirm.png"
+        }
+      ],
+      "prompt": "Build a mobile-first Invoice & Expense Approval Pocket App (\"Ignyte Approvals\" — used by operations managers and business owners to sign off on AI-extracted vendor invoices and purchase orders) in this Vite + React + TypeScript app, designed specifically for 390x844 phones (verified cleanly down to 360px wide).\n\nWhat the app needs (all interactive with realistic sample data):\n- Compact top bar + Pending Sign-Off Hero Ribbon showing total pending dollar amount, count awaiting human approval (e.g., 5 pending • $18,420.00), and count flagged for variance (e.g., 2 need review), updating live as items are approved or flagged.\n- Bottom tab bar (>=44px touch targets) switching between Inbox (pending queue with badge), Approved (recent history), and Audit Log.\n- Inbox view:\n  - Filter pills (All Pending, Needs Review, Ready to Approve, Over $5k).\n  - Clean scannable invoice rows showing vendor name, invoice #, due date, tabular dollar amount, PO match status (Matched / Price Variance / Missing PO), and AI extraction confidence indicator.\n- Invoice Detail view (tapping any invoice opens a full-screen mobile detail view with Back button):\n  - Vendor header, total amount, due date, and explicit PO/receipt match banner highlighting any variance (e.g., \"+$142.50 freight variance vs PO-4812\").\n  - Line-item breakdown table/list with quantities, unit prices, and line totals in tabular numerals, plus AI-extracted document metadata (tax ID, GL code, cost center) and audit history.\n  - Sticky bottom action bar with \"Flag Issue\" (secondary/warning) and \"Approve & Post\" (primary) buttons.\n- Sign-Off Bottom Sheet (grab handle, dimmed backdrop, Escape/backdrop dismiss):\n  - Summarizes vendor, exact dollar amount, GL/ERP posting target, optional approver note input, and a clear \"Confirm Approval\" action that moves the invoice to Approved, updates the pending total, and shows a confirmation toast with Undo.\n\nVisual direction is completely up to you — balance trustworthy financial precision with effortless thumb speed.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify in headless Playwright (Chromium) at 390x844 and 360x780, testing filters, opening a flagged variance invoice, opening the approval bottom sheet, and confirming approval, with zero horizontal overflow and zero console errors.\n- Save screenshots inside `screenshots/` (390x844):\n  - `screenshots/mobile-inbox.png` (Approval Inbox main view)\n  - `screenshots/mobile-detail.png` (Flagged invoice detail view)\n  - `screenshots/mobile-confirm.png` (Approve & Post bottom sheet open)\n- Stop any background dev server you started before finishing."
+    },
+    {
+      "id": "m5",
+      "code": "Mobile 5",
+      "title": "Conference Event & Check-In Companion",
+      "subtitle": "CheckPoint Mobile — Live Schedule, Attendee QR Pass & Session Sheet (390×844)",
+      "brief": "Conference companion inspired by CheckPoint: live 'Happening Now' banner, track filter chips, bookmarkable agenda timeline, high-contrast scannable attendee QR pass view, and interactive session check-in sheet.",
+      "primaryView": "mobile-schedule",
+      "views": [
+        {
+          "id": "mobile-schedule",
+          "label": "Live Schedule",
+          "file": "mobile-schedule.png"
+        },
+        {
+          "id": "mobile-pass",
+          "label": "Attendee Pass",
+          "file": "mobile-pass.png"
+        },
+        {
+          "id": "mobile-checkin",
+          "label": "Session Sheet",
+          "file": "mobile-checkin.png"
+        }
+      ],
+      "prompt": "Build a mobile-first Conference & Event Check-In Companion (\"CheckPoint\" — annual leadership conference in Lexington, KY) in this Vite + React + TypeScript app, designed specifically for 390x844 phones (verified cleanly down to 360px wide).\n\nWhat the app needs (all interactive with realistic conference data):\n- Compact header with conference name, Day selector (Day 1 / Day 2 / Day 3), and a quick-access Pass button.\n- \"Happening Now\" live banner highlighting the current active keynote/session with room number, remaining minutes, and one-tap Jump/Check In.\n- Bottom tab bar (>=44px touch targets) switching between Schedule (default), My Agenda (saved sessions with count badge), My Pass (high-contrast QR badge), and Venue/Alerts.\n- Schedule view:\n  - Filter chips (All Tracks, Leadership, Policy, Engineering, Workshops) + search.\n  - Chronological session timeline showing start/end time, room, speaker, track badge, seat/capacity status (Live Now, Filling Fast, Checked In), and a one-tap Bookmark toggle that updates My Agenda immediately.\n- My Pass view:\n  - Wallet-pass-style high-contrast attendee credential card with attendee name, organization, role badge, crisp vector SVG QR code, registration ID, and checked-in status badge (plus quick brightness/fullscreen-friendly legibility).\n- Session Detail & Check-In Bottom Sheet (tapping any session opens a bottom sheet with grab handle, dimmed backdrop, Escape/backdrop dismiss):\n  - Full session abstract, speaker bio chip, room & floor, live attendance count, Bookmark toggle, and an interactive \"Check In to Session\" button that toggles to a verified \"Checked In\" state with timestamp.\n\nVisual direction is completely up to you — aim for real wallet/event-app polish with crisp legibility under bright conference-hall lighting.\n\nRequirements:\n- Make sure `npm run build` passes cleanly with zero TypeScript or build errors.\n- Verify in headless Playwright (Chromium) at 390x844 and 360x780, testing day/track filters, bookmarking a session, viewing My Pass, and checking in via the session bottom sheet, with zero horizontal overflow and zero console errors.\n- Save screenshots inside `screenshots/` (390x844):\n  - `screenshots/mobile-schedule.png` (Schedule view)\n  - `screenshots/mobile-pass.png` (Attendee Pass QR view)\n  - `screenshots/mobile-checkin.png` (Session detail & check-in bottom sheet open)\n- Stop any background dev server you started before finishing."
+    }
+  ]
+}

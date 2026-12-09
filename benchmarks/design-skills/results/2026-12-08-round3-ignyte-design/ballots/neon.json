@@ -1,0 +1,143 @@
+{
+  "reviewerId": "neon",
+  "reviewerName": "Gemini 4 Neon",
+  "completedAt": "2026-12-08T20:32:00Z",
+  "overallSummary": "Across all five blind evaluations, the strongest entries stood out through authentic domain storytelling, disciplined surface hierarchy, and responsive fidelity rather than decorative flourishes. Top finishers consistently paired distinctive, cliche-free visual identities with real operational or interactive details—such as spreadsheet-to-app hero storytelling, lockout-safety fault controls, interactive mode/scoring previews, and authentic team-colored game-day cards.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "D",
+          "second": "A",
+          "third": "E"
+        },
+        "layout_hierarchy": {
+          "first": "D",
+          "second": "B",
+          "third": "E"
+        },
+        "domain_fit": {
+          "first": "A",
+          "second": "D",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "B",
+          "third": "A"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "A",
+      "note": "D nails Ignyte's identity with its subtle spreadsheet-grid hero, witty Excel-to-Orders approval graphic, crisp typography, and spotless mobile layout. A is a close runner-up with extraordinary domain craft (C# review diff, live Lab Scheduler mockup, and embedded inquiry form), held back only by a large desktop vertical gap and hidden product list on mobile."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "C",
+          "third": "D"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "D",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "A",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "A",
+          "second": "C",
+          "third": "D"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "C",
+      "note": "A packs every operational signal cleanly above the fold at 1440x900—fault-first sorting, utilization-aware rerouting, threshold-marked gauges, a cliff-drop throughput chart, and named photo-eyes. C earns runner-up with razor-sharp craft, spotless mobile wrapping, and standout industrial authenticity via its lockout-safety checkbox before clearing faults."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "B",
+          "third": "E"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "B",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "B",
+          "second": "A",
+          "third": "C"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "A",
+          "third": "C"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "B",
+      "note": "A breaks completely free of dark-mode sports tropes with a crisp paper-bracket hero, crystal-clear visual mode diagrams, bold contrast pacing, and a clever condensed mobile bracket. B delivers the strongest dark arena energy with sharp copywriting, a center-court upset bracket, and clean mode cards, while D leads UX polish with its interactive 3-mode hero widget."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "F",
+          "second": "A",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "F",
+          "second": "E",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "A",
+          "second": "F",
+          "third": "D"
+        },
+        "ux_polish": {
+          "first": "E",
+          "second": "F",
+          "third": "C"
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "C",
+      "note": "F balances warm clubhouse polish and dark scoreboard contrast across desktop and mobile (including a tight 2x2 mobile tournament grid), backed by linked error summaries and an accessible lock-aware confirmation modal. C is a tight runner-up with inline 6-round scoring cards and crisp state sync, while A leads domain originality and E shines on contextual upset-bonus UX."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "D",
+          "third": "F"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "D",
+          "third": "B"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "A",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "A",
+          "second": "B",
+          "third": "D"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "D",
+      "note": "A feels like a flagship consumer sports app with effortless daylight contrast, authentic team badges and dual-colored pick bars, zero mobile filter clipping, and a crisp Points/Max leaderboard. D is a close runner-up with sharp dark broadcast styling, inline PICK badges, an urgent lock-countdown banner, and the richest 1440px desktop layout."
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "reviewerId": "neon",
+  "reviewerName": "Gemini 4 Neon",
+  "completedAt": "2026-12-09T10:18:00Z",
+  "overallSummary": "Across all five tests, the strongest designs broke away from generic SaaS templates by anchoring palette, typography, and micro-interactions in authentic domain artifacts\u2014from spreadsheet-to-app workflows and industrial LOTO safety interlocks to printed paper brackets and school-color game-day cards. Secondary states and 390px mobile responsiveness proved decisive tiebreakers, separating designs with spotless edge-case craft from otherwise strong desktop concepts with minor clipping, orphan grids, or incomplete modal focus cues.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "A", "third": "B" },
+        "layout_hierarchy": { "first": "A", "second": "B", "third": "D" },
+        "domain_fit": { "first": "A", "second": "C", "third": "B" },
+        "ux_polish": { "first": "A", "second": "D", "third": "C" }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "C",
+      "note": "Design A pairs a distinctive navy-and-amber editorial system with a concrete spreadsheet-to-app hero visual and prominent phone access, delivering pragmatic Lexington authenticity with spotless mobile fit. Design C is a close runner-up with extraordinary bespoke art direction (including a C# code-review diff and live product calendar), held back slightly by minor edge-clipping on mobile visuals and a less prominent phone CTA."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": { "first": "C", "second": "F", "third": "B" },
+        "layout_hierarchy": { "first": "B", "second": "C", "third": "A" },
+        "domain_fit": { "first": "F", "second": "C", "third": "B" },
+        "ux_polish": { "first": "C", "second": "B", "third": "D" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "B",
+      "note": "Design C stands out for real industrial safety craft\u2014gating fault clearance behind a physical lockout verification checkbox and showing destination utilization in the overflow reroute selector\u2014paired with crisp dark-mode restraint and tight mobile density. Design B is a strong runner-up whose stacked incident rows prevent text truncation when the inspector opens while keeping disabled-control guidance, throughput drop chart, and photo-eyes all visible above the fold."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "F", "third": "D" },
+        "layout_hierarchy": { "first": "E", "second": "A", "third": "B" },
+        "domain_fit": { "first": "F", "second": "E", "third": "A" },
+        "ux_polish": { "first": "B", "second": "A", "third": "E" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "F",
+      "note": "Design E breaks away from dark-mode landing templates with a crisp printed-bracket paper identity, surgical cyan path highlights, clear vector mode diagrams, a high-contrast dark leaderboard band, and clean mobile adaptation. Design F brings the strongest sports-broadcast energy with outlined calendar display type, spacious full-width game-mode rows, and punchy slashed anti-ad graphics, only slightly dented by a cropped hero bracket on mobile."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": { "first": "F", "second": "E", "third": "D" },
+        "layout_hierarchy": { "first": "D", "second": "E", "third": "F" },
+        "domain_fit": { "first": "F", "second": "E", "third": "A" },
+        "ux_polish": { "first": "E", "second": "F", "third": "A" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "F",
+      "note": "Design E executes every state cleanly across desktop, validation error, accessible launch modal (with both close control and clear focus ring), and mobile, uniting warm parchment forms with an obsidian-and-lime live scoreboard sidebar and clear per-round game multipliers. Design F matches or edges it on desktop craft and above-the-fold layout efficiency, held back narrowly by its floating mobile CTA slightly overlapping the pool name field."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": { "first": "E", "second": "F", "third": "A" },
+        "layout_hierarchy": { "first": "E", "second": "F", "third": "A" },
+        "domain_fit": { "first": "E", "second": "F", "third": "C" },
+        "ux_polish": { "first": "F", "second": "E", "third": "C" }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "F",
+      "note": "Design E feels like a flagship consumer sports app, pairing a warm editorial palette and school-color team badges with standout standings controls (Find me and Champion alive filter) and a smart featured-matchup desktop layout that avoids orphan cards. Design F is the strongest dark-mode companion, excelling in game-day urgency with its lock-countdown banner, per-game lock timers, school-color split bars, and balanced 3-column desktop grid."
+    }
+  }
+}

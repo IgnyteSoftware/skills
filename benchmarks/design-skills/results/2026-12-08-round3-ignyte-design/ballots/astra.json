@@ -1,0 +1,143 @@
+{
+  "reviewerId": "astra",
+  "reviewerName": "GPT 6.0 Astra",
+  "completedAt": "2026-12-08T20:28:37Z",
+  "overallSummary": "The strongest designs combine readable typography, deliberate visual hierarchy, and specific cues for the task at hand. Mobile layouts and secondary states broke close ties, especially where they clarified operational faults, pool rules, or unfinished game picks. Rankings reflect the supplied screenshots; interaction behavior and accessibility mechanics were not independently exercised.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "E",
+          "second": "C",
+          "third": "D"
+        },
+        "layout_hierarchy": {
+          "first": "C",
+          "second": "E",
+          "third": "D"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "E",
+          "third": "B"
+        },
+        "ux_polish": {
+          "first": "E",
+          "second": "C",
+          "third": "D"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "C",
+      "note": "E pairs restrained editorial typography with useful before/after service explanations, consistent section rhythm, and a mobile navigation affordance. C has especially clear hero priorities, while D offers the strongest concrete illustration of the consultancy's work."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "D",
+          "third": "E"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "C",
+          "third": "D"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "A",
+          "third": "D"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "A",
+          "third": "E"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "C",
+      "note": "A balances dense lane data with an immediately legible inspector, throughput history, and labeled photo-eye diagnostics. C earns the strongest domain and state marks for its explicit jam-clearance instructions and confirmation-dependent controls, though its captured detail view loses the overview context."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "E",
+          "third": "D"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "C",
+          "third": "E"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "A",
+          "third": "C"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "C",
+          "third": "A"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "D",
+      "note": "A makes the bracket itself the visual identity and explains all three modes with unusually clear, economical illustrations across desktop and mobile. D is the closest challenger, with a richer sample bracket, explicit outcome legend, and prominent mode tabs."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "F",
+          "second": "C",
+          "third": "E"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "F",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "C",
+          "second": "F",
+          "third": "D"
+        },
+        "ux_polish": {
+          "first": "E",
+          "second": "F",
+          "third": "C"
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "E",
+      "note": "F combines a well-balanced form and summary with compact mobile choices, clear inline errors, and a confirmation dialog that explains what locks after launch. E is the usability runner-up for its highly legible scoring controls, explicit round labels, and consistent validation hierarchy."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "F",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "A",
+          "second": "D",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "D",
+          "second": "F",
+          "third": "A"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "A",
+          "third": "C"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "D",
+      "note": "A offers the clearest sustained reading experience through team scores, selected picks, final outcomes, and a compact standings table with strong personal-row emphasis. D adds excellent urgency and task guidance through its next-lock countdown and unfinished-picks banner, but its secondary text and controls are less distinct against the dark surfaces."
+    }
+  }
+}

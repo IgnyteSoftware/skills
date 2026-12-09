@@ -1,0 +1,444 @@
+{
+  "t1": {
+    "a1": {
+      "threadId": "mcp:8372b940-f75f-4257-a37c-5919b6db1d76",
+      "status": "completed",
+      "itemCount": 63,
+      "startedAt": "2026-12-08T16:47:38.936Z",
+      "completedAt": "2026-12-08T16:52:16.578Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "mcp:47e1192b-7ffb-48bc-b3df-7350c2db0ad3",
+      "status": "completed",
+      "itemCount": 61,
+      "startedAt": "2026-12-08T16:47:39.071Z",
+      "completedAt": "2026-12-08T16:53:10.545Z",
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a5": {
+      "threadId": "mcp:0cbe786a-b605-497e-a022-e25f5be64afc",
+      "status": "completed",
+      "itemCount": 264,
+      "startedAt": "2026-12-08T16:47:40.683Z",
+      "completedAt": "2026-12-08T17:22:26.398Z",
+      "candidateSkills": [
+        "taste-skill"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 2
+    },
+    "a6": {
+      "threadId": "mcp:dbfe5f09-b6c3-4c66-8b9e-b200554bd8fa",
+      "status": "completed",
+      "itemCount": 54,
+      "startedAt": "2026-12-08T16:54:59.382Z",
+      "completedAt": "2026-12-08T17:00:02.275Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a9": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A8ae8f056-1d2a-483e-90eb-11e17e4f8264%3Adelegate-task%3Ar5-ignyte-v21-t1",
+      "itemCount": 59,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    },
+    "a10": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Abd073774-8e21-40de-a456-f3149d5b522c%3Adelegate-task%3Ar6-ignyte-v22-t1",
+      "itemCount": 61,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    }
+  },
+  "t2": {
+    "a1": {
+      "threadId": "mcp:5a9f5074-ea1e-4809-8ca1-7dda0bafdffe",
+      "status": "completed",
+      "itemCount": 79,
+      "startedAt": "2026-12-08T16:54:59.442Z",
+      "completedAt": "2026-12-08T17:07:59.781Z",
+      "candidateSkills": [],
+      "bundledSkills": [
+        "dataviz"
+      ],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "mcp:e6cf6d27-4a87-414b-a5ab-45592526f127",
+      "status": "completed",
+      "itemCount": 86,
+      "startedAt": "2026-12-08T17:01:03.747Z",
+      "completedAt": "2026-12-08T17:13:45.916Z",
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "bundledSkills": [
+        "dataviz"
+      ],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a5": {
+      "threadId": "mcp:c5a9909c-c1f9-44eb-9440-67713b1c1013",
+      "status": "completed",
+      "itemCount": 79,
+      "startedAt": "2026-12-08T17:10:39.601Z",
+      "completedAt": "2026-12-08T17:23:38.864Z",
+      "candidateSkills": [],
+      "bundledSkills": [
+        "dataviz"
+      ],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a6": {
+      "threadId": "mcp:cb138473-56f9-40d6-8935-0adbabd8dc76",
+      "status": "completed",
+      "itemCount": 67,
+      "startedAt": "2026-12-08T17:16:09.458Z",
+      "completedAt": "2026-12-08T17:26:09.552Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a9": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A8ae8f056-1d2a-483e-90eb-11e17e4f8264%3Adelegate-task%3Ar5-ignyte-v21-t2",
+      "itemCount": 72,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    },
+    "a10": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Abd073774-8e21-40de-a456-f3149d5b522c%3Adelegate-task%3Ar6-ignyte-v22-t2",
+      "itemCount": 75,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    }
+  },
+  "t3": {
+    "a1": {
+      "threadId": "mcp:2c55ab96-7840-4896-abca-39df5bc2b2cd",
+      "status": "completed",
+      "itemCount": 77,
+      "startedAt": "2026-12-08T17:16:55.375Z",
+      "completedAt": "2026-12-08T17:25:45.079Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "mcp:4f4269bb-8073-4898-82cd-41aaeef1340f",
+      "status": "completed",
+      "itemCount": 91,
+      "startedAt": "2026-12-08T17:23:43.569Z",
+      "completedAt": "2026-12-08T17:34:46.155Z",
+      "candidateSkills": [
+        "frontend-design",
+        "web-design-guidelines"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a5": {
+      "threadId": "mcp:06b21a46-45c2-4423-b540-543a87023cb8",
+      "status": "completed",
+      "itemCount": 94,
+      "startedAt": "2026-12-08T17:29:57.508Z",
+      "completedAt": "2026-12-08T17:39:15.129Z",
+      "candidateSkills": [
+        "taste-skill"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a6": {
+      "threadId": "mcp:3ddde611-abb7-4076-91c7-8d6e0d9f9dd4",
+      "status": "completed",
+      "itemCount": 71,
+      "startedAt": "2026-12-08T17:29:57.575Z",
+      "completedAt": "2026-12-08T17:39:00.904Z",
+      "candidateSkills": [
+        "animate",
+        "animation-performance",
+        "break-ui",
+        "choreograph",
+        "emil-design-eng",
+        "fix-layout-shift",
+        "review-animations"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a9": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A8ae8f056-1d2a-483e-90eb-11e17e4f8264%3Adelegate-task%3Ar5-ignyte-v21-t3",
+      "itemCount": 102,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    },
+    "a10": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Abd073774-8e21-40de-a456-f3149d5b522c%3Adelegate-task%3Ar6-ignyte-v22-t3",
+      "itemCount": 99,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    }
+  },
+  "t4": {
+    "a1": {
+      "threadId": "mcp:4c9fb516-90b3-4026-ac77-e5a6d35f2c01",
+      "status": "completed",
+      "itemCount": 65,
+      "startedAt": "2026-12-08T17:35:53.626Z",
+      "completedAt": "2026-12-08T17:46:37.529Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "mcp:281550e3-632f-43ab-891e-36c5af30cf02",
+      "status": "completed",
+      "itemCount": 68,
+      "startedAt": "2026-12-08T17:39:09.792Z",
+      "completedAt": "2026-12-08T17:48:42.684Z",
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a5": {
+      "threadId": "mcp:1f0a16d8-0f86-4974-9353-77a0702a82f6",
+      "status": "completed",
+      "itemCount": 88,
+      "startedAt": "2026-12-08T17:41:27.934Z",
+      "completedAt": "2026-12-08T17:52:50.133Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a6": {
+      "threadId": "mcp:f5c6c820-58be-47d3-8e05-a460b9ec1b45",
+      "status": "completed",
+      "itemCount": 103,
+      "startedAt": "2026-12-08T17:48:09.586Z",
+      "completedAt": "2026-12-08T17:59:05.438Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a9": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A8ae8f056-1d2a-483e-90eb-11e17e4f8264%3Adelegate-task%3Ar5-ignyte-v21-t4",
+      "itemCount": 81,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    },
+    "a10": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Abd073774-8e21-40de-a456-f3149d5b522c%3Adelegate-task%3Ar6-ignyte-v22-t4",
+      "itemCount": 73,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    }
+  },
+  "t5": {
+    "a1": {
+      "threadId": "mcp:ee6447a5-c860-41d3-bf88-97e539590581",
+      "status": "completed",
+      "itemCount": 73,
+      "startedAt": "2026-12-08T17:51:32.014Z",
+      "completedAt": "2026-12-08T18:03:11.209Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "mcp:d5e91510-ad97-4b92-8c93-de015188d74b",
+      "status": "completed",
+      "itemCount": 52,
+      "startedAt": "2026-12-08T17:55:26.778Z",
+      "completedAt": "2026-12-08T18:05:07.617Z",
+      "candidateSkills": [
+        "frontend-design",
+        "web-design-guidelines"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a5": {
+      "threadId": "mcp:480618de-a2b6-48db-8253-1b25097ac864",
+      "status": "completed",
+      "itemCount": 79,
+      "startedAt": "2026-12-08T18:04:19.645Z",
+      "completedAt": "2026-12-08T18:14:55.293Z",
+      "candidateSkills": [
+        "taste-skill"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a6": {
+      "threadId": "mcp:06e32347-2ec2-463c-96ba-e89b0e72e269",
+      "status": "completed",
+      "itemCount": 68,
+      "startedAt": "2026-12-08T18:04:19.693Z",
+      "completedAt": "2026-12-08T18:14:36.827Z",
+      "candidateSkills": [],
+      "bundledSkills": [],
+      "candidateAutoTriggered": false,
+      "scriptsRun": [],
+      "askedUserCount": 0,
+      "subagentsSpawned": 0,
+      "stopHookHits": 0
+    },
+    "a9": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A8ae8f056-1d2a-483e-90eb-11e17e4f8264%3Adelegate-task%3Ar5-ignyte-v21-t5",
+      "itemCount": 54,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    },
+    "a10": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Abd073774-8e21-40de-a456-f3149d5b522c%3Adelegate-task%3Ar6-ignyte-v22-t5",
+      "itemCount": 78,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "bundledSkills": [],
+      "candidateAutoTriggered": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0,
+      "scriptsRun": []
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "reviewerId": "fable",
+  "reviewerName": "Claude Fable 5.2",
+  "completedAt": "2026-12-09T12:59:42Z",
+  "overallSummary": "The strongest arms commit to one bold surface for live status (dark live cards, a red fault tile, a giant minutes-left counter) and anchor a single unmistakable action in the thumb zone, so the screen reads in three seconds. The weaker ones lean on single-sided accent stripes, truncated vendor names, undersized type, or a floating bottom bar with content bleeding underneath. Sheets were broadly competent everywhere; the ones that stood out added a real interlock or consequence preview (variance acceptance checkbox, after-restart projection, visible Undo) rather than just restating the summary.",
+  "tests": {
+    "m1": {
+      "categories": {
+        "mobile_craft": { "first": "A", "second": "C", "third": "B" },
+        "thumb_ergonomics": { "first": "A", "second": "B", "third": "C" },
+        "hierarchy_clarity": { "first": "A", "second": "B", "third": "C" },
+        "flow_states": { "first": "A", "second": "C", "third": "B" }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "C",
+      "note": "A's dark live cards on a warm light page make scores, YOUR PICK and alive status pop instantly, and its My Picks screen turns the one open game into a full-width orange thumb action. C is the best dark take, with a useful record/alive/to-pick strip and a personal rank card, but its red left stripes and lower contrast cost it; D's translucent tab bar lets list text bleed through."
+    },
+    "m2": {
+      "categories": {
+        "mobile_craft": { "first": "B", "second": "D", "third": "A" },
+        "thumb_ergonomics": { "first": "B", "second": "A", "third": "C" },
+        "hierarchy_clarity": { "first": "B", "second": "A", "third": "C" },
+        "flow_states": { "first": "B", "second": "C", "third": "A" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "A",
+      "note": "B's solid red Active Faults tile and fully tinted incident rows read at arm's length without stripe accents, and its lockout sheet pairs the safety checkbox with an After Restart projection plus Cancel and a clearly disabled restart. A is the tightest dark queue with strong icons and a yellow Clear Fault, though it relies on left-edge stripes and its sheet has no Cancel in the thumb zone; D has real industrial character but only fits two incidents per screen."
+    },
+    "m3": {
+      "categories": {
+        "mobile_craft": { "first": "A", "second": "D", "third": "B" },
+        "thumb_ergonomics": { "first": "B", "second": "A", "third": "D" },
+        "hierarchy_clarity": { "first": "A", "second": "B", "third": "D" },
+        "flow_states": { "first": "B", "second": "C", "third": "A" }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "B",
+      "note": "A has the most brand energy and the clearest slot grid: the lime Today chip, Held slot and full-width Continue bar with the running total make the next tap obvious. B is the cleanest and most disciplined flow, with the best selected-court outline and focused-field validation, just flatter in personality; C has the richest confirm sheet but its floating CTA island leaves content peeking out underneath."
+    },
+    "m4": {
+      "categories": {
+        "mobile_craft": { "first": "C", "second": "B", "third": "A" },
+        "thumb_ergonomics": { "first": "C", "second": "A", "third": "D" },
+        "hierarchy_clarity": { "first": "C", "second": "A", "third": "B" },
+        "flow_states": { "first": "B", "second": "C", "third": "A" }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "B",
+      "note": "C fits all five invoices without truncation, right-aligns amount, due date and AI confidence in crisp tabular columns, makes the '2 need review' chip a tappable action, and shows a true PO / receipt / invoice three-way match in detail. B has the best sign-off sheet, with an explicit variance-acceptance checkbox and the amount on the confirm button, but it truncates vendor names in the inbox and lets content bleed under the action bar."
+    },
+    "m5": {
+      "categories": {
+        "mobile_craft": { "first": "B", "second": "A", "third": "D" },
+        "thumb_ergonomics": { "first": "B", "second": "D", "third": "C" },
+        "hierarchy_clarity": { "first": "B", "second": "D", "third": "C" },
+        "flow_states": { "first": "D", "second": "B", "third": "A" }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "D",
+      "note": "B's Happening Now card leads with a huge '38 min left' and a yellow Check In that cannot be missed, and its ticket-style pass has a single full-width Show to scanner action. D is the most thoughtful flow, collapsing earlier sessions and giving the check-in sheet wayfinding and a real Undo button, but its white Check In has less pull; A has the most distinctive badge and brand but its type and tap targets run noticeably small."
+    }
+  }
+}

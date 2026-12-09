@@ -1,0 +1,143 @@
+{
+  "reviewerId": "opus",
+  "reviewerName": "Claude Opus 5.5",
+  "completedAt": "2026-12-09T13:05:00Z",
+  "overallSummary": "The designs that won kept the primary action fixed in the bottom thumb zone, showed live status in one strong color, and backed their sheets with real interlocks, impact previews or escape hatches. Single-sided accent stripes on list cards were the most common thing holding otherwise polished arms back. Clipped vendor names and summaries that open on already-ended sessions were the main scannability misses.",
+  "tests": {
+    "m1": {
+      "categories": {
+        "mobile_craft": {
+          "first": "A",
+          "second": "C",
+          "third": "D"
+        },
+        "thumb_ergonomics": {
+          "first": "A",
+          "second": "D",
+          "third": "C"
+        },
+        "hierarchy_clarity": {
+          "first": "A",
+          "second": "C",
+          "third": "B"
+        },
+        "flow_states": {
+          "first": "A",
+          "second": "C",
+          "third": "D"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "C",
+      "note": "A has the best sports-app feel: dark score cards on a warm canvas with no decorative stripes, a rank strip that stays put on every tab, and a loud orange 'game still open' CTA on My Picks. C comes second for its record/alive/to-pick stat strip and its rank card on Standings, though its live cards use left accent stripes."
+    },
+    "m2": {
+      "categories": {
+        "mobile_craft": {
+          "first": "B",
+          "second": "C",
+          "third": "A"
+        },
+        "thumb_ergonomics": {
+          "first": "B",
+          "second": "C",
+          "third": "D"
+        },
+        "hierarchy_clarity": {
+          "first": "B",
+          "second": "C",
+          "third": "A"
+        },
+        "flow_states": {
+          "first": "B",
+          "second": "C",
+          "third": "A"
+        }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "C",
+      "note": "B's tinted incident rows and red Active Faults tile show what is broken at a glance, and its lockout sheet pairs the safety checkbox with an after-restart impact preview and a Cancel next to the disabled restart button. C is a close second, with numbered restart steps, a matching interlock and an anchored Cancel/Clear pair."
+    },
+    "m3": {
+      "categories": {
+        "mobile_craft": {
+          "first": "D",
+          "second": "C",
+          "third": "A"
+        },
+        "thumb_ergonomics": {
+          "first": "D",
+          "second": "C",
+          "third": "B"
+        },
+        "hierarchy_clarity": {
+          "first": "C",
+          "second": "D",
+          "third": "B"
+        },
+        "flow_states": {
+          "first": "D",
+          "second": "C",
+          "third": "B"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "C",
+      "note": "D has the strongest brand energy (court icons, navy and lime), puts the price inside the thumb-zone CTA, catches a bad area code with specific validation, and gives the confirm sheet a 'Keep editing' escape. C is a close second: its compact sticky bar keeps the CTA inline and its totals include tax, split cost and the cancellation window."
+    },
+    "m4": {
+      "categories": {
+        "mobile_craft": {
+          "first": "C",
+          "second": "B",
+          "third": "D"
+        },
+        "thumb_ergonomics": {
+          "first": "C",
+          "second": "B",
+          "third": "D"
+        },
+        "hierarchy_clarity": {
+          "first": "B",
+          "second": "C",
+          "third": "A"
+        },
+        "flow_states": {
+          "first": "B",
+          "second": "C",
+          "third": "D"
+        }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "B",
+      "note": "C's three-way PO/Receipt/Invoice match grid makes the variance audit clear, and its stripe-free inbox puts AI confidence and due dates on tabular figures. B's hero splits ready from needs-review dollars and its sheet requires a variance-acceptance checkbox, but it truncates vendor names in the inbox."
+    },
+    "m5": {
+      "categories": {
+        "mobile_craft": {
+          "first": "A",
+          "second": "D",
+          "third": "B"
+        },
+        "thumb_ergonomics": {
+          "first": "D",
+          "second": "B",
+          "third": "A"
+        },
+        "hierarchy_clarity": {
+          "first": "D",
+          "second": "C",
+          "third": "B"
+        },
+        "flow_states": {
+          "first": "D",
+          "second": "A",
+          "third": "B"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "A",
+      "note": "D collapses ended sessions behind 'Show earlier today', so the live session with its seat meter leads the schedule, and the pass and check-in sheet stay one cohesive blue system. A has the boldest branded pass (huge name, speaker band, glare mode) and a solid Saved/Checked-in/Undo sheet, though its screenshots are 1x and its session cards use a left stripe."
+    }
+  }
+}

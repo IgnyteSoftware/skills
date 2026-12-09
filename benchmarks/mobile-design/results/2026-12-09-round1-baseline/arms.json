@@ -1,0 +1,27 @@
+{
+  "a1": {
+    "id": "a1",
+    "name": "Control (No Skill)",
+    "shortName": "Control",
+    "repo": "Baseline (Claude Opus 5.5)",
+    "baseline": true
+  },
+  "a2": {
+    "id": "a2",
+    "name": "Anthropic + Vercel",
+    "shortName": "Anthropic+Vercel",
+    "repo": "frontend-design@c82f95bc9d46 + web-design-guidelines@5a37a6329fba"
+  },
+  "a3": {
+    "id": "a3",
+    "name": "Taste Skill",
+    "shortName": "Taste Skill",
+    "repo": "Leonxlnx/taste-skill@952435f63ace"
+  },
+  "a4": {
+    "id": "a4",
+    "name": "Ignyte Design v2.3 (Mobile-First)",
+    "shortName": "ignyte:design v2.3",
+    "repo": "IgnyteSoftware/skills (feat/design-skill-and-benchmark v2.3)"
+  }
+}

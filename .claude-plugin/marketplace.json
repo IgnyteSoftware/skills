@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "ignyte",
-      "description": "Ignyte's shared skills: review, pull-requests, pr-media, coordinate, issues, database-changes, repo-setup, server-pack, use-mac, handbook, writing, writing-for-agents.",
+      "description": "Ignyte's shared skills: review, pull-requests, pr-media, coordinate, issues, database-changes, repo-setup, server-pack, use-mac, handbook, design, writing, writing-for-agents.",
       "author": {
         "name": "Ignyte Software"
       },

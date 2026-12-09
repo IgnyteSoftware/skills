@@ -1,0 +1,63 @@
+{
+  "reviewerId": "fable",
+  "reviewerName": "Claude Fable 5.2",
+  "completedAt": "2026-12-08T20:31:49Z",
+  "overallSummary": "Judged blind from the five overview grids plus full-resolution desktop, mobile and secondary-state captures for every design. Winners were the entries that paired a specific point of view for the audience with dependable hierarchy and honest state handling; the weakest were competent but leaned on default dark-navy-plus-orange or cream-serif templates. Margins were narrow in Tests 2 and 4, where several entries were close to shippable.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {"first": "D", "second": "E", "third": "C"},
+        "layout_hierarchy": {"first": "D", "second": "E", "third": "B"},
+        "domain_fit": {"first": "D", "second": "A", "third": "B"},
+        "ux_polish": {"first": "D", "second": "B", "third": "E"}
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "E",
+      "note": "D's navy and yellow identity with the locked-spreadsheet-to-orders-app hero says what the firm does at a glance and keeps strong rhythm down to the CTA band. E is the most refined of the two cream-serif entries; A has the richest product mockups but is undercut by large dead gaps between sections."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {"first": "D", "second": "A", "third": "E"},
+        "layout_hierarchy": {"first": "A", "second": "D", "third": "C"},
+        "domain_fit": {"first": "C", "second": "A", "third": "E"},
+        "ux_polish": {"first": "C", "second": "E", "third": "A"}
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "C",
+      "note": "A fits the most usable information into 1440x900: severity-first table sort, KPIs, incidents and a full inspector with photo-eye health all visible at once. C has the most credible floor behaviour, with a lockout confirmation gating Clear fault and a written remedy, but its rows are looser; F shows an inspector that does not match the highlighted row."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {"first": "A", "second": "C", "third": "B"},
+        "layout_hierarchy": {"first": "D", "second": "C", "third": "A"},
+        "domain_fit": {"first": "B", "second": "C", "third": "F"},
+        "ux_polish": {"first": "D", "second": "C", "third": "B"}
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "D",
+      "note": "C keeps the brand's dark energy while adding a real product-shot bracket, clear mode cards and the witty empty ad slot, and it places in every category. D explains the three modes inside the hero itself and is the tightest page; A is the most tasteful rethink but its light line-art treatment gives up some game-day energy."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {"first": "A", "second": "C", "third": "F"},
+        "layout_hierarchy": {"first": "C", "second": "F", "third": "D"},
+        "domain_fit": {"first": "A", "second": "D", "third": "C"},
+        "ux_polish": {"first": "F", "second": "C", "third": "D"}
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "A",
+      "note": "C is the most complete wizard: linked error summary, a live summary that reads as a scorecard, a focused confirm modal and a mobile layout with sticky summary and CTA. A's paper pool-slip concept is the only truly original identity and handles errors well, but its mobile view hides the continue action; B's sticky header clips the step title in the error state."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {"first": "F", "second": "C", "third": "D"},
+        "layout_hierarchy": {"first": "C", "second": "D", "third": "A"},
+        "domain_fit": {"first": "D", "second": "F", "third": "B"},
+        "ux_polish": {"first": "C", "second": "D", "third": "B"}
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "D",
+      "note": "C makes pick state unmistakable on a phone: highlighted pick rows, a dashed rule for games still needing a pick, and points-at-stake plus lock timing on every card, with a yellow rank strip that carries through to standings. D has the best game-day feel and a useful next-lock banner; F is the most distinctive editorial scoreboard look but is lower in density and urgency."
+    }
+  }
+}

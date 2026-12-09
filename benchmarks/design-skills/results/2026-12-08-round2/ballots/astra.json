@@ -1,0 +1,143 @@
+{
+  "reviewerId": "astra",
+  "reviewerName": "GPT 6.0 Astra",
+  "completedAt": "2026-12-08T18:26:28Z",
+  "overallSummary": "The strongest designs use product-specific examples and disciplined hierarchy to make their purpose immediately legible, rather than relying on decoration alone. Mobile layouts and secondary states materially separated the finalists: clear selection feedback, readable diagnostics, and compact standings mattered more than a striking hero. These rankings assess the supplied screenshots; they do not establish live interaction or keyboard-accessibility behavior.",
+  "tests": {
+    "t1": {
+      "categories": {
+        "visual_craft": {
+          "first": "C",
+          "second": "F",
+          "third": "B"
+        },
+        "layout_hierarchy": {
+          "first": "C",
+          "second": "B",
+          "third": "F"
+        },
+        "domain_fit": {
+          "first": "F",
+          "second": "C",
+          "third": "E"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "F",
+          "third": "B"
+        }
+      },
+      "overallWinner": "F",
+      "overallRunnerUp": "C",
+      "note": "F wins by making the consultancy's value tangible through the spreadsheet-to-shared-application illustration, supported by confident typography and a coherent full-page story. C is the more restrained runner-up, with excellent mobile reflow, clear before-and-after service explanations, and a particularly readable process section."
+    },
+    "t2": {
+      "categories": {
+        "visual_craft": {
+          "first": "D",
+          "second": "E",
+          "third": "A"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "D",
+          "third": "A"
+        },
+        "domain_fit": {
+          "first": "E",
+          "second": "D",
+          "third": "F"
+        },
+        "ux_polish": {
+          "first": "E",
+          "second": "D",
+          "third": "A"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "D",
+      "note": "E puts faults first and connects the selected lane to a clear incident description, reroute destination, throughput drop, and individually identified photo-eyes. D is a close runner-up for its cleaner diagnostic cards and explicit reroute feedback, though its incident region consumes more space above the lane table."
+    },
+    "t3": {
+      "categories": {
+        "visual_craft": {
+          "first": "E",
+          "second": "B",
+          "third": "C"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "F",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "B",
+          "second": "E",
+          "third": "F"
+        },
+        "ux_polish": {
+          "first": "F",
+          "second": "E",
+          "third": "B"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "F",
+      "note": "E turns the bracket into the organizing visual language and explains all three game modes with unusually clear, economical diagrams that also work on mobile. F takes second with stronger visible game-state detail and prominent actions, but its heavier cards and extended no-ad section make the page less concise."
+    },
+    "t4": {
+      "categories": {
+        "visual_craft": {
+          "first": "A",
+          "second": "D",
+          "third": "E"
+        },
+        "layout_hierarchy": {
+          "first": "D",
+          "second": "E",
+          "third": "A"
+        },
+        "domain_fit": {
+          "first": "A",
+          "second": "D",
+          "third": "F"
+        },
+        "ux_polish": {
+          "first": "D",
+          "second": "E",
+          "third": "A"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "E",
+      "note": "D combines clear field grouping, unmistakable selection states, useful inline errors, and a mobile layout that keeps both the summary and next action readily available. E follows closely with spacious tournament choices and excellent scoring controls, but its confirmation omits the scoring recap and its extra accent color makes the system slightly less cohesive."
+    },
+    "t5": {
+      "categories": {
+        "visual_craft": {
+          "first": "E",
+          "second": "C",
+          "third": "D"
+        },
+        "layout_hierarchy": {
+          "first": "E",
+          "second": "B",
+          "third": "C"
+        },
+        "domain_fit": {
+          "first": "E",
+          "second": "C",
+          "third": "F"
+        },
+        "ux_polish": {
+          "first": "C",
+          "second": "E",
+          "third": "F"
+        }
+      },
+      "overallWinner": "E",
+      "overallRunnerUp": "C",
+      "note": "E pairs a distinctive collegiate visual identity with compact, readable matchup cards and standings that expose more useful information within the phone viewport. C is the stronger action-oriented runner-up: missing-pick reminders, lock countdowns, and explicit selected, eliminated, and won states make the next decision especially clear."
+    }
+  }
+}

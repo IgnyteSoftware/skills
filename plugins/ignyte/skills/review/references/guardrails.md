@@ -21,6 +21,10 @@ say what fails and how.
   report missing tests; the repo's policy decides that.
 - **Performance:** name the input size where it hurts and the cost. "Could be slow" is
   not a finding.
+- **Comments:** a comment the diff adds that explains a surprise in the repo's own code,
+  or why a workaround is fine. Name the code to fix so the comment isn't needed. Leave
+  alone a comment about a platform, vendor or protocol the team can't change, a doc
+  comment that defines a public contract, an issue link and a licence header.
 - **Database changes:** judge them against the database-changes skill.
 - **UI:** run an accessibility checker on the rendered screen, then look for controls
   with no name, lost focus, and meaning carried by colour alone.

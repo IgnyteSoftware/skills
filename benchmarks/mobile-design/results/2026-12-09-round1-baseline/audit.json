@@ -1,0 +1,212 @@
+{
+  "m1": {
+    "a4": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Ac94a7df6-b6bd-4f4f-90a9-9dccd7e2156e%3Adelegate-task%3Amb-r1-a4-m1",
+      "itemCount": 77,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a1": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A47c9a24f-7883-4898-89a1-5c75a27ffcd8%3Adelegate-task%3Amb-r1-a1-m1",
+      "itemCount": 64,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a2": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A1210767e-2447-488c-9e1f-0f41299d9d14%3Adelegate-task%3Amb-r1-a2-m1",
+      "itemCount": 70,
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A625dd1cd-74c7-4bc8-b4cb-c07d6eed7db7%3Adelegate-task%3Amb-r1-a3-m1",
+      "itemCount": 46,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    }
+  },
+  "m2": {
+    "a4": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Ac94a7df6-b6bd-4f4f-90a9-9dccd7e2156e%3Adelegate-task%3Amb-r1-a4-m2",
+      "itemCount": 64,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a1": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A47c9a24f-7883-4898-89a1-5c75a27ffcd8%3Adelegate-task%3Amb-r1-a1-m2",
+      "itemCount": 64,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a2": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A1210767e-2447-488c-9e1f-0f41299d9d14%3Adelegate-task%3Amb-r1-a2-m2",
+      "itemCount": 73,
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A625dd1cd-74c7-4bc8-b4cb-c07d6eed7db7%3Adelegate-task%3Amb-r1-a3-m2",
+      "itemCount": 46,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    }
+  },
+  "m3": {
+    "a4": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Ac94a7df6-b6bd-4f4f-90a9-9dccd7e2156e%3Adelegate-task%3Amb-r1-a4-m3",
+      "itemCount": 76,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a1": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A3e426162-04bf-4555-b3f7-c5f19dd1b93b%3Adelegate-task%3Amb-r1-a1-m3-clean",
+      "itemCount": 60,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a2": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A1210767e-2447-488c-9e1f-0f41299d9d14%3Adelegate-task%3Amb-r1-a2-m3",
+      "itemCount": 85,
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A625dd1cd-74c7-4bc8-b4cb-c07d6eed7db7%3Adelegate-task%3Amb-r1-a3-m3",
+      "itemCount": 65,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    }
+  },
+  "m4": {
+    "a4": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Ac94a7df6-b6bd-4f4f-90a9-9dccd7e2156e%3Adelegate-task%3Amb-r1-a4-m4",
+      "itemCount": 95,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a1": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A47c9a24f-7883-4898-89a1-5c75a27ffcd8%3Adelegate-task%3Amb-r1-a1-m4",
+      "itemCount": 40,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a2": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A1210767e-2447-488c-9e1f-0f41299d9d14%3Adelegate-task%3Amb-r1-a2-m4",
+      "itemCount": 49,
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A625dd1cd-74c7-4bc8-b4cb-c07d6eed7db7%3Adelegate-task%3Amb-r1-a3-m4",
+      "itemCount": 47,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    }
+  },
+  "m5": {
+    "a4": {
+      "threadId": "thread:delegated-task:command%3Amcp%3Ac94a7df6-b6bd-4f4f-90a9-9dccd7e2156e%3Adelegate-task%3Amb-r1-a4-m5",
+      "itemCount": 76,
+      "candidateSkills": [
+        "ignyte:design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": true,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a1": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A47c9a24f-7883-4898-89a1-5c75a27ffcd8%3Adelegate-task%3Amb-r1-a1-m5",
+      "itemCount": 62,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a2": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A1210767e-2447-488c-9e1f-0f41299d9d14%3Adelegate-task%3Amb-r1-a2-m5",
+      "itemCount": 59,
+      "candidateSkills": [
+        "frontend-design"
+      ],
+      "candidateAutoTriggered": true,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    },
+    "a3": {
+      "threadId": "thread:delegated-task:command%3Amcp%3A625dd1cd-74c7-4bc8-b4cb-c07d6eed7db7%3Adelegate-task%3Amb-r1-a3-m5",
+      "itemCount": 71,
+      "candidateSkills": [],
+      "candidateAutoTriggered": false,
+      "readMobileFirstRef": false,
+      "askedUserCount": 0,
+      "stopHookHits": 0
+    }
+  }
+}

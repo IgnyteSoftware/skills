@@ -69,3 +69,7 @@ attribution.
    ```powershell
    python benchmarks/mobile-design/scoring.py <run-dir> --markdown
    ```
+
+## Recorded Baselines
+
+- [2026-12-09 Round 1 — `ignyte:design` v2.3 Mobile-First Baseline](results/2026-12-09-round1-baseline/REPORT.md) (`69.7` `#1` across 4/4 cross-family judges; `+21.6` over `#2`, `+33.2` over Anthropic + Vercel; `5/5` auto-trigger & `5/5` `mobile-first.md` reads)

@@ -1,0 +1,143 @@
+{
+  "reviewerId": "sol",
+  "reviewerName": "GPT 6.1 Sol",
+  "completedAt": "2026-12-09T12:57:24Z",
+  "overallSummary": "The strongest mobile designs pair readable status and figures with clear bottom actions, restrained grouping, and consistent information across screens. Explicit safety checks, actionable inline errors, and confirmation sheets that explain consequences make the flows feel trustworthy. Oversized summary areas, repeated accent stripes, truncated names, and low-contrast supporting text reduce phone usability even when the overall styling is polished.",
+  "tests": {
+    "m1": {
+      "categories": {
+        "mobile_craft": {
+          "first": "A",
+          "second": "B",
+          "third": "C"
+        },
+        "thumb_ergonomics": {
+          "first": "B",
+          "second": "A",
+          "third": "C"
+        },
+        "hierarchy_clarity": {
+          "first": "A",
+          "second": "B",
+          "third": "C"
+        },
+        "flow_states": {
+          "first": "A",
+          "second": "B",
+          "third": "C"
+        }
+      },
+      "overallWinner": "A",
+      "overallRunnerUp": "B",
+      "note": "A wins with readable scoreboards, explicit pick and upset status, coherent orange emphasis, and clear standings and picks tabs with consistent ceiling figures. B is a close runner-up for compact game scanning and strong selected navigation, though its repeated card stripes and bright team highlights feel less refined."
+    },
+    "m2": {
+      "categories": {
+        "mobile_craft": {
+          "first": "B",
+          "second": "A",
+          "third": "C"
+        },
+        "thumb_ergonomics": {
+          "first": "A",
+          "second": "B",
+          "third": "C"
+        },
+        "hierarchy_clarity": {
+          "first": "A",
+          "second": "B",
+          "third": "C"
+        },
+        "flow_states": {
+          "first": "B",
+          "second": "A",
+          "third": "D"
+        }
+      },
+      "overallWinner": "B",
+      "overallRunnerUp": "A",
+      "note": "B wins through unmistakable fault severity, readable diagnostics, and an explicit safety-interlocked restart sheet with projected operational effects and a reachable Cancel action. A is the runner-up for its more compact queue and emphatic bottom controls, but its repeated side stripes and less complete sheet dismissal choices weaken the finish."
+    },
+    "m3": {
+      "categories": {
+        "mobile_craft": {
+          "first": "D",
+          "second": "C",
+          "third": "A"
+        },
+        "thumb_ergonomics": {
+          "first": "D",
+          "second": "B",
+          "third": "C"
+        },
+        "hierarchy_clarity": {
+          "first": "D",
+          "second": "C",
+          "third": "B"
+        },
+        "flow_states": {
+          "first": "C",
+          "second": "D",
+          "third": "B"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "C",
+      "note": "D wins with distinctive court-themed styling, quickly scanned availability, large selected slots, and full-width bottom actions carried through checkout; its sheet also keeps an explicit Keep editing exit within reach. C is the runner-up for especially clear required-field errors, itemized tax, and a precise cancellation deadline, although its larger booking cards and inset checkout panel consume more screen space."
+    },
+    "m4": {
+      "categories": {
+        "mobile_craft": {
+          "first": "C",
+          "second": "B",
+          "third": "A"
+        },
+        "thumb_ergonomics": {
+          "first": "C",
+          "second": "A",
+          "third": "D"
+        },
+        "hierarchy_clarity": {
+          "first": "C",
+          "second": "A",
+          "third": "B"
+        },
+        "flow_states": {
+          "first": "C",
+          "second": "A",
+          "third": "D"
+        }
+      },
+      "overallWinner": "C",
+      "overallRunnerUp": "A",
+      "note": "C wins with a clean due-date-ordered inbox, explicit AI confidence and variance amounts, useful PO/receipt evidence, and a legible sign-off sheet with bottom Cancel and Confirm actions. A is the runner-up for readable vendor names and strong blue approval controls, though its inbox gives exceptions less priority and adds unnecessary side stripes."
+    },
+    "m5": {
+      "categories": {
+        "mobile_craft": {
+          "first": "D",
+          "second": "B",
+          "third": "C"
+        },
+        "thumb_ergonomics": {
+          "first": "D",
+          "second": "C",
+          "third": "B"
+        },
+        "hierarchy_clarity": {
+          "first": "D",
+          "second": "B",
+          "third": "C"
+        },
+        "flow_states": {
+          "first": "D",
+          "second": "B",
+          "third": "A"
+        }
+      },
+      "overallWinner": "D",
+      "overallRunnerUp": "B",
+      "note": "D wins by collapsing earlier sessions so current activity appears immediately, pairing clear room and capacity information with a strong blue QR pass, and providing large bottom Saved and Undo controls in the sheet. B is the runner-up for its attractive ticket treatment and explicit check-in feedback, but its oversized live banner leaves less space for the agenda."
+    }
+  }
+}

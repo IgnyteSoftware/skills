@@ -1,6 +1,5 @@
 # Applies this checkout's skills to Codex CLI and Antigravity on this PC.
 # Claude Code reads the checkout directly, so it needs no step here.
-# Also sets IGNYTE_SCRATCH and installs the weekly scratch and %TEMP% purge task.
 $ErrorActionPreference = 'Stop'
 # Robocopy returns 1 after a good copy, so a nonzero native exit code must not stop the script.
 $PSNativeCommandUseErrorActionPreference = $false
@@ -48,12 +47,23 @@ if (Test-Path $gemini) {
 
 try {
     $scratch = [Environment]::GetEnvironmentVariable('IGNYTE_SCRATCH', 'User')
-    if (-not $scratch) {
-        $scratch = if (Test-Path 'D:\') { 'D:\scratch' } else { Join-Path $env:LOCALAPPDATA 'scratch' }
+    if ($scratch) {
+        New-Item -ItemType Directory -Force $scratch | Out-Null
+    } else {
+        foreach ($candidate in 'D:\scratch', (Join-Path $env:LOCALAPPDATA 'scratch')) {
+            try {
+                New-Item -ItemType Directory -Force $candidate | Out-Null
+                $probe = Join-Path $candidate '.write-test'
+                Set-Content $probe 'ok'
+                Remove-Item $probe
+                $scratch = $candidate
+                break
+            } catch { }
+        }
+        if (-not $scratch) { throw 'could not create D:\scratch or %LOCALAPPDATA%\scratch' }
         [Environment]::SetEnvironmentVariable('IGNYTE_SCRATCH', $scratch, 'User')
         "Set IGNYTE_SCRATCH to $scratch"
     }
-    New-Item -ItemType Directory -Force $scratch | Out-Null
 
     $purgeDir = Join-Path $env:LOCALAPPDATA 'Ignyte\scratch-purge'
     New-Item -ItemType Directory -Force $purgeDir | Out-Null

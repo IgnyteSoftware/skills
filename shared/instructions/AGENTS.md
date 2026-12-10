@@ -80,7 +80,7 @@ environment variable. Never put it in a repository, the home folder, a drive roo
 temp folder you make up. If `IGNYTE_SCRATCH` isn't set, use `%LOCALAPPDATA%\scratch` and
 tell the developer to run the skills repo's `update-agents.ps1`.
 
-A weekly task deletes anything older than 14 days in the scratch folder and `%TEMP%`.
+A weekly task deletes anything older than 14 days in `IGNYTE_SCRATCH` and `%TEMP%`.
 Data that must outlast the task, such as databases, data stores or credentials, never
 goes in either.
 

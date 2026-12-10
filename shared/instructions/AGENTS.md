@@ -71,6 +71,19 @@ the task. Reuse them between steps. Remove them when the task finishes or fails,
 the developer needs one next; then say which and how to stop it. Never remove what you
 didn't create.
 
+## Scratch files
+
+Put scratch work, such as logs, diffs, probes, screenshots, packs and review notes, in
+the T3 thread's folder under `~/.t3/scratch` when that is your working directory.
+Otherwise use `<IGNYTE_SCRATCH>\<yyyy-MM-dd>-<task>`, where `IGNYTE_SCRATCH` is a user
+environment variable. Never put it in a repository, the home folder, a drive root or a
+temp folder you make up. If `IGNYTE_SCRATCH` isn't set, use `%LOCALAPPDATA%\scratch` and
+tell the developer to run the skills repo's `update-agents.ps1`.
+
+A weekly task deletes anything older than 14 days in `IGNYTE_SCRATCH` and `%TEMP%`.
+Data that must outlast the task, such as databases, data stores or credentials, never
+goes in either.
+
 ## Servers
 
 You have no session on an Ignyte Windows server. Don't connect to one by SSH, WinRM, a

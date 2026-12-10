@@ -45,6 +45,40 @@ if (Test-Path $gemini) {
     "Skipped Antigravity: $gemini was not found."
 }
 
+try {
+    $scratch = [Environment]::GetEnvironmentVariable('IGNYTE_SCRATCH', 'User')
+    if ($scratch) {
+        New-Item -ItemType Directory -Force $scratch | Out-Null
+    } else {
+        foreach ($candidate in 'D:\scratch', (Join-Path $env:LOCALAPPDATA 'scratch')) {
+            try {
+                New-Item -ItemType Directory -Force $candidate | Out-Null
+                $probe = Join-Path $candidate ".write-test-$([guid]::NewGuid())"
+                [IO.File]::Open($probe, [IO.FileMode]::CreateNew).Dispose()
+                Remove-Item -LiteralPath $probe
+                $scratch = $candidate
+                break
+            } catch { }
+        }
+        if (-not $scratch) { throw 'could not create D:\scratch or %LOCALAPPDATA%\scratch' }
+        [Environment]::SetEnvironmentVariable('IGNYTE_SCRATCH', $scratch, 'User')
+        "Set IGNYTE_SCRATCH to $scratch"
+    }
+
+    $purgeDir = Join-Path $env:LOCALAPPDATA 'Ignyte\scratch-purge'
+    New-Item -ItemType Directory -Force $purgeDir | Out-Null
+    $purge = Join-Path $purgeDir 'purge-scratch.ps1'
+    Copy-Item (Join-Path $PSScriptRoot 'purge-scratch.ps1') $purge -Force
+    $action = New-ScheduledTaskAction -Execute "$env:SystemRoot\System32\conhost.exe" -Argument "--headless powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File `"$purge`""
+    $trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Sunday -At 3am
+    $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 1)
+    Register-ScheduledTask -TaskName 'Purge scratch and temp' -Action $action -Trigger $trigger -Settings $settings -Force `
+        -Description "Deletes items older than 14 days in IGNYTE_SCRATCH and %TEMP%. Installed by the skills repo's update-agents.ps1." | Out-Null
+    "Scratch folder: $scratch (purged weekly with %TEMP%)"
+} catch {
+    $failed += "Scratch: $($_.Exception.Message)"
+}
+
 if ($failed) {
     $failed | ForEach-Object { Write-Error $_ -ErrorAction Continue }
     exit 1

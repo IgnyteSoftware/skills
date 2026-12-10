@@ -53,9 +53,9 @@ try {
         foreach ($candidate in 'D:\scratch', (Join-Path $env:LOCALAPPDATA 'scratch')) {
             try {
                 New-Item -ItemType Directory -Force $candidate | Out-Null
-                $probe = Join-Path $candidate '.write-test'
-                Set-Content $probe 'ok'
-                Remove-Item $probe
+                $probe = Join-Path $candidate ".write-test-$([guid]::NewGuid())"
+                [IO.File]::Open($probe, [IO.FileMode]::CreateNew).Dispose()
+                Remove-Item -LiteralPath $probe
                 $scratch = $candidate
                 break
             } catch { }

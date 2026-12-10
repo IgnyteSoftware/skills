@@ -1,5 +1,6 @@
 # Applies this checkout's skills to Codex CLI and Antigravity on this PC.
 # Claude Code reads the checkout directly, so it needs no step here.
+# Also sets IGNYTE_SCRATCH and installs the weekly scratch and %TEMP% purge task.
 $ErrorActionPreference = 'Stop'
 # Robocopy returns 1 after a good copy, so a nonzero native exit code must not stop the script.
 $PSNativeCommandUseErrorActionPreference = $false
@@ -43,6 +44,29 @@ if (Test-Path $gemini) {
     }
 } else {
     "Skipped Antigravity: $gemini was not found."
+}
+
+try {
+    $scratch = [Environment]::GetEnvironmentVariable('IGNYTE_SCRATCH', 'User')
+    if (-not $scratch) {
+        $scratch = if (Test-Path 'D:\') { 'D:\scratch' } else { Join-Path $env:LOCALAPPDATA 'scratch' }
+        [Environment]::SetEnvironmentVariable('IGNYTE_SCRATCH', $scratch, 'User')
+        "Set IGNYTE_SCRATCH to $scratch"
+    }
+    New-Item -ItemType Directory -Force $scratch | Out-Null
+
+    $purgeDir = Join-Path $env:LOCALAPPDATA 'Ignyte\scratch-purge'
+    New-Item -ItemType Directory -Force $purgeDir | Out-Null
+    $purge = Join-Path $purgeDir 'purge-scratch.ps1'
+    Copy-Item (Join-Path $PSScriptRoot 'purge-scratch.ps1') $purge -Force
+    $action = New-ScheduledTaskAction -Execute "$env:SystemRoot\System32\conhost.exe" -Argument "--headless powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File `"$purge`""
+    $trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Sunday -At 3am
+    $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 1)
+    Register-ScheduledTask -TaskName 'Purge scratch and temp' -Action $action -Trigger $trigger -Settings $settings -Force `
+        -Description "Deletes items older than 14 days in IGNYTE_SCRATCH and %TEMP%. Installed by the skills repo's update-agents.ps1." | Out-Null
+    "Scratch folder: $scratch (purged weekly with %TEMP%)"
+} catch {
+    $failed += "Scratch: $($_.Exception.Message)"
 }
 
 if ($failed) {

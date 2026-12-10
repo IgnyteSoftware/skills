@@ -61,6 +61,15 @@ also loads.
 Antigravity on Windows does not load skills through links, so the plugin holds a copy.
 The script says when it skips an agent that is not installed.
 
+### Scratch folder
+
+`update-agents.ps1` also gives agents one place for scratch work. If the user variable
+`IGNYTE_SCRATCH` isn't set, it sets it to `D:\scratch`, or `%LOCALAPPDATA%\scratch` when
+there is no D: drive. Set it yourself first to use another folder. The script also
+registers the **Purge scratch and temp** scheduled task. Every Sunday at 3 AM it deletes
+anything older than 14 days in `IGNYTE_SCRATCH` and `%TEMP%`, and it writes a log to
+`%LOCALAPPDATA%\Ignyte\scratch-purge\purge.log`. Keep nothing you need in either folder.
+
 ## Applying skill changes
 
 Your agents use a skill change only after you pull it and apply it on your PC:

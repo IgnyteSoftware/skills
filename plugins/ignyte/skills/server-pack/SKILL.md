@@ -12,7 +12,7 @@ an Agent job for the work, queue that instead: the user approves it with a passk
 
 The server has no git, no `gh` and no checkout, so everything travels in one zip.
 
-1. Build `<what>-pack.zip` in a temp folder outside the repository, with `run.ps1` at
+1. Build `<what>-pack.zip` in your scratch folder (see `IGNYTE_SCRATCH` in AGENTS.md), with `run.ps1` at
    its root and every file it uses, unchanged from their commit. Target Windows
    PowerShell 5.1. `run.ps1` starts with `$ErrorActionPreference = 'Stop'` and checks
    `$LASTEXITCODE` after each native tool, or a failed run exits 0 and the block below

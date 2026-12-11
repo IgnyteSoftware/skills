@@ -51,9 +51,8 @@ the change, and rerun them only for new changes or failures.
 
 ## JavaScript packages
 
-Always use `pnpm` instead of `npm` for JavaScript and TypeScript work: installing
-dependencies, running scripts, managing workspaces, lockfiles (`pnpm-lock.yaml`), and
-publishing packages. Never introduce `package-lock.json` or run `npm` where `pnpm` works.
+Use `pnpm`, not `npm`, for JavaScript and TypeScript work, and don't add a
+`package-lock.json`.
 
 ## Committing and pushing
 

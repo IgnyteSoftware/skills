@@ -1,5 +1,5 @@
 interface:
   display_name: "Design"
-  short_description: "Apply Ignyte's design scheme, product-mode restraint, and visual depth on marketing pages"
+  short_description: "Design or restyle UI, marketing pages and design systems, with Ignyte's scheme as the default"
 policy:
   allow_implicit_invocation: true

@@ -57,8 +57,8 @@ Points per category: `1st = 3`, `2nd = 2`, `3rd = 1`. Overall test pick: `winner
 3. **Build & serve the quiz site locally:**
    ```powershell
    cd benchmarks/design-skills/report-site
-   npm install
-   npm run build
+   pnpm install
+   pnpm build
    node server.mjs
    ```
    Open `http://localhost:4190` to take the blind quiz yourself. Votes save to

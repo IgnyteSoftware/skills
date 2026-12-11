@@ -16,7 +16,7 @@ Shared engineering skills and global agent instructions for Ignyte Software, ins
 | `server-pack` | Running work on an Ignyte server through a pack the user uploads, runs and cleans up |
 | `use-mac` | Connecting to IGNYTEMAC1 and building iOS, macOS and MAUI apps, simulators and macOS CI there |
 | `handbook` | Reading Ignyte's business handbook through the Hub, and proposing changes |
-| `design` | Designing or restyling UI, marketing pages, or design systems using Ignyte's design scheme and product-mode restraint |
+| `design` | Designing or restyling UI, marketing pages, or design systems, with Ignyte's design scheme as the default |
 | `writing` | Tightening prose people will read |
 | `writing-for-agents` | Writing and maintaining skills, `AGENTS.md`, and agent instructions |
 
@@ -95,7 +95,7 @@ Then start new agent sessions. Running sessions keep the skills they started wit
 When `shared/instructions/AGENTS.md` changes, copy it again to
 `%USERPROFILE%\.claude\CLAUDE.md` and `%USERPROFILE%\.codex\AGENTS.md`. The script leaves
 those files alone, because they can hold your own local additions. Keep those additions
-when you copy.
+when you copy. It warns when either file is missing a line of the shared instructions.
 
 Claude Code uses whatever branch that clone has checked out, so switch back to `main`
 after testing a branch. Run the script from `main` in the clone you registered with

@@ -49,6 +49,12 @@ repository unless the developer asks for them.
 Don't write tests unless the developer asks for them. Run the existing checks that fit
 the change, and rerun them only for new changes or failures.
 
+## JavaScript packages
+
+Always use `pnpm` instead of `npm` for JavaScript and TypeScript work: installing
+dependencies, running scripts, managing workspaces, lockfiles (`pnpm-lock.yaml`), and
+publishing packages. Never introduce `package-lock.json` or run `npm` where `pnpm` works.
+
 ## Committing and pushing
 
 - Before committing, build, test, format and lint without asking, and fix what your

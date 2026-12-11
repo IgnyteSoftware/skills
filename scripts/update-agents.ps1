@@ -45,6 +45,20 @@ if (Test-Path $gemini) {
     "Skipped Antigravity: $gemini was not found."
 }
 
+foreach ($installed in (Join-Path $HOME '.claude\CLAUDE.md'), (Join-Path $HOME '.codex\AGENTS.md')) {
+    try {
+        if (-not (Test-Path (Split-Path $installed -Parent))) { continue }
+        $shared = @(Get-Content (Join-Path $repo 'shared\instructions\AGENTS.md') | ForEach-Object { $_.Trim() } | Where-Object { $_ })
+        $have = @(if (Test-Path $installed -PathType Leaf) { Get-Content $installed | ForEach-Object { $_.Trim() } })
+        $missing = @($shared | Where-Object { $have -cnotcontains $_ })
+        if ($missing) {
+            Write-Warning "$installed is missing $($missing.Count) lines of shared\instructions\AGENTS.md. Copy it again, keeping your own additions." -WarningAction Continue
+        }
+    } catch {
+        Write-Warning "Could not compare $installed with shared\instructions\AGENTS.md: $($_.Exception.Message)" -WarningAction Continue
+    }
+}
+
 try {
     $scratch = [Environment]::GetEnvironmentVariable('IGNYTE_SCRATCH', 'User')
     if ($scratch) {

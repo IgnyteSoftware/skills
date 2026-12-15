@@ -1,6 +1,6 @@
 ---
 name: handbook
-description: Use when looking up Ignyte business procedures or facts in the Hub handbook, or proposing a handbook change.
+description: Looks up Ignyte business procedures and facts in the Hub handbook and proposes handbook changes.
 ---
 
 # Handbook

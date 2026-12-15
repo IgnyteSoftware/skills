@@ -1,5 +1,5 @@
 interface:
   display_name: "Design"
-  short_description: "Design or restyle UI, marketing pages and design systems, with Ignyte's scheme as the default"
+  short_description: "Design UI, marketing pages and design systems"
 policy:
   allow_implicit_invocation: true

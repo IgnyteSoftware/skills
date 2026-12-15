@@ -2,24 +2,36 @@
 
 Shared engineering skills and global agent instructions for Ignyte Software, installed across **Claude Code**, **Codex CLI**, and **Gemini (Antigravity)**.
 
-## Skills
+## Workflow
+
+Describe the outcome and where to stop. The agent selects the skills it needs,
+including on follow-ups. Implementation uses the project's existing conventions.
 
 | Skill | Use it for |
 |---|---|
-| `review` | Reviewing a diff or PR with a cross-family reviewer, review loops, sol loops, or councils |
-| `pull-requests` | Opening, describing, babysitting, and merging PRs, including `full send` and `full stop` |
-| `pr-media` | Attaching screenshots and videos to PRs with `gh --attach` |
-| `coordinate` | Running several agents to deliver a batch of features, issues, or PRs |
-| `issues` | Writing, splitting, and triaging GitHub issues |
+| `discover` | Audit business logic, trace dependencies and compare approaches |
+| `prototype` | Explore an interactive workflow before committing to it |
+| `design` | Apply the product's visual language and interaction conventions |
+| `review` | Review a diff or run an independent fix loop with fresh reviewers |
+| `verify` | Reproduce a failure, check a journey or benchmark a change |
+| `deliver` | Report on PRs, attach proof, publish changes, hand off or merge |
+
+"Audit this application for business logic errors" looks for broken promises
+across workflows, checks the findings and reports gaps without editing the app.
+"Review my changes" reports findings without edits. "Neon review loop" fixes
+important findings and repeats review with a fresh Neon reviewer. "Open a PR"
+includes review and verification. "Full stop" as a delivery command leaves the
+PR ready for review. "Full send" carries it through merge when repo policy allows.
+
+## Specialist handbooks
+
+| Skill | Use it for |
+|---|---|
 | `database-changes` | Changing SQL Server tables and writing migrations or release scripts |
 | `repo-setup` | Creating, setting up, repairing, or auditing a repository against `IgnyteSoftware/templates` |
 | `server-pack` | Running work on an Ignyte server through a pack the user uploads, runs and cleans up |
 | `use-mac` | Connecting to IGNYTEMAC1 and building iOS, macOS and MAUI apps, simulators and macOS CI there |
 | `handbook` | Reading Ignyte's business handbook through the Hub, and proposing changes |
-| `design` | Designing or restyling UI, marketing pages, or design systems, with Ignyte's design scheme as the default |
-| `prototype` | Showing a finished experience with simulated data and comparing alternative workflows |
-| `writing` | Tightening prose people will read |
-| `writing-for-agents` | Writing and maintaining skills, `AGENTS.md`, and agent instructions |
 
 ## Installation
 
@@ -107,8 +119,23 @@ different skills.
 
 ## Evaluation
 
+When changing a skill, keep the description specific to the task. Put conditional
+procedures in linked references. Check the display name and short description in
+`agents/openai.yaml` and add a representative request to `plugins/ignyte/evals/`.
+Include a similar request that should stay read-only when publication is involved.
+
 ```powershell
-claude plugin eval plugins/ignyte
+claude plugin eval plugins/ignyte --no-publish
 ```
+
+Claude's activation graders check skill calls. To check the loop itself, use an
+isolated change with a known defect. Confirm a standalone review leaves it intact,
+then request a named loop and check that a fresh reviewer verifies the fix.
+Check routing separately in Codex and Antigravity.
+
+The [verification benchmark](benchmarks/verification/README.md) covers automatic
+skill selection, missed event sequences and checks against executable fixtures.
+The [application audit benchmark](benchmarks/application-audit/README.md) measures
+how many defects an agent can find from an open-ended request.
 
 For rendered UI comparisons of `design` against other skills or baseline models, see [benchmarks/design-skills/README.md](benchmarks/design-skills/README.md).

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Verify"
+  short_description: "Prove behaviour changes and measure performance"
+policy:
+  allow_implicit_invocation: true

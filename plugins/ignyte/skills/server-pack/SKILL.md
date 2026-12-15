@@ -1,6 +1,6 @@
 ---
 name: server-pack
-description: Use when something must run on an Ignyte Windows server such as IGNYTESERVER2, or when you could reach one by SSH, WinRM or a runner.
+description: Prepares work for an Ignyte Windows server such as IGNYTESERVER2, including scripts, checks and deployment packs.
 ---
 
 # Server pack

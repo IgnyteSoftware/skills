@@ -1,0 +1,67 @@
+---
+name: deliver
+description: Plans delivery at the start of any bug fix, investigation or feature that asks for a PR, push or merge anywhere in the request, even at the end. Also writes PR descriptions, reports on open PRs across projects, attaches proof and handles full send or full stop as delivery commands.
+---
+
+# Deliver
+
+For requests to open a PR, push or merge, including full send and full stop,
+load the `review` skill immediately if it isn't loaded. In Claude Code, call
+`Skill(ignyte:review)` before inspecting the branch so the requested reviewer
+and loop rules apply from the start. Preserve named loops on follow-ups.
+
+Before publication, run the loop and `verify` against the revision to be shipped.
+After a fix or conflict resolution, repeat review and affected checks. Never use
+a previous revision's approval to merge. Stop on open Important findings, missing
+required proof or a blocked loop.
+
+For a status report or draft description, respond without changing anything.
+For an attachment or metadata update, change only what was requested. Use
+[upload details](references/upload-details.md) for PR screenshots and recordings.
+
+## Open or describe a PR
+
+When opening a PR, rebase on the latest base first. Default to ready for review
+so review bots run. Use the repo's template and title style. Say why the change
+matters in the title and include the following in the body.
+
+- Why: the problem and the fix, in one to three sentences.
+- Proof: one line per check you ran and its result. For a visible change, include
+  proof from the real app proportional to the risk and the repo requirements.
+- Not done: what you didn't test and any known gap. Leave it out if there's none.
+
+Link the issue or plan instead of restating it, and don't list files; the diff shows
+them. Keep review history, model names, SHAs and logs out of the body. Use `Closes #n`
+when the PR finishes the issue, `Refs #n` when it's one of several.
+
+## Monitor and hand off
+
+For human review, present the PR with proof and outstanding decisions. Leave it
+unmerged.
+
+Babysit only when you're asked to carry the PR. Use the host's PR watch, one per PR,
+with no sleep or polling loop: every watcher on the account shares one GitHub rate
+limit. Act only on checks and comments on the latest commit. Check each bot finding
+against the code: fix real ones, decline the rest with a reason. It's ready when the
+required checks and reviews pass on the latest commit, their threads are resolved and
+the branch is up to date. A bot the repo calls advisory doesn't block. With no CI, your
+local build and tests are the checks; say so in the PR.
+
+Merge only when authorized, the PR is ready and the repo allows it. Use the repo's
+merge method, respect branch protection and pin the merge to the commit that passed
+(`gh pr merge --match-head-commit <sha>`). Then delete the branch and worktree you created,
+unless an open PR builds on it.
+
+## Full send and full stop
+
+Only a request in those words grants this; "full stop" as emphasis doesn't. The user
+isn't watching. Full send ends with the PR merged. Full stop ends with it ready and
+unmerged: never merge, turn on auto-merge or join a merge queue.
+
+The grant lets you run the app, a browser or a simulator for proof without asking, and
+force-push a branch this task created after a rebase: pull the branch first so it
+contains the remote head, record that SHA, rebase, then push with `--force-with-lease=<branch>:<sha>`, and stop if it's refused.
+It doesn't cover production, deleting data, anything outside the repo, or closing PRs.
+Prove the change yourself before the PR and each fix before you push it. Ask, with the
+host's question tool, only when you can't prove the change or get it ready, or the next
+step is outside the grant.

@@ -25,14 +25,59 @@ When opening a PR, rebase on the latest base first. Default to ready for review
 so review bots run. Use the repo's template and title style. Say why the change
 matters in the title and include the following in the body.
 
-- Why: the problem and the fix, in one to three sentences.
-- Proof: one line per check you ran and its result. For a visible change, include
-  proof from the real app proportional to the risk and the repo requirements.
-- Not done: what you didn't test and any known gap. Leave it out if there's none.
+Open with the problem and fix in one or two sentences. Put this profile above
+the proof, using the repo's equivalent fields if present. Aim for 15 lines
+total. For drafts return just the title and body.
+
+    **Risk — <rating> · <decision>** · Panel <ratings or pending>
+    - **Impact** — <what could break and for whom>
+    - **Rollback** — <how to undo it>
+    - **Gaps** — <what remains untested>
+
+Use short phrases. Write “Unknown” without guessing. Give one line per test,
+build or manual check and its result. Exclude review rounds and bot verdicts
+from proof. For visible changes include proof from the real app proportional to
+the risk and repo requirements.
+
+For every PR targeting `github.com/IgnyteSoftware/*` (case-insensitive), end
+the body with one **Models** line. List each model actually used once with
+its roles, including independent review and risk assessment. Mark unknown
+model names as unknown. For other or unknown owners omit the line silently.
 
 Link the issue or plan instead of restating it, and don't list files; the diff shows
-them. Keep review history, model names, SHAs and logs out of the body. Use `Closes #n`
+them. Keep review rounds, SHAs and logs out of the body. Use `Closes #n`
 when the PR finishes the issue, `Refs #n` when it's one of several.
+
+## Decide whether to offer human review
+
+Before opening or merging a PR, get two independent assessments of the same
+revision from agents other than the author. Prefer different model families.
+Reuse current `review` assessments when they cover risk. Give each agent the
+request, diff and proof without the other's verdict. Ask for impact, rollback,
+verification gaps and one rating with a reason. Keep the named review loop intact.
+
+Low means limited impact, a clear rollback and adequate proof. High means
+serious potential harm, hard-to-reverse effects or a critical untested path.
+Use Moderate otherwise. Show the highest rating and explain the deciding concern
+or disagreement in the relevant bullet. If the panel is incomplete, show
+Pending and the missing input. For a draft alone, use existing assessments
+or Pending without starting a review. Omit commentary outside the draft.
+
+Show Eligible for auto-merge only for unanimous Low with merge authority and
+repo permission. Otherwise show Human review and leave the PR unmerged.
+If asked to merge without unanimous Low, keep auto-merge and the merge queue
+off, present the PR and the concern, and offer the user a choice to review
+first or explicitly approve this revision. Wait for their
+decision even on full send. Silence never counts as approval. A new revision
+invalidates the ratings and approval. Reassess and refresh the profile before
+merging. A rating or approval never bypasses required checks or review.
+
+For both unattended and human-approved merges, wait for readiness and merge
+only the assessed head. Never enable auto-merge that follows later pushes.
+Before any push to an open PR, including a rebase or conflict resolution,
+cancel pending auto-merge and dequeue the PR. If a queue is required, enqueue
+only the assessed revision once cleared. Stop if the host can't enforce that
+revision.
 
 ## Monitor and hand off
 
@@ -55,13 +100,14 @@ unless an open PR builds on it.
 ## Full send and full stop
 
 Only a request in those words grants this; "full stop" as emphasis doesn't. The user
-isn't watching. Full send ends with the PR merged. Full stop ends with it ready and
-unmerged: never merge, turn on auto-merge or join a merge queue.
+isn't watching. Full send proceeds to merge subject to the risk decision above.
+Full stop ends with it ready and unmerged: never merge, turn on auto-merge
+or join a merge queue.
 
 The grant lets you run the app, a browser or a simulator for proof without asking, and
 force-push a branch this task created after a rebase: pull the branch first so it
 contains the remote head, record that SHA, rebase, then push with `--force-with-lease=<branch>:<sha>`, and stop if it's refused.
 It doesn't cover production, deleting data, anything outside the repo, or closing PRs.
 Prove the change yourself before the PR and each fix before you push it. Ask, with the
-host's question tool, only when you can't prove the change or get it ready, or the next
-step is outside the grant.
+host's question tool, when the risk decision requires it, you can't prove the
+change or get it ready, or the next step is outside the grant.

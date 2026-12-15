@@ -61,7 +61,7 @@ serious potential harm, hard-to-reverse effects or a critical untested path.
 Use Moderate otherwise. Show the highest rating and explain the deciding concern
 or disagreement in the relevant bullet. If the panel is incomplete, show
 Pending and the missing input. For a draft alone, use existing assessments
-or Pending without starting a review. End at the last line of the PR body.
+or Pending without starting a review. Omit commentary outside the draft.
 
 Show Eligible for auto-merge only for unanimous Low with merge authority and
 repo permission. Otherwise show Human review and leave the PR unmerged.
@@ -74,9 +74,10 @@ merging. A rating or approval never bypasses required checks or review.
 
 For both unattended and human-approved merges, wait for readiness and merge
 only the assessed head. Never enable auto-merge that follows later pushes.
-Before pushing a fix, cancel pending auto-merge and dequeue the PR. If a queue
-is required, enqueue only the assessed revision once cleared. Stop if the host
-can't enforce that revision.
+Before any push to an open PR, including a rebase or conflict resolution,
+cancel pending auto-merge and dequeue the PR. If a queue is required, enqueue
+only the assessed revision once cleared. Stop if the host can't enforce that
+revision.
 
 ## Monitor and hand off
 

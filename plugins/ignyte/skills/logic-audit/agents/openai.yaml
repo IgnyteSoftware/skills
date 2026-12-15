@@ -1,0 +1,5 @@
+interface:
+  display_name: "Logic Audit"
+  short_description: "Find and demonstrate business logic errors"
+policy:
+  allow_implicit_invocation: true

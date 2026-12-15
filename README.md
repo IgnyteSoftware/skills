@@ -18,6 +18,10 @@ including on follow-ups. Implementation uses the project's existing conventions.
 
 "Audit this application for business logic errors" looks for broken promises
 across workflows, checks the findings and reports gaps without editing the app.
+Use `$logic-audit` in Codex, `/ignyte:logic-audit` in Claude Code or the plain
+keyword `logic-audit` in Antigravity. Add a scope such as `$logic-audit tournament registration` to
+focus on one workflow.
+
 "Review my changes" reports findings without edits. "Neon review loop" fixes
 important findings and repeats review with a fresh Neon reviewer. "Open a PR"
 includes review and verification. "Full stop" as a delivery command leaves the

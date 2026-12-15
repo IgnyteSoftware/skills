@@ -17,6 +17,7 @@ Shared engineering skills and global agent instructions for Ignyte Software, ins
 | `use-mac` | Connecting to IGNYTEMAC1 and building iOS, macOS and MAUI apps, simulators and macOS CI there |
 | `handbook` | Reading Ignyte's business handbook through the Hub, and proposing changes |
 | `design` | Designing or restyling UI, marketing pages, or design systems, with Ignyte's design scheme as the default |
+| `prototype` | Showing a finished experience with simulated data and comparing alternative workflows |
 | `writing` | Tightening prose people will read |
 | `writing-for-agents` | Writing and maintaining skills, `AGENTS.md`, and agent instructions |
 

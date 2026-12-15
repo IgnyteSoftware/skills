@@ -10,6 +10,8 @@ Agent work has no meaningful duration.
 
 ## Before coding
 
+- Use the `prototype` skill for prototypes, mockups and requests to show how a
+  proposed experience could work, even when brainstorming a throwaway idea.
 - Settle routine questions from the repository. Run something rather than ask for a
   fact you can find out, and report what you saw.
 - Check the installed version and the local code before the web, and primary docs

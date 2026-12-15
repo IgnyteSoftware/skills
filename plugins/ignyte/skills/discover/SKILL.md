@@ -1,6 +1,6 @@
 ---
 name: discover
-description: Audits applications for business logic errors, inconsistent outcomes and broken workflows, even without a known bug. Investigates intermittent failures and traces blast radius, dependencies, costs and tradeoffs.
+description: Investigates why a workflow gives the wrong result, including when a rule changes between opening a form and saving it. Audits applications for business logic errors even without a known bug. Traces intermittent failures, blast radius, dependencies, costs and tradeoffs.
 ---
 
 # Discover

@@ -76,6 +76,8 @@ run `powershell -ExecutionPolicy Bypass -File .\scripts\update-agents.ps1`. It i
 that file, so keep your own Gemini additions in `~/.gemini/GEMINI.md`, which Antigravity
 also loads.
 Antigravity on Windows does not load skills through links, so the plugin holds a copy.
+The script also refreshes existing T3 Antigravity profiles. If you first use
+Antigravity in T3 after installing the skills, rerun the script and start a new session.
 The script says when it skips an agent that is not installed.
 
 ### Scratch folder

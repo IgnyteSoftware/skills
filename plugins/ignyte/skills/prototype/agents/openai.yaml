@@ -1,0 +1,5 @@
+interface:
+  display_name: "Prototype"
+  short_description: "Show complete product workflows and compare design options"
+policy:
+  allow_implicit_invocation: true

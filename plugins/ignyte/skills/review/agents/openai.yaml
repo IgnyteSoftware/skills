@@ -1,5 +1,5 @@
 interface:
   display_name: "Review"
-  short_description: "Review a change with a reviewer from another model family, in a bounded loop"
+  short_description: "Review changes and run independent fix loops"
 policy:
   allow_implicit_invocation: true

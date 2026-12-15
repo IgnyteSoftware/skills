@@ -1,6 +1,6 @@
 ---
 name: repo-setup
-description: Use when creating or scaffolding an Ignyte repository or app, or setting up, repairing, or auditing a repository against the Ignyte templates.
+description: Creates Ignyte repositories and apps, and sets up, repairs or audits repositories against the Ignyte templates.
 ---
 
 # Repository setup
@@ -22,7 +22,8 @@ For an app or service, settle `.ignyte/profile.json` first (see `docs/app-profil
 the user decides each extra. Then read `repos/catalog.json`, `README.md`,
 `repos/base/README.md` and only the guidance that applies:
 
-- .NET: [references/dotnet.md](references/dotnet.md).
+- .NET: [references/dotnet.md](references/dotnet.md). For audits compare only.
+  Apply upgrade steps only within the requested repair or upgrade.
 - ASP.NET Core web app: `docs/web-app-standards.md`. Ask before moving code into
   modules.
 - IIS on IGNYTESERVER2 or IGNYTESERVER3: the `iis-deploy` layer and its runbook. Ask

@@ -8,6 +8,23 @@ the developer's direct instructions win over this file.
 Never give calendar estimates (hours, days, sprints, "a quick win this afternoon").
 Agent work has no meaningful duration.
 
+Keep prose concise and concrete. Preserve meaningful caveats, quotes and citations.
+
+## Workflow
+
+Use the relevant skills automatically, including on follow-ups. Carry forward the
+requested reviewer and stopping point. Skip stages the task doesn't need.
+
+- Use `discover` for business logic audits, investigations and blast radius.
+  Use `design` for UI decisions and `verify` to check changed behaviour.
+  When correctness depends on history or timing, revisit verification as the
+  possible paths emerge, even if the request sounded simple.
+- Use `review` for code review, named loops and councils. Use `deliver` for PRs,
+  pushes, merges, proof uploads and delivery commands like full send or full stop.
+  Ignore "full stop" used as emphasis. A review or status request alone is read-only.
+- For parallel work, separate independent changes into worktrees, serialize
+  overlapping edits and check each resulting diff before delivery.
+
 ## Before coding
 
 - Use the `prototype` skill for prototypes, mockups and requests to show how a

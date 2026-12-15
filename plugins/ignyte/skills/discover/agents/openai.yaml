@@ -1,0 +1,5 @@
+interface:
+  display_name: "Discover"
+  short_description: "Audit business logic and trace the impact of changes"
+policy:
+  allow_implicit_invocation: true

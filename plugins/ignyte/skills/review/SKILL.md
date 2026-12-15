@@ -1,39 +1,51 @@
 ---
 name: review
-description: Use when reviewing a diff, branch, commit, or PR, running the review loop before a PR, or when the user asks for a sol loop or a council.
+description: Reviews changes for correctness, including a change described in prose, pasted code, uncommitted changes, diffs, branches and PRs. Runs independent review loops including Neon, Sol and councils.
 ---
 
 # Review
 
+A delegated reviewer reports to the caller and never starts another review.
+A standalone review reports findings only. When also asked to push, open a PR
+or merge, load `deliver` immediately unless already loaded. In Claude Code
+call `Skill(ignyte:deliver)` so the review respects the publication boundary.
+
+When an interruption between side effects or a concurrent operation could
+change the outcome, load `verify` before giving a verdict. In Claude Code
+call `Skill(ignyte:verify)`. Checking the order of events doesn't require edits.
+
 Review what you were asked to, including untracked files for work in progress. Read
 what the change was meant to do, and the repo's `REVIEW.md` if it has one.
 
-Use one reviewer from another model family, and name the models in the report. When it
-comes from OpenAI or Codex, use GPT 6.1 Sol (`gpt-6.1-sol`). Never pick a GPT 6.2
-model, such as 6.2 Sol or 6.2 Astra, unless the user names it for this task. Give the
-reviewer [guardrails](references/guardrails.md), which says what counts as a finding.
-Split the review across more reviewers only for a council or a large diff that touches
-auth, data or migrations.
+By default use one reviewer from another model family, following the shared model
+preferences. Name the models in the report. Give the reviewer the change, the
+original request and [guardrails](references/guardrails.md). For a large diff
+touching auth, data or migrations, split the work if needed.
 
 Report a finding only if it holds up with a `file:line` and the input that breaks it.
 Reviewers agreeing isn't proof. Report what survives as Important, Nit or
 Pre-existing, with what breaks and the fix, and a repeated mistake once with all its
 places.
 
-When you're delivering a change, or were asked for a loop, fix the Important findings,
-then give a fresh reviewer the updated change, the earlier findings and what you fixed
-or declined, and ask for open findings only. Stop when a round comes back clean or
-with only nits, or after three rounds (five for auth, payments, data or concurrency)
-unless the user set a number. If Important findings are still open when it stops,
-don't ship; say what's open.
+Challenge the assumption behind the author's proof. If history changes the
+outcome, check for missing transitions and compare the model's atomic steps
+with real writes and awaits. Confirm a failing path against the code before
+reporting it.
 
-Fix each finding with the smallest change. Decline scope the change doesn't need, such
-as extra tests or small performance costs, and list it as a follow-up. A wrong result
-is never declined because it is rare. If a finding is still disputed after two
-replies, stop and show both sides.
+When delivering a change or asked for a loop, make the smallest fix for each
+Important finding. Use `verify` to check the fix, then give a fresh reviewer the
+updated change, earlier findings and what you fixed or declined. Ask for open
+findings only. Stop when a round comes back clean or with only nits, or after
+three rounds (five for auth, payments, data or concurrency) unless the user set
+a number. If Important findings remain or a fix hasn't been independently
+rechecked at the limit, stop before shipping and report what's open.
 
-A sol loop is this loop with GPT 6.1 Sol as the only reviewer. If Sol also wrote the
-change, add a reviewer from another family before you publish it. A council is one
-flagship model from each of three providers reviewing in parallel, the user's picks if
-they named them. If a model you were asked for isn't reachable, say so rather than
-substituting.
+List out-of-scope improvements as follow-ups. A rare wrong result still counts.
+If a finding is still disputed after two replies, stop and show both sides.
+
+Keep the requested reviewer for every round. A Sol loop uses GPT 6.1 Sol
+(`gpt-6.1-sol`) and a Neon loop uses Gemini 4 Neon (`gemini-4-neon`). If the reviewer
+is from the author's model family, add a cross-family review before publishing.
+A council uses one flagship model from each of three providers in parallel, respecting
+the user's picks. If a requested model is unavailable, report the blocked loop
+without substituting or shipping.

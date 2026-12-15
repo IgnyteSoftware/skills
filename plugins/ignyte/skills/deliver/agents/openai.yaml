@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deliver"
+  short_description: "Prepare, monitor and merge PRs with evidence"
+policy:
+  allow_implicit_invocation: true

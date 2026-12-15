@@ -1,6 +1,6 @@
 ---
 name: use-mac
-description: Use when building or running iOS, iPadOS, macOS or .NET MAUI Apple builds, Xcode, iOS simulators, Android emulators or macOS CI on the shared Mac IGNYTEMAC1, or connecting T3 Code to it.
+description: Builds and runs Apple apps, Xcode, iOS simulators, Android emulators and macOS CI on the shared Mac IGNYTEMAC1 and connects T3 Code to it.
 ---
 
 # Use the Mac

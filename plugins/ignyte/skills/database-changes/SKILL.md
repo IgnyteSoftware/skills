@@ -1,6 +1,6 @@
 ---
 name: database-changes
-description: Use when changing SQL Server tables or writing migrations, backfills, data fixes, or release scripts.
+description: Handles SQL Server schema changes, migrations, backfills, data fixes and release scripts.
 ---
 
 # Database changes

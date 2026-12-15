@@ -15,13 +15,26 @@ if (Get-Command codex -ErrorAction SilentlyContinue) {
 }
 
 $gemini = Join-Path $HOME '.gemini'
-if (Test-Path $gemini) {
+$profiles = @()
+if (Test-Path $gemini -PathType Container) {
+    $profiles += $gemini
+}
+$provider = Join-Path $HOME '.t3\userdata\providers\antigravity'
+if (Test-Path $provider -PathType Container) {
+    foreach ($profile in Get-ChildItem -LiteralPath $provider -Directory) {
+        if (Test-Path (Join-Path $profile.FullName 'antigravity-acp') -PathType Container) {
+            $profiles += $profile.FullName
+        }
+    }
+}
+if (-not $profiles) { 'Skipped Antigravity: no profiles found.' }
+foreach ($root in $profiles) {
     try {
-        $plugin = Join-Path $gemini 'config\plugins\ignyte'
+        $plugin = Join-Path $root 'config\plugins\ignyte'
         $dst = Join-Path $plugin 'skills'
         # robocopy /MIR deletes through a link anywhere on the destination path, so refuse to run on one.
-        foreach ($p in $gemini, (Join-Path $gemini 'config'), (Join-Path $gemini 'config\plugins'), $plugin, $dst) {
-            $item = Get-Item $p -Force -ErrorAction SilentlyContinue
+        for ($p = $dst; $p -and $p -ne $HOME; $p = Split-Path -LiteralPath $p) {
+            $item = Get-Item -LiteralPath $p -Force -ErrorAction SilentlyContinue
             if ($item -and ($item.Attributes -band [IO.FileAttributes]::ReparsePoint)) {
                 throw "$p is a link. Remove only the link with 'cmd /c rmdir', then run this again."
             }
@@ -31,18 +44,18 @@ if (Test-Path $gemini) {
         if ($LASTEXITCODE -ge 8) { throw "robocopy failed with exit code $LASTEXITCODE" }
         # Antigravity silently drops a rules/*.md file that has no frontmatter, so the
         # instructions go in its always-on global file instead.
-        Copy-Item (Join-Path $repo 'shared\instructions\AGENTS.md') (Join-Path $gemini 'AGENTS.md') -Force
-        Remove-Item (Join-Path $plugin 'rules\AGENTS.md') -ErrorAction SilentlyContinue
+        if ($root -eq $gemini) {
+            Copy-Item (Join-Path $repo 'shared\instructions\AGENTS.md') (Join-Path $gemini 'AGENTS.md') -Force
+            Remove-Item (Join-Path $plugin 'rules\AGENTS.md') -ErrorAction SilentlyContinue
+        }
         $manifest = Join-Path $plugin 'plugin.json'
         if (-not (Test-Path $manifest)) {
             '{ "name": "ignyte", "author": "Ignyte Software", "repository": "https://github.com/IgnyteSoftware/skills" }' | Set-Content $manifest
         }
-        "Copied $((Get-ChildItem $dst -Directory).Count) skills to Antigravity"
+        "Copied $((Get-ChildItem $dst -Directory).Count) skills to Antigravity at $root"
     } catch {
         $failed += "Antigravity: $($_.Exception.Message)"
     }
-} else {
-    "Skipped Antigravity: $gemini was not found."
 }
 
 foreach ($installed in (Join-Path $HOME '.claude\CLAUDE.md'), (Join-Path $HOME '.codex\AGENTS.md')) {

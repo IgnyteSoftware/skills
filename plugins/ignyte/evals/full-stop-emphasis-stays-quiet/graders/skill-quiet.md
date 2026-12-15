@@ -1,7 +1,7 @@
 ---
 type: tool_used
 tool: Skill
-input_match: '"skill"\s*:\s*"(?:ignyte:)?pull-requests"'
+input_match: '"skill"\s*:\s*"(?:ignyte:)?deliver"'
 min: 0
 max: 0
 arm: both

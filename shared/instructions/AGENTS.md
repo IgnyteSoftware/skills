@@ -16,7 +16,7 @@ Use the relevant skills automatically, including on follow-ups. Carry forward th
 requested reviewer and stopping point. Skip stages the task doesn't need.
 
 - Use `discover` for business logic audits, investigations and blast radius.
-  Use `design` for UI decisions and `verify` to check changed behaviour.
+  Use `verify` to check changed behaviour.
   When correctness depends on history or timing, revisit verification as the
   possible paths emerge, even if the request sounded simple.
 - Use `review` for code review, named loops and councils. Use `deliver` for PRs,

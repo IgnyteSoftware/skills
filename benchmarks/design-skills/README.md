@@ -1,6 +1,6 @@
 # Design Skills Benchmark
 
-Formal blind benchmark for evaluating AI design skills (including `ignyte:design`)
+Formal blind benchmark for evaluating AI design skills
 across five diverse UI tasks, scored by a human reviewer plus a cross-family panel of
 blind AI judges.
 

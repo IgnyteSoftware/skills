@@ -25,7 +25,7 @@ approach you recommend, including any proposed combination of options.
 
 ## Build the whole experience
 
-Use the design skill. For an existing product, inspect a neighbouring screen,
+For an existing product, inspect a neighbouring screen,
 its layout and components, and the data relationships. Reuse the actual shell,
 assets, type, tokens and controls where practical. Otherwise reproduce them,
 including active navigation, page hierarchy, spacing and responsive behaviour.

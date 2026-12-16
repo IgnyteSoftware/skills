@@ -1,7 +1,7 @@
 # Mobile-First Design Benchmark
 
-Dedicated blind benchmark for evaluating AI design skills (including `ignyte:design` and
-`references/mobile-first.md`) exclusively on **phone-primary (`390×844`, tested down to
+Dedicated blind benchmark for evaluating AI design skills
+exclusively on **phone-primary (`390×844`, tested down to
 `360px`)** applications, scored by a human reviewer plus a cross-family panel of blind AI
 judges.
 

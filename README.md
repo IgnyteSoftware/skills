@@ -11,7 +11,6 @@ including on follow-ups. Implementation uses the project's existing conventions.
 |---|---|
 | `discover` | Audit business logic, trace dependencies and compare approaches |
 | `prototype` | Explore an interactive workflow before committing to it |
-| `design` | Apply the product's visual language and interaction conventions |
 | `review` | Review a diff or run an independent fix loop with fresh reviewers |
 | `verify` | Reproduce a failure, check a journey or benchmark a change |
 | `deliver` | Report on PRs, attach proof, publish changes, hand off or merge |
@@ -144,4 +143,4 @@ skill selection, missed event sequences and checks against executable fixtures.
 The [application audit benchmark](benchmarks/application-audit/README.md) measures
 how many defects an agent can find from an open-ended request.
 
-For rendered UI comparisons of `design` against other skills or baseline models, see [benchmarks/design-skills/README.md](benchmarks/design-skills/README.md).
+For past UI comparisons across skills and baseline models, see [benchmarks/design-skills/README.md](benchmarks/design-skills/README.md).

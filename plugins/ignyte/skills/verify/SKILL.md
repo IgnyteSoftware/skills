@@ -30,7 +30,7 @@ state. For backend changes, exercise the running service through its consumer or
 public interface and check the resulting effects. Builds, isolated tests and
 mocked screens alone cannot establish that the journey works.
 
-For UI changes, inspect the rendered result with `design`. Capture every visible
+For UI changes, inspect the rendered result. Capture every visible
 change in scratch for `deliver`. A screenshot covers a static change. For a
 changed interaction, record the action through its visible result. For a UI fix,
 reproduce the failure first and capture the corrected result on the affected

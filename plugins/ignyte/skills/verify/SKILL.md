@@ -1,6 +1,6 @@
 ---
 name: verify
-description: Checks how to verify a change, exercises the running app and captures UI evidence for PRs. Investigates races, lost updates, retries and starvation even in design questions. Benchmarks and iterates to a performance goal.
+description: Checks whether behaviour is safe to ship, how to verify a change and whether a guarantee holds. Exercises the running app and captures UI evidence for PRs. Investigates races, lost updates, retries and starvation even in design questions. Benchmarks and iterates to a performance goal.
 ---
 
 # Verify

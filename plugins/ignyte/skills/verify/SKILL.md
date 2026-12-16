@@ -1,12 +1,29 @@
 ---
 name: verify
-description: Checks whether behaviour is safe to ship, how to verify a change and whether a guarantee holds. Investigates races, lost updates, retries and starvation even in design questions. Benchmarks and iterates to a performance goal.
+description: Verifies changes in the running app, captures UI evidence for PRs and checks whether behaviour is safe to ship. Investigates races, lost updates, retries and starvation even in design questions. Benchmarks and iterates to a performance goal.
 ---
 
 # Verify
 
-Choose the smallest check that could expose a wrong result. Look for the point
-where an earlier observation might stop being true.
+For changed application behaviour, start or reuse the repo's development
+environment on the revision under test. Run the affected services and configure
+an isolated database with representative data where needed. Use a test account
+with the affected role. Stay off production.
+
+Walk through the change as the user would. Navigate to the feature in the running
+app, use its controls and check the outcome. Reload or reopen to confirm saved
+state. For backend changes, exercise the running service through its consumer or
+public interface and check the resulting effects. Builds, isolated tests and
+mocked screens alone cannot establish that the journey works.
+
+For UI changes, inspect the rendered result with `design`. Capture every visible
+change in scratch for `deliver`. A screenshot covers a static change. For a
+changed interaction, record the action through its visible result. For a UI fix,
+reproduce the failure first and capture the corrected result on the affected
+platform. Use safe sample data and inspect captures for sensitive information.
+
+Choose additional checks by risk. Look for the point where an earlier observation
+might stop being true.
 
 - If overlapping operations, reordering or interruptions could change the outcome, read
   [statecharts](references/statecharts.md) before choosing a reproduction.
@@ -23,7 +40,8 @@ the boundary most likely to regress. Reuse evidence that still applies.
 For performance work, record the baseline, workload and target. Compare like runs
 and iterate while measurements show progress. Report the remaining gap if blocked.
 
-For UI changes, inspect the rendered states with `design` and capture the real app
-when proof is needed. Keep evidence in scratch for `deliver`. Report what passed,
-what failed and anything unverified. A failed required check blocks publication.
-After a fix, repeat the checks it affects.
+Report what passed, what failed and anything unverified. If a required journey
+or capture is blocked, try available safe alternatives, then report the exact
+blocker and stop publication unless the user explicitly waives that gap. A failed
+required check blocks publication. After a fix, repeat affected checks and
+replace stale captures.

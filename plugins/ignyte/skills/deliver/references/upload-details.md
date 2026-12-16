@@ -1,6 +1,10 @@
 # Upload details
 
-Attach files with `--attach` on `gh pr create`, `gh pr edit` or `gh pr comment`; a
+Use the host's PR tools when required. If they lack file upload, use the
+signed-in PR attachment control or a permitted attachment command. If neither
+is allowed, report the missing capability.
+
+GitHub CLI supports `--attach` on `gh pr create`, `gh pr edit` or `gh pr comment`. A
 Markdown path alone uploads nothing. The files must be on disk where `gh` runs. `gh pr
 edit --attach` keeps the existing body. Check each file for tokens, cookies, internal
 hostnames or customer data first. Prefer PNG/JPEG and H.264 MP4.

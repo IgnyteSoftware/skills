@@ -13,7 +13,23 @@ and loop rules apply from the start. Preserve named loops on follow-ups.
 Before publication, run the loop and `verify` against the revision to be shipped.
 After a fix or conflict resolution, repeat review and affected checks. Never use
 a previous revision's approval to merge. Stop on open Important findings, missing
-required proof or a blocked loop.
+required proof or a blocked loop. Only the user's explicit waiver of a specific
+verification or media gap excuses that gap. Full send alone never waives proof.
+
+## Publish UI evidence
+
+Before opening a PR or pushing a visible change, get the real-app captures from
+`verify` for the revision being shipped. Every static change needs a screenshot
+and every changed interaction needs a short recording showing the outcome.
+One capture can cover several changes. A written check or local path is insufficient.
+
+Use [upload details](references/upload-details.md) to attach the files on creation
+or immediately afterward if the host needs a PR first. Refresh affected media on
+updates. Open the PR and confirm the images render and recordings play before
+handoff or merge. If upload or playback fails, keep the PR unmerged, report
+the gap and retry only missing or broken evidence.
+
+## Requests without publication
 
 For a status report or draft description, respond without changing anything.
 For an attachment or metadata update, change only what was requested. Use
@@ -36,8 +52,7 @@ total. For drafts return just the title and body.
 
 Use short phrases. Write “Unknown” without guessing. Give one line per test,
 build or manual check and its result. Exclude review rounds and bot verdicts
-from proof. For visible changes include proof from the real app proportional to
-the risk and repo requirements.
+from proof. Keep required media even when it exceeds the length target.
 
 For every PR targeting `github.com/IgnyteSoftware/*` (case-insensitive), end
 the body with one **Models** line. List each model actually used once with

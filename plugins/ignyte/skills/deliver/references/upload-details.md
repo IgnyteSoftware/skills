@@ -1,8 +1,11 @@
 # Upload details
 
 Use the host's PR tools when required. If they lack file upload, use the
-signed-in PR attachment control or a permitted attachment command. If neither
-is allowed, report the missing capability.
+signed-in PR attachment control or an allowed `gh pr edit --attach` command.
+In T3, thread attachments do not reach GitHub. If the host requires an explicit
+request for browser work or CLI use, ask up front for the missing permission,
+for example “Use the browser to verify the app, attach evidence to the PR and
+check playback.” Continue independent work. Full send cannot override host rules.
 
 GitHub CLI supports `--attach` on `gh pr create`, `gh pr edit` or `gh pr comment`. A
 Markdown path alone uploads nothing. The files must be on disk where `gh` runs. `gh pr

@@ -23,7 +23,8 @@ Before opening a PR or pushing a visible change, get the real-app captures from
 and every changed interaction needs a short recording showing the outcome.
 One capture can cover several changes. A written check or local path is insufficient.
 
-Use [upload details](references/upload-details.md) to attach the files on creation
+Check [upload details](references/upload-details.md) for an allowed upload and
+playback route before opening or updating the PR. Attach the files on creation
 or immediately afterward if the host needs a PR first. Refresh affected media on
 updates. Open the PR and confirm the images render and recordings play before
 handoff or merge. If upload or playback fails, keep the PR unmerged, report
@@ -119,10 +120,15 @@ isn't watching. Full send proceeds to merge subject to the risk decision above.
 Full stop ends with it ready and unmerged: never merge, turn on auto-merge
 or join a merge queue.
 
-The grant lets you run the app, a browser or a simulator for proof without asking, and
-force-push a branch this task created after a rebase: pull the branch first so it
+The grant covers running the app, local dependencies, a browser or simulator,
+capturing proof in scratch and attaching and checking it on the target PR.
+You may create, seed and clean up disposable local databases and test accounts
+for this task. Use synthetic data. Respect host tool restrictions.
+
+You may force-push a branch this task created after a rebase: pull the branch first so it
 contains the remote head, record that SHA, rebase, then push with `--force-with-lease=<branch>:<sha>`, and stop if it's refused.
-It doesn't cover production, deleting data, anything outside the repo, or closing PRs.
+The grant excludes production, deleting existing data, other work outside the
+repo and closing PRs.
 Prove the change yourself before the PR and each fix before you push it. Ask, with the
 host's question tool, when the risk decision requires it, you can't prove the
 change or get it ready, or the next step is outside the grant.

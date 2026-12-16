@@ -1,9 +1,23 @@
 ---
 name: verify
-description: Verifies changes in the running app, captures UI evidence for PRs and checks whether behaviour is safe to ship. Investigates races, lost updates, retries and starvation even in design questions. Benchmarks and iterates to a performance goal.
+description: Checks how to verify a change, exercises the running app and captures UI evidence for PRs. Investigates races, lost updates, retries and starvation even in design questions. Benchmarks and iterates to a performance goal.
 ---
 
 # Verify
+
+Look for the point where an earlier observation might stop being true.
+
+- If overlapping operations, reordering or interruptions could change the outcome, read
+  [statecharts](references/statecharts.md) first, even in read-only reviews and
+  investigations. Use `discover` when tracing the cause.
+  In a review, check what a restart can observe between side effects, even
+  when each individual operation succeeds.
+- For a guarantee that something eventually happens, read
+  [formal verification](references/formal-verification.md).
+- For a straightforward change, exercise the affected path directly.
+
+For advice, plans and read-only reviews, describe the checks without starting
+services, changing data or publishing evidence.
 
 For changed application behaviour, start or reuse the repo's development
 environment on the revision under test. Run the affected services and configure
@@ -22,18 +36,7 @@ changed interaction, record the action through its visible result. For a UI fix,
 reproduce the failure first and capture the corrected result on the affected
 platform. Use safe sample data and inspect captures for sensitive information.
 
-Choose additional checks by risk. Look for the point where an earlier observation
-might stop being true.
-
-- If overlapping operations, reordering or interruptions could change the outcome, read
-  [statecharts](references/statecharts.md) before choosing a reproduction.
-  In a review, check what a restart can observe between side effects, even
-  when each individual operation succeeds.
-- For a guarantee that something eventually happens, read
-  [formal verification](references/formal-verification.md).
-- For a straightforward change, exercise the affected path directly.
-
-Reconsider as you learn how the code works. For a fix, replay the original
+Scale additional checks to the risk. For a fix, replay the original
 failure with the same input. For a feature, exercise the intended journey and
 the boundary most likely to regress. Reuse evidence that still applies.
 

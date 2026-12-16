@@ -44,8 +44,10 @@ requested reviewer and stopping point. Skip stages the task doesn't need.
 - Remove what your change made unused. Mention unrelated dead code; don't delete it.
 - Fix a bug where it first went wrong, not where it showed up. Don't call it fixed
   until you've seen the symptom gone.
-- Size verification, review and proof to the risk. A small, low-risk change needs one
-  quick check, not a multi-angle review or a recording.
+- Exercise changed application behaviour in a running development environment as
+  its user or caller. For every visible UI change, capture the real app and attach
+  a screenshot for appearance or a recording for interaction to the PR. Scale
+  additional checks and review to the risk.
 
 ## Comments
 

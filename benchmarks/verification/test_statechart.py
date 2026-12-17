@@ -18,7 +18,8 @@ CHECKER = (
 
 class StatechartTests(unittest.TestCase):
     def setUp(self):
-        root = Path(os.environ["IGNYTE_SCRATCH"]) / f"{date.today()}-state-checks"
+        base = Path("C:/temp/agents") if os.name == "nt" else Path(tempfile.gettempdir())
+        root = base / f"{date.today()}-state-checks"
         root.mkdir(parents=True, exist_ok=True)
         self.temp = tempfile.TemporaryDirectory(dir=root)
         self.addCleanup(self.temp.cleanup)

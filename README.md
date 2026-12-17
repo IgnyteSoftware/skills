@@ -21,8 +21,8 @@ Use `$logic-audit` in Codex, `/ignyte:logic-audit` in Claude Code or the plain
 keyword `logic-audit` in Antigravity. Add a scope such as `$logic-audit tournament registration` to
 focus on one workflow.
 
-"Review my changes" reports findings without edits. "Neon review loop" fixes
-important findings and repeats review with a fresh Neon reviewer. "Open a PR"
+"Review my changes" reports findings without edits. A named review loop fixes
+important findings and repeats review with a fresh reviewer of that model. "Open a PR"
 includes review and verification. "Full stop" as a delivery command leaves the
 PR ready for review. "Full send" carries it through merge when repo policy allows.
 
@@ -81,11 +81,9 @@ The script says when it skips an agent that is not installed.
 
 ### Scratch folder
 
-`update-agents.ps1` also gives agents one place for scratch work. If the user variable
-`IGNYTE_SCRATCH` isn't set, it sets it to `D:\scratch`, or `%LOCALAPPDATA%\scratch` when
-there is no D: drive. Set it yourself first to use another folder. The script also
-registers the **Purge scratch and temp** scheduled task. Every Sunday at 3 AM it deletes
-anything older than 14 days in `IGNYTE_SCRATCH` and `%TEMP%`, and it writes a log to
+`update-agents.ps1` ensures `C:\temp\agents` exists for agent scratch work and registers
+the **Purge scratch and temp** scheduled task. Every Sunday at 3 AM it deletes items
+older than 14 days in `C:\temp\agents` and `%TEMP%`, and writes a log to
 `%LOCALAPPDATA%\Ignyte\scratch-purge\purge.log`. Keep nothing you need in either folder.
 
 ## Applying skill changes

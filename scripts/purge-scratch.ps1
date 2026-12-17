@@ -1,8 +1,8 @@
-# Deletes items older than 14 days in the agent scratch folder and %TEMP%.
+# Deletes items older than 14 days in C:\temp\agents and %TEMP%.
 param([int]$Days = 14)
 $cutoff = (Get-Date).AddDays(-$Days)
 $log = Join-Path $PSScriptRoot 'purge.log'
-$roots = @([Environment]::GetEnvironmentVariable('IGNYTE_SCRATCH', 'User'), $env:TEMP) | Where-Object { $_ }
+$roots = @('C:\temp\agents', $env:TEMP) | Where-Object { $_ }
 $never = @($env:USERPROFILE, $env:LOCALAPPDATA, $env:APPDATA, $env:SystemRoot) | Where-Object { $_ } | ForEach-Object { $_.TrimEnd('\') }
 
 function Test-SafeRoot([string]$root) {
@@ -20,12 +20,14 @@ function Test-SafeRoot([string]$root) {
 }
 
 $removed = 0; $kept = 0
+$seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
 foreach ($root in $roots) {
     $full = Test-SafeRoot $root
     if (-not $full) {
         "{0:yyyy-MM-dd HH:mm} skipped root {1}" -f (Get-Date), $root | Out-File $log -Append
         continue
     }
+    if (-not $seen.Add($full)) { continue }
     foreach ($item in Get-ChildItem -LiteralPath $full -Force) {
         # A folder's own date changes only when its direct children do, so check the newest file inside too.
         $newest = $item.LastWriteTime

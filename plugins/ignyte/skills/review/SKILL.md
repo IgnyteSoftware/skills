@@ -1,6 +1,6 @@
 ---
 name: review
-description: Reviews changes for correctness, including a change described in prose, pasted code, uncommitted changes, diffs, branches and PRs. Runs independent review loops including Neon, Sol and councils.
+description: Reviews changes for correctness, including a change described in prose, pasted code, uncommitted changes, diffs, branches and PRs. Runs independent review loops and councils.
 ---
 
 # Review
@@ -17,10 +17,10 @@ call `Skill(ignyte:verify)`. Checking the order of events doesn't require edits.
 Review what you were asked to, including untracked files for work in progress. Read
 what the change was meant to do, and the repo's `REVIEW.md` if it has one.
 
-By default use one reviewer from another model family, following the shared model
-preferences. Name the models in the report. Give the reviewer the change, the
-original request and [guardrails](references/guardrails.md). For a large diff
-touching auth, data or migrations, split the work if needed.
+By default use one reviewer from another model family. Name the models in the report.
+Give the reviewer the change, the original request and
+[guardrails](references/guardrails.md). For a large diff touching auth, data or
+migrations, split the work if needed.
 
 Report a finding only if it holds up with a `file:line` and the input that breaks it.
 Reviewers agreeing isn't proof. Report what survives as Important, Nit or
@@ -43,9 +43,8 @@ rechecked at the limit, stop before shipping and report what's open.
 List out-of-scope improvements as follow-ups. A rare wrong result still counts.
 If a finding is still disputed after two replies, stop and show both sides.
 
-Keep the requested reviewer for every round. A Sol loop uses GPT 6.1 Sol
-(`gpt-6.1-sol`) and a Neon loop uses Gemini 4 Neon (`gemini-4-neon`). If the reviewer
-is from the author's model family, add a cross-family review before publishing.
+Keep the requested reviewer model for every round. If the reviewer is from the
+author's model family, add a cross-family review before publishing.
 A council uses one flagship model from each of three providers in parallel, respecting
 the user's picks. If a requested model is unavailable, report the blocked loop
 without substituting or shipping.

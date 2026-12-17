@@ -11,7 +11,7 @@ global instructions or execute the application. Each run uses the signed-in
 account. Run the same cases across models and keep all repeats.
 
 ```powershell
-$dir = Join-Path $env:IGNYTE_SCRATCH "$(Get-Date -Format yyyy-MM-dd)-state-checks"
+$dir = Join-Path 'C:\temp\agents' "$(Get-Date -Format yyyy-MM-dd)-state-checks"
 New-Item -ItemType Directory -Force $dir | Out-Null
 foreach ($model in 'claude-sonnet-5-5','claude-opus-5-5') {
     claude plugin eval plugins/ignyte --case 'risk-*' --model $model --runs 2 --concurrency 4 --ablation none --no-publish --output-dir "$dir/$model"
@@ -40,7 +40,7 @@ about whether the agent understood the defect.
 python -B benchmarks/verification/test_statechart.py -v
 ```
 
-Python 3.10+ and `IGNYTE_SCRATCH` are required. The suite checks stale scores,
+Python 3.10+ is required. The suite checks stale scores,
 competing reservations and duplicate confirmations against faulty and corrected
 handlers with the same rules. It also checks shortest witnesses, replay, cycles,
 legitimate stops, deadlocks, invalid adapters, budgets and diagram output.

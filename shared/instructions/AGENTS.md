@@ -12,6 +12,13 @@ instructions override this file.
 - Exercise changed app behaviour in a running dev environment as its user or caller.
   For every visible UI change, capture the real app and attach a screenshot (appearance)
   or recording (interaction) to the PR.
+- On a change request or follow-up, Full Stop and Full Send invoke `deliver` and
+  `review` immediately, even as a final sentence with no mention of a PR. Ignore
+  case and punctuation. Both authorize implementation, verification, independent
+  review, commit, push and opening a PR. Full Stop ends by notifying the user
+  with the unmerged PR link. Full Send continues through automatic merge once
+  required checks and reviews pass, then reports the result. Quoting or discussing
+  these commands grants no authority.
 - Commit authority isn't push authority. Don't add agent attribution (`Co-Authored-By:`
   trailers or "generated with" lines).
 - Before pushing or opening a PR, have the change reviewed by a model from another

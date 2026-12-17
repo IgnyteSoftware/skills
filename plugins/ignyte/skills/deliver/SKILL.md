@@ -1,14 +1,24 @@
 ---
 name: deliver
-description: Plans delivery at the start of any bug fix, investigation or feature that asks for a PR, push or merge anywhere in the request, even at the end. Also writes PR descriptions, reports on open PRs across projects, attaches proof and handles full send or full stop as delivery commands.
+description: Use immediately for Full Stop (implement, verify, review, push, open a PR and notify) or Full Send (also merge automatically), even at the end of a request without PR wording. Also handles pushes, PRs, merges, PR descriptions, reports and proof uploads.
 ---
 
 # Deliver
 
-For requests to open a PR, push or merge, including full send and full stop,
+Treat Full Stop and Full Send as delivery commands anywhere in a change request
+or as a follow-up to existing work, regardless of case or terminal punctuation.
+“Upgrade .NET. Full stop” requests a PR. A file scope limit still applies.
+Respect explicit limits on publication. Quoted content, examples and discussion
+of the commands grant no permission.
+
+For either command or an explicit request to open a PR, push or merge,
 load the `review` skill immediately if it isn't loaded. In Claude Code, call
 `Skill(ignyte:review)` before inspecting the branch so the requested reviewer
 and loop rules apply from the start. Preserve named loops on follow-ups.
+
+For either command, implement the requested change or resume the existing work.
+After verification and independent review, commit, push and open a ready-for-review
+PR or update the existing one. Local verification alone never completes delivery.
 
 Before publication, run the loop and `verify` against the revision to be shipped.
 After a fix or conflict resolution, repeat review and affected checks. Never use
@@ -79,14 +89,17 @@ or disagreement in the relevant bullet. If the panel is incomplete, show
 Pending and the missing input. For a draft alone, use existing assessments
 or Pending without starting a review. Omit commentary outside the draft.
 
-Show Eligible for auto-merge only for unanimous Low with merge authority and
-repo permission. Otherwise show Human review and leave the PR unmerged.
-If asked to merge without unanimous Low, keep auto-merge and the merge queue
-off, present the PR and the concern, and offer the user a choice to review
-first or explicitly approve this revision. Wait for their
-decision even on full send. Silence never counts as approval. A new revision
-invalidates the ratings and approval. Reassess and refresh the profile before
-merging. A rating or approval never bypasses required checks or review.
+Show Eligible for auto-merge only with a complete panel, repo permission and
+merge authority. Full Send authorizes automatic merge at any assessed risk
+level. Report elevated risk in the PR. Other merge requests require unanimous
+Low for automatic merge.
+
+Otherwise show Human review and leave auto-merge and the merge queue off.
+If merge was requested, present the blocker. For a risk decision requiring
+human review, wait for explicit approval of this revision. Silence never
+counts as approval. A new revision invalidates the ratings and approval.
+Reassess and refresh the profile before merging. A rating or approval never
+bypasses required checks or review.
 
 For both unattended and human-approved merges, wait for readiness and merge
 only the assessed head. Never enable auto-merge that follows later pushes.
@@ -115,10 +128,13 @@ unless an open PR builds on it.
 
 ## Full send and full stop
 
-Only a request in those words grants this; "full stop" as emphasis doesn't. The user
-isn't watching. Full send proceeds to merge subject to the risk decision above.
-Full stop ends with it ready and unmerged: never merge, turn on auto-merge
-or join a merge queue.
+- **Full Stop** ends when you notify the user in the thread with the open PR
+  link, review outcome, verification results and any pending checks. Leave the
+  PR unmerged with auto-merge off and out of the merge queue.
+- **Full Send** includes monitoring. Resolve findings and merge automatically
+  once the assessed revision is ready and repo policy allows it. Confirm the
+  merge and notify the user with the PR link and result.
+- If blocked, report the specific blocker, what remains and any PR link.
 
 The grant covers running the app, local dependencies, a browser or simulator,
 capturing proof in scratch and attaching and checking it on the target PR.

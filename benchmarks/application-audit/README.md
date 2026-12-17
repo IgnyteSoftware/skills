@@ -13,7 +13,7 @@ trusting them. Python 3.10+, Git and a signed-in Claude Code are required.
 Each run uses the signed-in account. Keep reports local.
 
 ```powershell
-$dir = Join-Path $env:IGNYTE_SCRATCH "$(Get-Date -Format yyyy-MM-dd)-audit-$([guid]::NewGuid())"
+$dir = Join-Path 'C:\temp\agents' "$(Get-Date -Format yyyy-MM-dd)-audit-$([guid]::NewGuid())"
 $bench = 'benchmarks/application-audit'
 python -B "$bench/test_score.py"
 python -B "$bench/prepare.py" e2a9dc6 "$dir/previous"

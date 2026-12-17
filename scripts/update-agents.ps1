@@ -73,34 +73,63 @@ foreach ($installed in (Join-Path $HOME '.claude\CLAUDE.md'), (Join-Path $HOME '
 }
 
 try {
-    $scratch = [Environment]::GetEnvironmentVariable('IGNYTE_SCRATCH', 'User')
-    if ($scratch) {
-        New-Item -ItemType Directory -Force $scratch | Out-Null
-    } else {
-        foreach ($candidate in 'D:\scratch', (Join-Path $env:LOCALAPPDATA 'scratch')) {
-            try {
-                New-Item -ItemType Directory -Force $candidate | Out-Null
-                $probe = Join-Path $candidate ".write-test-$([guid]::NewGuid())"
-                [IO.File]::Open($probe, [IO.FileMode]::CreateNew).Dispose()
-                Remove-Item -LiteralPath $probe
-                $scratch = $candidate
-                break
-            } catch { }
+    $scratch = 'C:\temp\agents'
+    for ($p = $scratch; $p -and $p -ne [IO.Path]::GetPathRoot($p); $p = Split-Path $p -Parent) {
+        $pItem = Get-Item -LiteralPath $p -Force -ErrorAction SilentlyContinue
+        if ($pItem -and ($pItem.Attributes -band [IO.FileAttributes]::ReparsePoint)) {
+            throw "$p is a link or junction; refusing to register scratch purge on it."
         }
-        if (-not $scratch) { throw 'could not create D:\scratch or %LOCALAPPDATA%\scratch' }
-        [Environment]::SetEnvironmentVariable('IGNYTE_SCRATCH', $scratch, 'User')
-        "Set IGNYTE_SCRATCH to $scratch"
     }
+    New-Item -ItemType Directory -Force $scratch | Out-Null
+    $scratchItem = Get-Item -LiteralPath $scratch -Force
+    if ($scratchItem.Attributes -band [IO.FileAttributes]::ReparsePoint) {
+        throw "$scratch is a link or junction; refusing to register scratch purge on it."
+    }
+    $probe = Join-Path $scratch ".write-test-$([guid]::NewGuid())"
+    [IO.File]::Open($probe, [IO.FileMode]::CreateNew).Dispose()
+    Remove-Item -LiteralPath $probe
 
     $purgeDir = Join-Path $env:LOCALAPPDATA 'Ignyte\scratch-purge'
     New-Item -ItemType Directory -Force $purgeDir | Out-Null
-    $purge = Join-Path $purgeDir 'purge-scratch.ps1'
-    Copy-Item (Join-Path $PSScriptRoot 'purge-scratch.ps1') $purge -Force
+    $purgeSource = Join-Path $PSScriptRoot 'purge-scratch.ps1'
+    $staged = Join-Path $purgeDir ".purge-scratch-$([guid]::NewGuid().ToString('N')).tmp"
+    $purge = $null
+    try {
+        Copy-Item -LiteralPath $purgeSource -Destination $staged -Force
+        $purgeFullHash = (Get-FileHash -Algorithm SHA256 -LiteralPath $staged).Hash
+        $purgeHash = $purgeFullHash.Substring(0, 8).ToLowerInvariant()
+        $purge = Join-Path $purgeDir "purge-scratch-$purgeHash.ps1"
+        $haveValid = (Test-Path -LiteralPath $purge -PathType Leaf) -and ((Get-FileHash -Algorithm SHA256 -LiteralPath $purge).Hash -eq $purgeFullHash)
+        if (-not $haveValid) {
+            try {
+                [IO.File]::Move($staged, $purge)
+            } catch [IO.IOException] {
+                if (-not (Test-Path -LiteralPath $purge -PathType Leaf) -or ((Get-FileHash -Algorithm SHA256 -LiteralPath $purge).Hash -ne $purgeFullHash)) {
+                    try {
+                        [IO.File]::Replace($staged, $purge, [NullString]::Value)
+                    } catch [IO.FileNotFoundException] {
+                        [IO.File]::Move($staged, $purge)
+                    }
+                }
+            }
+        }
+    } finally {
+        if (Test-Path -LiteralPath $staged) { Remove-Item -LiteralPath $staged -Force -ErrorAction SilentlyContinue }
+    }
     $action = New-ScheduledTaskAction -Execute "$env:SystemRoot\System32\conhost.exe" -Argument "--headless powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File `"$purge`""
     $trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Sunday -At 3am
     $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 1)
     Register-ScheduledTask -TaskName 'Purge scratch and temp' -Action $action -Trigger $trigger -Settings $settings -Force `
-        -Description "Deletes items older than 14 days in IGNYTE_SCRATCH and %TEMP%. Installed by the skills repo's update-agents.ps1." | Out-Null
+        -Description "Deletes items older than 14 days in C:\temp\agents and %TEMP%. Installed by the skills repo's update-agents.ps1." | Out-Null
+
+    $oldScratch = [Environment]::GetEnvironmentVariable('IGNYTE_SCRATCH', 'User')
+    if ($oldScratch) {
+        [Environment]::SetEnvironmentVariable('IGNYTE_SCRATCH', $null, 'User')
+        $oldFull = try { [IO.Path]::GetFullPath($oldScratch).TrimEnd('\') } catch { $oldScratch.TrimEnd('\') }
+        if (-not $oldFull.Equals($scratch, [StringComparison]::OrdinalIgnoreCase)) {
+            "Removed legacy IGNYTE_SCRATCH ($oldScratch); inspect and remove any obsolete agent scratch there if needed, and recopy AGENTS.md."
+        }
+    }
     "Scratch folder: $scratch (purged weekly with %TEMP%)"
 } catch {
     $failed += "Scratch: $($_.Exception.Message)"

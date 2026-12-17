@@ -23,8 +23,13 @@ focus on one workflow.
 
 "Review my changes" reports findings without edits. A named review loop fixes
 important findings and repeats review with a fresh reviewer of that model. "Open a PR"
-includes review and verification. "Full stop" as a delivery command leaves the
-PR ready for review. "Full send" carries it through merge when repo policy allows.
+includes review and verification. Either shortcut works on its own after a change
+request or as a follow-up, regardless of capitalization or final punctuation.
+
+- **Full Stop** implements, verifies, gets independent review, commits, pushes
+  and opens a PR. The agent sends you the link and leaves the PR unmerged.
+- **Full Send** does the same work, monitors checks and reviews, merges automatically
+  when ready under repo policy and sends you the result.
 
 ## Specialist handbooks
 

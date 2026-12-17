@@ -6,8 +6,9 @@ description: Reviews changes for correctness, including a change described in pr
 # Review
 
 A delegated reviewer reports to the caller and never starts another review.
-A standalone review reports findings only. When also asked to push, open a PR
-or merge, load `deliver` immediately unless already loaded. In Claude Code
+A standalone review reports findings only. For Full Stop, Full Send or a request
+to push, open a PR or merge, load `deliver` immediately unless already loaded.
+Run the delivery review loop and resume delivery after it clears. In Claude Code
 call `Skill(ignyte:deliver)` so the review respects the publication boundary.
 
 When an interruption between side effects or a concurrent operation could
@@ -44,7 +45,9 @@ List out-of-scope improvements as follow-ups. A rare wrong result still counts.
 If a finding is still disputed after two replies, stop and show both sides.
 
 Keep the requested reviewer model for every round. If the reviewer is from the
-author's model family, add a cross-family review before publishing.
+author's model family, add a cross-family review before publishing when available.
+If no other family is available for a default review, use an independent reviewer
+and disclose the single-model review in the handoff.
 A council uses one flagship model from each of three providers in parallel, respecting
 the user's picks. If a requested model is unavailable, report the blocked loop
 without substituting or shipping.

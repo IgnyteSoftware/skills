@@ -14,6 +14,10 @@ including on follow-ups. Implementation uses the project's existing conventions.
 | `review` | Review a diff or run an independent fix loop with fresh reviewers |
 | `verify` | Reproduce a failure, check a journey or benchmark a change |
 | `deliver` | Report on PRs, attach proof, publish changes, hand off or merge |
+| `babysit` | Watch PR checks, Macroscope reviews and unresolved threads |
+
+Ask “Babysit PR #42” to monitor and report. Both Full Stop and Full Send include
+babysitting. Macroscope runs automatically; paid manual reviews need an explicit ask.
 
 "Audit this application for business logic errors" looks for broken promises
 across workflows, checks the findings and reports gaps without editing the app.
@@ -26,10 +30,10 @@ important findings and repeats review with a fresh reviewer of that model. "Open
 includes review and verification. Either shortcut works on its own after a change
 request or as a follow-up, regardless of capitalization or final punctuation.
 
-- **Full Stop** implements, verifies, gets independent review, commits, pushes
-  and opens a PR. The agent sends you the link and leaves the PR unmerged.
-- **Full Send** does the same work, monitors checks and reviews, merges automatically
-  when ready under repo policy and sends you the result.
+- **Full Stop** implements, verifies, reviews, opens a PR, babysits CI and
+  Macroscope reviews to ready, and sends you the unmerged link.
+- **Full Send** does the same and also merges automatically when ready under
+  repo policy.
 
 ## Specialist handbooks
 

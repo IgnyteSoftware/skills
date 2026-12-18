@@ -1,6 +1,6 @@
 ---
 name: deliver
-description: Use immediately for Full Stop (implement, verify, review, push, open a PR and notify) or Full Send (also merge automatically), even at the end of a request without PR wording. Also handles pushes, PRs, merges, PR descriptions, reports and proof uploads.
+description: Use immediately for Full Stop (implement, verify, review, open a PR, babysit to ready and notify) or Full Send (also merge automatically), even at the end of a request without PR wording. Also handles pushes, PRs, merges, PR descriptions, reports and proof uploads.
 ---
 
 # Deliver
@@ -16,9 +16,9 @@ load the `review` skill immediately if it isn't loaded. In Claude Code, call
 `Skill(ignyte:review)` before inspecting the branch so the requested reviewer
 and loop rules apply from the start. Preserve named loops on follow-ups.
 
-For either command, implement the requested change or resume the existing work.
-After verification and independent review, commit, push and open a ready-for-review
-PR or update the existing one. Local verification alone never completes delivery.
+For either command, implement the change or resume existing work. After
+verification and independent review, commit, push and open or update a
+ready-for-review PR. Local verification alone never completes delivery.
 
 Before publication, run the loop and `verify` against the revision to be shipped.
 After a fix or conflict resolution, repeat review and affected checks. Never use
@@ -112,31 +112,31 @@ revision.
 
 ## Monitor and hand off
 
+Before assessing PR readiness, babysitting (including Full Stop and Full Send)
+or merging a PR, load [babysit](../babysit/SKILL.md). Follow its watch and
+Macroscope rules even when CI has already passed.
+
 For human review, present the PR with proof and outstanding decisions. Leave it
 unmerged.
 
-Babysit only when you're asked to carry the PR. Use the host's PR watch, one per PR,
-with no sleep or polling loop: every watcher on the account shares one GitHub rate
-limit. Act only on checks and comments on the latest commit. Check each bot finding
-against the code: fix real ones, decline the rest with a reason. It's ready when the
-required checks and reviews pass on the latest commit, their threads are resolved and
-the branch is up to date. A bot the repo calls advisory doesn't block. With no CI, your
-local build and tests are the checks; say so in the PR.
-
-Merge only when authorized, the PR is ready and the repo allows it. Use the repo's
-merge method, respect branch protection and pin the merge to the commit that passed
-(`gh pr merge --match-head-commit <sha>`). Then delete the branch and worktree you created,
-unless an open PR builds on it.
+Merge only when authorized, the PR is ready and the repo allows it. Use the
+repo's merge method, respect branch protection, confirm the base still matches
+the reviewed diff, and pin the head (`pull_request_merge` `expectedHeadSha` or
+`gh pr merge --match-head-commit <sha>`). Then delete the branch and worktree
+you created, unless an open PR builds on it.
 
 ## Full send and full stop
 
-- **Full Stop** ends when you notify the user in the thread with the open PR
-  link, review outcome, verification results and any pending checks. Leave the
-  PR unmerged with auto-merge off and out of the merge queue.
-- **Full Send** includes monitoring. Resolve findings and merge automatically
-  once the assessed revision is ready and repo policy allows it. Confirm the
-  merge and notify the user with the PR link and result.
-- If blocked, report the specific blocker, what remains and any PR link.
+Both commands babysit the PR through CI, Macroscope and blocking threads
+(neither authorizes a paid Macroscope trigger). The only difference is merging:
+
+- **Full Stop** disables auto-merge and dequeues immediately, stops watching
+  once checks, automated reviews and blocking threads clear, and notifies the
+  user with the unmerged PR link and review outcome (noting any required human
+  approval).
+- **Full Send** merges automatically once ready under repo policy, then reports
+  the PR link and result.
+- If blocked, stop watching and report the blocker, what remains and the PR link.
 
 The grant covers running the app, local dependencies, a browser or simulator,
 capturing proof in scratch and attaching and checking it on the target PR.

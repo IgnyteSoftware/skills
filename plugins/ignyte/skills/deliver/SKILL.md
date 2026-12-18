@@ -18,44 +18,16 @@ requests, update only the requested items. A push alone doesn't authorize a PR.
 For either command or an explicit request to push, open a PR or merge,
 load `review` immediately unless already loaded. In Claude Code, call
 `Skill(ignyte:review)` before inspecting the branch. Preserve named loops
-on follow-ups. Reuse review and verification only under the freshness rules below.
+on follow-ups. Reuse completed review and verification for the same diff.
 
 For either command, implement the change or resume existing work. After
 verification and independent review, commit, push and open or update a
 ready-for-review PR. Local verification alone never completes delivery.
-For IgnyteSoftware PRs, [submit review evidence](references/review-records.md)
-after publication and check coverage before handoff or merge.
 
 Resolve Important findings and run `verify` before publishing. After fixes
 or conflict resolution, repeat review and affected checks. If a required
 review or check remains blocked, report the specific gap. Ask only when
 the user can resolve it.
-
-## Review freshness
-
-For a new PR, rebase on the latest target before review. Resolve the target
-repository, branch, base tip and merge base.
-Keep these in the delivery session with the exact proposed tree, review verdict
-and verification results. Include staged, unstaged and intended new files.
-After committing, compare the commit tree and full change against that review
-before pushing. Record the final head SHA with the matching review.
-
-Before publication, after every push and before handoff or merge, refresh the
-target and compare the live revision with that record. Before a push check
-the local candidate and any unexpected remote edits. Afterward require the
-published head to match. A changed head, tree, target or merge base
-invalidates clearance. Reconcile unexpected changes, repeat independent
-review and affected verification, and check the new revision again. This
-includes CI fixes, rebases, retargeting and changes made by another actor.
-If evidence is missing on resume, repeat the review and verification.
-If only the base tip advanced, check mergeability, the full diff and the
-intervening changes for effects on reviewed behavior. Reuse clearance only
-when the diff is identical and the new context is demonstrably unrelated.
-Otherwise repeat review and affected checks. Respect up-to-date requirements.
-Limit restarts caused by base movement (including required branch updates)
-to three per delivery across all watch resumes. If the base keeps moving,
-stop before another restart and report the blocker. Never waive review.
-Never infer clearance from a PR description or green CI alone.
 
 ## Publish UI evidence
 
@@ -70,7 +42,8 @@ until required evidence is attached or the user explicitly waives the gap.
 
 ## Open or describe a PR
 
-Default to ready for review. Use the repo's template and title style. Say why the change
+When opening a PR, rebase on the latest base first. Default to ready for review
+so review bots run. Use the repo's template and title style. Say why the change
 matters in the title and include the following in the body.
 
 Open with the problem and fix. Summarize risk, impact, rollback and any gaps
@@ -89,9 +62,7 @@ when the PR finishes the issue, `Refs #n` when it's one of several.
 
 ## Merge safeguards
 
-Use the delivery review's [risk policy](../review/references/risk.md).
-Minimal and standard changes qualify as low risk only under the conditions below.
-Treat critical and uncertain changes as elevated for merge authorization.
+Use the delivery review for risk assessment. Don't start a separate panel.
 Low risk means limited impact, clear rollback and adequate verification.
 Report elevated risk in the PR. Full Send authorizes merge at any assessed
 risk level. For other merge requests, get explicit approval of the current

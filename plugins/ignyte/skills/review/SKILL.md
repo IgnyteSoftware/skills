@@ -17,26 +17,10 @@ call `Skill(ignyte:verify)`. Checking the order of events doesn't require edits.
 
 Review what you were asked to, including untracked files for work in progress. Read
 what the change was meant to do, and the repo's `REVIEW.md` if it has one.
-For delivery, [classify risk](references/risk.md) before selecting reviewers
-and again when scope changes. Apply its reviewer count and repository rules.
 
-Use a fresh, independent context for each reviewer. Unless the developer specifies a model,
-prefer Claude Fable for Codex changes and Codex for Claude or Gemini changes.
-If unavailable, choose any available cross-family reviewer. Count the actual model family,
-even when two providers have different names. Name the models in the report.
-
-Use the host's supported delegation mechanism. Prefer included subscription
-usage, including Codex via ChatGPT (Codex Sub). Check the selected provider's
-session and quota before dispatch. For local Codex CLI, `codex login status`
-must report ChatGPT to qualify. Treat exhausted sessions and unconfirmed
-billing routes as unavailable. Metered API use and credit purchases require
-explicit authorization, including on the first review and retries.
-
-Give the first reviewer the original request, acceptance criteria, complete
-change against the target, relevant code and repo rules, verification
-requirements and [guardrails](references/guardrails.md). Keep the author's
-rationale, verdict and other reviewers' conclusions out of the initial brief.
-Use a clean context without inherited discussion. For a large diff touching auth, data or
+By default use one reviewer from another model family. Name the models in the report.
+Give the reviewer the change, the original request and
+[guardrails](references/guardrails.md). For a large diff touching auth, data or
 migrations, split the work if needed.
 
 Report a finding only if it holds up with a `file:line` and the input that breaks it.

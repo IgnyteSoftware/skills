@@ -23,6 +23,8 @@ on follow-ups. Reuse review and verification only under the freshness rules belo
 For either command, implement the change or resume existing work. After
 verification and independent review, commit, push and open or update a
 ready-for-review PR. Local verification alone never completes delivery.
+For IgnyteSoftware PRs, [submit review evidence](references/review-records.md)
+after publication and check coverage before handoff or merge.
 
 Resolve Important findings and run `verify` before publishing. After fixes
 or conflict resolution, repeat review and affected checks. If a required
@@ -87,7 +89,9 @@ when the PR finishes the issue, `Refs #n` when it's one of several.
 
 ## Merge safeguards
 
-Use the delivery review for risk assessment. Don't start a separate panel.
+Use the delivery review's [risk policy](../review/references/risk.md).
+Minimal and standard changes qualify as low risk only under the conditions below.
+Treat critical and uncertain changes as elevated for merge authorization.
 Low risk means limited impact, clear rollback and adequate verification.
 Report elevated risk in the PR. Full Send authorizes merge at any assessed
 risk level. For other merge requests, get explicit approval of the current

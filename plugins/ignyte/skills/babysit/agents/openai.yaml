@@ -1,0 +1,5 @@
+interface:
+  display_name: "Babysit"
+  short_description: "Watch PR checks, Macroscope reviews and open threads"
+policy:
+  allow_implicit_invocation: true

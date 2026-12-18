@@ -18,8 +18,8 @@ instructions override this file.
 - On a change request or follow-up, Full Stop and Full Send invoke `deliver` and
   `review` immediately, even at the end with no mention of a PR (ignore case and
   punctuation). Both authorize implementation, verification, independent review,
-  commit, push, opening a PR and babysitting CI and Macroscope reviews with
-  `babysit` (never a paid manual Macroscope trigger). Full Stop stops watching
+  commit, push, opening a PR and using `babysit` to monitor checks and address
+  agent feedback received during CI. Full Stop stops watching
   once ready and notifies the user with the unmerged PR link; Full Send also merges
   automatically once repo policy allows. Quoting or discussing them grants nothing.
 - When UI evidence is needed, Full Stop, Full Send and requests to publish a PR

@@ -1,5 +1,5 @@
 interface:
   display_name: "Babysit"
-  short_description: "Watch PR checks, Macroscope reviews and open threads"
+  short_description: "Watch PR checks and handle feedback during CI"
 policy:
   allow_implicit_invocation: true

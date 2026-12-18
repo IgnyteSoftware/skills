@@ -33,8 +33,10 @@ Before opening a PR or pushing a visible change, get the real-app captures from
 and every changed interaction needs a short recording showing the outcome.
 One capture can cover several changes. A written check or local path is insufficient.
 
-Check [upload details](references/upload-details.md) for an allowed upload and
-playback route before opening or updating the PR. Attach the files on creation
+Check [upload details](references/upload-details.md) before opening or updating
+the PR. Follow the user's instructions for browser capture, verification and
+upload via `gh pr edit --attach` or the PR page without asking again.
+Attach the files on creation
 or immediately afterward if the host needs a PR first. Refresh affected media on
 updates. Open the PR and confirm the images render and recordings play before
 handoff or merge. If upload or playback fails, keep the PR unmerged, report

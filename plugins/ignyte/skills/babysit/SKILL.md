@@ -26,9 +26,13 @@ Never poll or `sleep`. Use one watcher per PR:
 
 - Check live head, base, checks, reviews and threads (retargeting invalidates an
   earlier base's review). Keep older unresolved findings until verified fixed.
+  During delivery, apply [review freshness](../deliver/SKILL.md#review-freshness)
+  on resume, after pushes and at final readiness. With monitoring-only authority,
+  report missing or stale review evidence without starting a review or merging.
 - Inspect failed check logs. Fix failures within scope and retry only when
-  the evidence points to a transient failure. Never trigger or retry a paid
-  review without explicit permission. Report anything you cannot fix.
+  the evidence points to a transient failure. External pay-per-use PR reviews
+  require explicit permission. Delivery includes independent re-reviews within
+  the [review skill's billing rules](../review/SKILL.md). Report anything you cannot fix.
 - Address agent reviews that arrive before checks pass. Refresh reviews and
   threads when checks turn green to catch feedback received during CI.
   Finish handling those findings even if checks have since passed. Don't

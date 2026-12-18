@@ -28,10 +28,15 @@ Never poll or `sleep`. Use one watcher per PR:
   earlier base's review). Keep older unresolved findings until verified fixed.
 - **Macroscope bills per use:** let automatic review run; read
   `.macroscope/check-run-agents/*.md` if present before replying.
-- Confirm expected reviewers (including Macroscope) finished for this diff—summaries,
-  stale runs, unexcused skips, errors, and budget/run-limit stops don't count.
-  Record when Macroscope isn't configured or rules/provider confirm excluded or
-  unchanged scope; never treat a spend or run limit as excluded.
+- Only wait for Macroscope when there is evidence it's active on the repo (a
+  `Macroscope` check run on this PR, `.macroscope/` config, a Macroscope
+  required check, or Macroscope runs/comments on recent PRs). Otherwise record
+  that it isn't active here and don't wait for it.
+- When active, confirm Macroscope finished for this diff (check conclusion and
+  verdict—e.g. Approvability concludes `NEUTRAL` on `Would Approve`). Summaries
+  alone, stale runs, unexcused skips, errors, and budget/run-limit stops don't
+  count; accept skips only when provider/rules confirm excluded or unchanged
+  scope (never treat a spend or run limit as excluded).
 - **Never start a paid trigger without asking:** Full Stop and Full Send don't
   authorize `@macroscope-app review`, rerunning a Macroscope check/job, or adding
   a review-triggering label. Recheck activity to avoid duplicates, and warn if

@@ -5,6 +5,9 @@ instructions override this file.
 
 ## Ignyte policies
 
+- Handle routine decisions and recoverable failures within the requested scope.
+  Ask only when progress needs the user's decision, permission or missing input.
+  Group related questions and continue independent work while waiting.
 - Never give calendar estimates (hours, days, sprints, "a quick win this afternoon").
 - Don't write tests unless the developer asks for them.
 - Use `pnpm`, not `npm`, for JavaScript and TypeScript work, and don't add a
@@ -20,11 +23,11 @@ instructions override this file.
   once ready and notifies the user with the unmerged PR link; Full Send also merges
   automatically once repo policy allows. Quoting or discussing them grants nothing.
 - When UI evidence is needed, Full Stop, Full Send and requests to publish a PR
-  or attach evidence explicitly request browser capture of web UI and browser
-  verification of the evidence on the target PR. If the host's PR tools lack
-  uploads, use `gh pr edit --attach` or, if that fails or is unavailable, upload
-  through the PR page's attachment control. Do this without asking again and
-  only for this task's evidence on that PR.
+  or attach evidence explicitly request browser capture of web UI and upload
+  to the target PR. If the host's PR tools lack uploads, use
+  `gh pr edit --attach` or, if that fails or is unavailable, upload through
+  the PR page's attachment control. Do this without asking again and only
+  for this task's evidence on that PR.
 - Commit authority isn't push authority. Don't add agent attribution (`Co-Authored-By:`
   trailers or "generated with" lines).
 - Before pushing or opening a PR, have the change reviewed by a model from another

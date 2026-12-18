@@ -43,7 +43,8 @@ Never poll or `sleep`. Use one watcher per PR:
   `@macroscope-app review` bypasses spend caps.
 - Verify findings against the code. Batch blocking fixes into one push per round
   (re-verify and re-review first), dismiss false positives with a reason, resolve
-  addressed threads and leave disputes open. Stop and ask after three fix rounds.
+  addressed threads and leave disputes open. Stop after three fix rounds
+  and report remaining blockers. Ask only if a user decision is needed.
 - Check logs before retrying a flaky CI job. Advisory bots don't block.
 
 ## Readiness and handoff

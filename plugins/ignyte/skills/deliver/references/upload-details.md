@@ -2,9 +2,7 @@
 
 Use the host's PR tools to create or update the PR. In T3, thread attachments
 stay in the conversation. If the PR tools lack uploads, follow the user's
-standing browser and CLI instructions for PR evidence. Check the upload and
-playback routes up front. Only if the host requires a separate grant and no
-permitted route works, ask once for the blocked step and continue independent work.
+standing instructions for PR evidence.
 
 1. Finish body edits first. Confirm the target repository and PR number from
    the PR tool. Check existing attachments before adding more.
@@ -14,16 +12,15 @@ permitted route works, ask once for the blocked step and continue independent wo
    file. Omit body flags to preserve the description. If the CLI is unavailable
    or fails, check what uploaded and use the signed-in PR attachment control
    for missing files. Fetch the latest body before later edits to keep media links.
-3. Open the target PR in the browser and verify every image renders and each
-   recording plays. Report any unresolved blocker.
+3. Confirm the upload from the tool result. If unclear, check the saved PR
+   body or comment for the expected attachment links. A local path doesn't count.
 
 GitHub CLI supports `--attach` on `gh pr create`, `gh pr edit` or `gh pr comment`. A
 Markdown path alone uploads nothing. The files must be on disk where `gh` runs. `gh pr
 edit --attach` keeps the existing body. Prefer PNG/JPEG and H.264 MP4.
 
 A failed or timed-out command may still have created the PR or uploaded some files, so
-check what exists and retry only what's missing. Check that images render and videos
-play.
+check what exists and retry only what's missing.
 
 ```powershell
 gh pr edit 123 --repo OWNER/REPO --attach './evidence/after.png#Updated checkout screen' --attach './evidence/demo.mp4'

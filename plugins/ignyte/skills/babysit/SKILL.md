@@ -1,6 +1,6 @@
 ---
 name: babysit
-description: Monitor a pull request through CI, Macroscope reviews and open threads. Use when asked to babysit, watch or monitor a PR. Skip one-time status questions.
+description: Monitor a pull request until checks pass and handle feedback received during CI. Use when asked to babysit, watch or monitor a PR. Skip one-time status questions.
 ---
 
 # Babysit
@@ -15,7 +15,7 @@ Never poll or `sleep`. Use one watcher per PR:
 
 - **One-time status question:** inspect once and report, with no watch.
 - **In T3 Code:** handle current feedback first, then call `watch_pull_request`
-  with `until: "merged"` (stays active through reviews after CI passes). Report
+  with `until: "checks"` for handoff or `until: "merged"` for Full Send. Report
   the PR link, head SHA and pending items before ending your turn. Call
   `unwatch_pull_request` before handing off, blocking or asking.
 - **Quiet wake:** end your turn silently when nothing needs action.
@@ -26,35 +26,31 @@ Never poll or `sleep`. Use one watcher per PR:
 
 - Check live head, base, checks, reviews and threads (retargeting invalidates an
   earlier base's review). Keep older unresolved findings until verified fixed.
-- **Macroscope bills per use:** let automatic review run; read
-  `.macroscope/check-run-agents/*.md` if present before replying.
-- Only wait for Macroscope when there is evidence it's active on the repo (a
-  `Macroscope` check run on this PR, `.macroscope/` config, a Macroscope
-  required check, or Macroscope runs/comments on recent PRs). Otherwise record
-  that it isn't active here and don't wait for it.
-- When active, confirm Macroscope finished for this diff (check conclusion and
-  verdict—e.g. Approvability concludes `NEUTRAL` on `Would Approve`). Summaries
-  alone, stale runs, unexcused skips, errors, and budget/run-limit stops don't
-  count; accept skips only when provider/rules confirm excluded or unchanged
-  scope (never treat a spend or run limit as excluded).
-- **Never start a paid trigger without asking:** Full Stop and Full Send don't
-  authorize `@macroscope-app review`, rerunning a Macroscope check/job, or adding
-  a review-triggering label. Recheck activity to avoid duplicates, and warn if
-  `@macroscope-app review` bypasses spend caps.
+- Inspect failed check logs. Fix failures within scope and retry only when
+  the evidence points to a transient failure. Never trigger or retry a paid
+  review without explicit permission. Report anything you cannot fix.
+- Address agent reviews that arrive before checks pass. Refresh reviews and
+  threads when checks turn green to catch feedback received during CI.
+  Finish handling those findings even if checks have since passed. Don't
+  request or wait for optional PR reviews. Required checks must pass even
+  when an agent provides them.
 - Verify findings against the code. Batch blocking fixes into one push per round
   (re-verify and re-review first), dismiss false positives with a reason, resolve
   addressed threads and leave disputes open. Stop after three fix rounds
   and report remaining blockers. Ask only if a user decision is needed.
-- Check logs before retrying a flaky CI job. Advisory bots don't block.
+- After each push, confirm required checks pass on the new head and handle feedback
+  received during that run.
 
 ## Readiness and handoff
 
-Ready means: mergeable (up to date if policy requires), required checks green
-(with no CI, local checks noted in the PR), expected reviews complete for the
-current diff, and blocking threads resolved. Bot reviews never count as required
-human approvals.
+The PR is ready for handoff or merge when it is mergeable (up to date if
+policy requires), required checks pass on the current head and blocking threads
+are resolved. Report advisory failures without blocking handoff or merge.
+If the repo has no CI, note local checks in the PR. Agent reviews
+never count as required human approvals.
 
 - **Standalone babysit or Full Stop:** unwatch when ready and report the PR link,
   head, review outcome and any pending human approval.
-- **Full Send:** stay watching for pending human approval; merge once policy
-  allows, or unwatch and report if blocked.
+- **Full Send:** keep watching for required human approval. Recheck readiness
+  and address any new blocking findings before merging under repo policy.
+  Unwatch and report if blocked.

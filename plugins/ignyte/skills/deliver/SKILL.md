@@ -78,8 +78,8 @@ revision.
 ## Monitor and hand off
 
 Before assessing PR readiness, babysitting (including Full Stop and Full Send)
-or merging a PR, load [babysit](../babysit/SKILL.md). Follow its watch and
-Macroscope rules even when CI has already passed.
+or merging a PR, load [babysit](../babysit/SKILL.md). Follow its readiness rules
+even when CI has already passed.
 
 Merge only when authorized, the PR is ready and the repo allows it. Use the
 repo's merge method, respect branch protection, confirm the base still matches
@@ -89,11 +89,11 @@ you created, unless an open PR builds on it.
 
 ## Full send and full stop
 
-Both commands babysit the PR through CI, Macroscope and blocking threads
-(neither authorizes a paid Macroscope trigger). The only difference is merging:
+Both commands address agent feedback received during CI. Neither waits for an
+optional agent review after checks pass.
 
 - **Full Stop** disables auto-merge and dequeues immediately, stops watching
-  once checks, automated reviews and blocking threads clear, and notifies the
+  once checks pass and blocking threads are resolved, and notifies the
   user with the unmerged PR link and review outcome (noting any required human
   approval).
 - **Full Send** merges automatically once ready under repo policy, then reports

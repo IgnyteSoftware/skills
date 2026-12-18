@@ -17,8 +17,10 @@ call `Skill(ignyte:verify)`. Checking the order of events doesn't require edits.
 
 Review what you were asked to, including untracked files for work in progress. Read
 what the change was meant to do, and the repo's `REVIEW.md` if it has one.
+For delivery, [classify risk](references/risk.md) before selecting reviewers
+and again when scope changes. Apply its reviewer count and repository rules.
 
-Use a fresh, independent reviewer. Unless the developer specifies a model,
+Use a fresh, independent context for each reviewer. Unless the developer specifies a model,
 prefer Claude Fable for Codex changes and Codex for Claude or Gemini changes.
 If unavailable, choose any available cross-family reviewer. Count the actual model family,
 even when two providers have different names. Name the models in the report.

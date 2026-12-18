@@ -44,6 +44,8 @@ Never poll or `sleep`. Use one watcher per PR:
   and report remaining blockers. Ask only if a user decision is needed.
 - After each push, confirm required checks pass on the new head and handle feedback
   received during that run.
+- During IgnyteSoftware delivery, [update Hub review evidence](../deliver/references/review-records.md)
+  on revision or verdict changes and check live coverage at handoff or merge.
 
 ## Readiness and handoff
 

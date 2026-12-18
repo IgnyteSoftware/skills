@@ -1,16 +1,25 @@
 # Upload details
 
-Use the host's PR tools when required. If they lack file upload, use the
-signed-in PR attachment control or an allowed `gh pr edit --attach` command.
-In T3, thread attachments do not reach GitHub. If the host requires an explicit
-request for browser work or CLI use, ask up front for the missing permission,
-for example “Use the browser to verify the app, attach evidence to the PR and
-check playback.” Continue independent work. Full send cannot override host rules.
+Use the host's PR tools to create or update the PR. In T3, thread attachments
+stay in the conversation. If the PR tools lack uploads, follow the user's
+standing browser and CLI instructions for PR evidence. Check the upload and
+playback routes up front. Only if the host requires a separate grant and no
+permitted route works, ask once for the blocked step and continue independent work.
+
+1. Finish body edits first. Confirm the target repository and PR number from
+   the PR tool. Check existing attachments before adding more.
+2. Check each capture for tokens, cookies, internal hostnames or customer data.
+   If the host supports uploads, attach the clean files there. Otherwise run
+   `gh pr edit` with the explicit repo, PR number and one `--attach` per missing
+   file. Omit body flags to preserve the description. If the CLI is unavailable
+   or fails, check what uploaded and use the signed-in PR attachment control
+   for missing files. Fetch the latest body before later edits to keep media links.
+3. Open the target PR in the browser and verify every image renders and each
+   recording plays. Report any unresolved blocker.
 
 GitHub CLI supports `--attach` on `gh pr create`, `gh pr edit` or `gh pr comment`. A
 Markdown path alone uploads nothing. The files must be on disk where `gh` runs. `gh pr
-edit --attach` keeps the existing body. Check each file for tokens, cookies, internal
-hostnames or customer data first. Prefer PNG/JPEG and H.264 MP4.
+edit --attach` keeps the existing body. Prefer PNG/JPEG and H.264 MP4.
 
 A failed or timed-out command may still have created the PR or uploaded some files, so
 check what exists and retry only what's missing. Check that images render and videos

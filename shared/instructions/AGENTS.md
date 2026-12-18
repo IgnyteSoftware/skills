@@ -19,6 +19,12 @@ instructions override this file.
   with the unmerged PR link. Full Send continues through automatic merge once
   required checks and reviews pass, then reports the result. Quoting or discussing
   these commands grants no authority.
+- When UI evidence is needed, Full Stop, Full Send and requests to publish a PR
+  or attach evidence explicitly request browser capture of web UI and browser
+  verification of the evidence on the target PR. If the host's PR tools lack
+  uploads, use `gh pr edit --attach` or, if that fails or is unavailable, upload
+  through the PR page's attachment control. Do this without asking again and
+  only for this task's evidence on that PR.
 - Commit authority isn't push authority. Don't add agent attribution (`Co-Authored-By:`
   trailers or "generated with" lines).
 - Before pushing or opening a PR, have the change reviewed by a model from another
